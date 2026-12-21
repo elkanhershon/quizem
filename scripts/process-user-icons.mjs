@@ -12,16 +12,17 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ATT = 'C:/Users/elkan/AppData/Roaming/le-chat-desktop/code-attachments/33a52cce-e894-44a8-f91b-52a3fad7abed';
+const NEW = `${ATT}/3c77175f-d81b-48c8-b1e0-d1bec0697c82`;
 const SRC = {
-  speedem:   `${ATT}/d1409cbb-361a-4205-9078-ff5b49b51d46/a0a89771-0dc6-46ad-9f51-7edfea5f8bd2-stopwatch.png`,
-  connectem: `${ATT}/d1409cbb-361a-4205-9078-ff5b49b51d46/7fb24922-501b-498c-8104-2948dda85e9e-blocks.png`,
-  mapem:     `${ATT}/d1409cbb-361a-4205-9078-ff5b49b51d46/555e2cf9-ebd4-410e-97e9-6bc5eb3c67fc-globe.png`,
-  castem:    `${ATT}/d1409cbb-361a-4205-9078-ff5b49b51d46/09168ee4-e73c-4dd3-9479-ea943b152486-clapperboard.png`,
-  chartem:   `${ATT}/d1409cbb-361a-4205-9078-ff5b49b51d46/3e94f43e-ba99-43ae-ae61-15c07b366627-music-note.png`,
-  filmem:    `${ATT}/545ce677-b1b2-4788-8fce-6e5540cd6138/2c3811c3-a1da-4038-9b6b-d835413df5f2-film-reel.png`,
-  verseem:   `${ATT}/d1409cbb-361a-4205-9078-ff5b49b51d46/6792b3ed-0e12-49ef-beba-676f1a517d61-inkwell.png`,
-  nameem:    `${ATT}/d1409cbb-361a-4205-9078-ff5b49b51d46/254940bb-8d38-4229-8cb7-0a4a980565ae-shooting-target.png`,
-  religem:   `${ATT}/d1409cbb-361a-4205-9078-ff5b49b51d46/b935dcce-b7fd-4812-828a-ea24253305ef-jewish.png`,
+  speedem:   `${ATT}/0d8df968-6988-42a3-a4fd-f5cbedbe8e44/09fcc58a-ae43-4777-9b60-a8b8c3bf8340-stopwatch(1).png`,
+  connectem: `${NEW}/78d219a2-16aa-40bf-8557-3c95e357fba3-abc-block.png`,
+  mapem:     `${NEW}/d70596e9-24ac-4898-8120-72d792ff9342-world.png`,
+  castem:    `${NEW}/31022b51-6208-4fc2-b4a3-95df2cc4f6fa-clapperboard(1).png`,
+  chartem:   `${NEW}/72eae7f1-d880-4810-ac93-7a1d54e6d9da-musical-note.png`,
+  filmem:    `${NEW}/254a4220-efda-48ac-a16f-8f227345ab83-film.png`,
+  verseem:   `${NEW}/3047ef98-0e54-47b6-aaef-962692e9f997-feather.png`,
+  nameem:    `${NEW}/99b27436-6a66-46b5-867a-2056ae3d6fb8-goal.png`,
+  religem:   `${NEW}/154f1a42-10d1-4c77-b656-5355a9661dfc-religious.png`,
 };
 
 const outDir = join(root, 'src/icons/png');
