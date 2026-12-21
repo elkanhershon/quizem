@@ -1,853 +1,1443 @@
 [
-  { "country": "France", "clues": [
-    "Its most famous tower was meant to stand for only twenty years.",
-    "Baguettes are so serious here that a law dictates what one may be called.",
-    "It shares land borders with eight countries, from Belgium down to Italy.",
-    "The world's most visited museum, the Louvre, stands in its capital.",
-    "About 68 million people; the capital is Paris, and its neighbours include Germany, Spain, Italy and Switzerland."
-  ] },
-  { "country": "Germany", "clues": [
-    "A wall that divided it for 28 years came down in 1989.",
-    "Millions flock to Munich each autumn for a beer festival that began as a royal wedding party.",
-    "Its motorways famously have stretches with no speed limit.",
-    "Its flag is three horizontal stripes of black, red and gold.",
-    "Around 84 million people; the capital is Berlin, and it borders nine countries, including Denmark, Poland, France and the Netherlands."
-  ] },
-  { "country": "Italy", "clues": [
-    "On a map it looks like a boot kicking a rather sharp triangular stone.",
-    "Pizza and pasta were born here, though the tomato only arrived from the Americas in the 1500s.",
-    "It holds more UNESCO World Heritage sites than any other country.",
-    "Its flag is three vertical stripes of green, white and red.",
-    "About 59 million people; the capital is Rome, and it borders France, Switzerland, Austria and Slovenia."
-  ] },
-  { "country": "Spain", "clues": [
-    "Its old empire was said to be one on which the sun never set.",
-    "One of its festivals each August sees thousands of people pelt each other with tomatoes.",
-    "Flamenco, paella and the afternoon nap are its famous trio.",
-    "Its flag is horizontal stripes of red and yellow, with a crest off-centre.",
-    "About 48 million people; the capital is Madrid, and it shares the Iberian Peninsula with Portugal."
-  ] },
-  { "country": "Portugal", "clues": [
-    "Europe's mainland ends, at its westernmost point, on a cape in this country.",
-    "Fortified wine from its Douro Valley gives the country its name in English wine lists.",
-    "It once ruled Brazil and planted its language across four continents.",
-    "Mournful fado singing and blue-and-white ceramic tiles are its signatures.",
-    "About 10 million people; the capital is Lisbon, and its only land neighbour is Spain."
-  ] },
-  { "country": "Greece", "clues": [
-    "Democracy, theatre and the long-distance race named after a messenger's run all began here.",
-    "Its whitewashed island villages, like Santorini's, are a million honeymoon photos waiting to happen.",
-    "Its flag is blue and white stripes with a cross in the corner.",
-    "Feta, olives and moussaka headline the table; the drachma gave way to the euro in 2002.",
-    "About 10 million people; the capital is Athens, and it borders Albania, North Macedonia, Bulgaria and Turkey."
-  ] },
-  { "country": "United Kingdom", "clues": [
-    "Its four parts each keep an emblem: a rose, a thistle, a leek and a shamrock.",
-    "It gave the world football, rugby, cricket and the telly, though not always gracious defeat.",
-    "It was the first industrialised nation and once ruled a quarter of the world's land.",
-    "Its flag joins three crosses; its coins carry the monarch's portrait.",
-    "About 68 million people; the capital is London, and it shares its main island with Scotland and Wales."
-  ] },
-  { "country": "Ireland", "clues": [
-    "It is the only country in the world with a musical instrument as its national symbol.",
-    "Its population is still smaller than it was before the Great Famine of the 1840s.",
-    "Halloween began here, as the old festival of Samhain.",
-    "Its green, white and orange tricolour was modelled on France's.",
-    "About 5 million people; the capital is Dublin, and its only land border is with the United Kingdom."
-  ] },
-  { "country": "Netherlands", "clues": [
-    "A third of the country sits below sea level, kept dry by dikes, dunes and pumping stations.",
-    "Its people are among the tallest on earth, and regularly near the top of happiness rankings.",
-    "Tulips, windmills and canals fill the postcards; its footballers play in orange but have never won the World Cup.",
-    "The capital is Amsterdam, yet parliament and government sit in The Hague.",
-    "About 18 million people; it borders only Belgium and Germany, and its language is Dutch."
-  ] },
-  { "country": "Belgium", "clues": [
-    "It invented the saxophone, and chips, which everyone else blames on the French.",
-    "Its capital hosts the headquarters of both the European Union and NATO.",
-    "It has three official languages and, at times, record-breaking spells without a government.",
-    "Monastic breweries and pralines make it a pilgrim site for beer and chocolate lovers.",
-    "About 12 million people; the capital is Brussels, wedged between France, Germany, Luxembourg and the Netherlands."
-  ] },
-  { "country": "Switzerland", "clues": [
-    "It has taken part in no international war since 1815, and stayed neutral through both world wars.",
-    "Its soldiers keep their service rifles at home, and the country is riddled with nuclear shelters.",
-    "It runs on four national languages and direct democracy, with referendums most Sundays.",
-    "The Red Cross was founded in its city of Geneva, and its flag is the same cross in reverse.",
-    "About 9 million people; the seat of government is Bern, and it is ringed by France, Germany, Austria, Italy and Liechtenstein."
-  ] },
-  { "country": "Austria", "clues": [
-    "Its most famous composer's son was born in Salzburg and never grew old.",
-    "It was once the heart of an empire ruled from Vienna; today it is a small alpine republic.",
-    "Skiing, apple strudel and a certain musical about nuns draw the tourists.",
-    "Its flag of red, white and red stripes is one of the oldest in the world.",
-    "About 9 million people; the capital is Vienna, and it borders eight countries from Germany to Italy."
-  ] },
-  { "country": "Poland", "clues": [
-    "Its alphabet greets visitors with unfamiliar letters like ł, ą and ż.",
-    "It was wiped off the map for 123 years, carved up by three hungry empires.",
-    "Pierogi, bigos and żurek warm its winter tables.",
-    "Copernicus moved the earth round the sun and Chopin moved hearts; its flag is simply white over red.",
-    "About 37 million people; the capital is Warsaw, and it borders Germany, Czechia, Slovakia, Ukraine, Belarus, Lithuania and Russia's Kaliningrad exclave."
-  ] },
-  { "country": "Czechia", "clues": [
-    "The word 'robot' was coined here, by a playwright, in 1920.",
-    "Its people drink more beer per head than any other nation.",
-    "Its capital's Charles Bridge and hilltop castle crowd every postcard stand.",
-    "Its flag is white and red like Poland's, but adds a blue wedge at the hoist.",
-    "About 11 million people; the capital is Prague, and it borders Germany, Poland, Slovakia and Austria."
-  ] },
-  { "country": "Hungary", "clues": [
-    "Its language is related to Finnish and Estonian, and to nothing else for a thousand miles.",
-    "Its capital's thermal baths earned it the nickname 'City of Spas'.",
-    "A red spice ground from peppers, paprika, defines its cooking.",
-    "A professor here invented the best-selling puzzle toy in history, the cube that bears his name.",
-    "About 10 million people; the capital is Budapest, and it borders seven countries from Slovakia to Serbia."
-  ] },
-  { "country": "Romania", "clues": [
-    "A fifteenth-century prince here, with a taste for impaling, inspired literature's most famous vampire.",
-    "The Carpathian mountains loop through the country like a necklace.",
-    "It has Europe's largest population of brown bears outside Russia.",
-    "Its Palace of the Parliament in Bucharest is the heaviest building on earth.",
-    "About 19 million people; the capital is Bucharest, and it borders Hungary, Serbia, Bulgaria, Moldova and Ukraine."
-  ] },
-  { "country": "Bulgaria", "clues": [
-    "The bacteria that sours the world's yogurt carries this country's name.",
-    "Its Valley of the Roses perfumes the world's finest perfumes.",
-    "The Cyrillic alphabet, used by hundreds of millions, was developed here in the ninth century.",
-    "Its flag is three horizontal stripes: white, green and red.",
-    "About 6.5 million people; the capital is Sofia, and it borders Romania, Serbia, North Macedonia, Greece and Turkey."
-  ] },
-  { "country": "Croatia", "clues": [
-    "The necktie takes its name, cravat, from the light cavalrymen of this country.",
-    "Its coast strings together well over a thousand islands.",
-    "A fantasy television series filmed its walled old town of Dubrovnik as King's Landing.",
-    "A nation of fewer than four million reached the football World Cup final in 2018.",
-    "About 3.8 million people; the capital is Zagreb, and it borders Slovenia, Hungary, Serbia, Bosnia and Herzegovina and Montenegro."
-  ] },
-  { "country": "Slovenia", "clues": [
-    "Its language has a rare dual form, for speaking of exactly two things.",
-    "Its tourism board delights in the fact that 'love' sits inside the country's name.",
-    "A lake with an island church and a clifftop castle, Bled, is its postcard in one image.",
-    "Vast cave systems, like Postojna, run beneath its karst landscape.",
-    "About 2 million people; the capital is Ljubljana, and it borders Italy, Austria, Hungary and Croatia."
-  ] },
-  { "country": "Serbia", "clues": [
-    "Its capital's great fortress overlooks the meeting of two rivers, the Sava and the Danube.",
-    "It is among the world's leading exporters of raspberries.",
-    "It and Montenegro parted ways in 2006, ending the last remnant of Yugoslavia.",
-    "Its flag flies the pan-Slavic colours of red, blue and white.",
-    "About 7 million people; the capital is Belgrade, and it borders Hungary, Romania, Bulgaria, North Macedonia, Montenegro, Bosnia and Herzegovina and Croatia."
-  ] },
-  { "country": "Bosnia and Herzegovina", "clues": [
-    "A single assassination in its capital, in 1914, lit the fuse of the First World War.",
-    "Grilled ćevapi and slow sips of thick coffee anchor its table.",
-    "The 1984 Winter Olympics were held in its capital, Sarajevo.",
-    "Its shape is a rough triangle, pinched to a short, single stretch of Adriatic coast at Neum.",
-    "About 3.5 million people; the capital is Sarajevo, and it is wrapped mostly by Croatia and Serbia."
-  ] },
-  { "country": "Montenegro", "clues": [
-    "Its name simply means 'black mountain'.",
-    "It is one of the world's youngest countries, independent only since 2006.",
-    "Its Bay of Kotor is often mistaken for a fjord, though no glacier ever carved it.",
-    "Its flag is crimson with a golden double-headed eagle at the centre.",
-    "About 620,000 people; the capital is Podgorica, and it borders Croatia, Bosnia and Herzegovina, Serbia, Kosovo and Albania."
-  ] },
-  { "country": "Albania", "clues": [
-    "In 1967 it declared itself the world's first officially atheist state.",
-    "Its paranoid communist ruler scattered some 170,000 concrete bunkers across the land.",
-    "Its own name for itself, Shqipëria, means 'land of the eagles'.",
-    "Its flag shows a black double-headed eagle on red.",
-    "About 2.8 million people; the capital is Tirana, and it borders Montenegro, Kosovo, North Macedonia and Greece."
-  ] },
-  { "country": "North Macedonia", "clues": [
-    "It spent nearly three decades in a naming dispute with a large southern neighbour, settled in 2019 by adding a compass point.",
-    "Lake Ohrid, which it shares with Albania, is one of Europe's oldest and deepest lakes.",
-    "Mother Teresa was born in its capital, Skopje.",
-    "Its flag is a golden sun with eight rays on a red field.",
-    "About 2 million people; the capital is Skopje, and it borders Kosovo, Serbia, Bulgaria, Greece and Albania."
-  ] },
-  { "country": "Norway", "clues": [
-    "Its sovereign wealth fund, built on oil, owns roughly one and a half per cent of every listed company on earth.",
-    "In its far north the summer sun never sets, and winter never sees it rise.",
-    "Vikings sailed from its fjords a thousand years ago.",
-    "Its flag is red with a blue cross edged in white.",
-    "About 5.5 million people; the capital is Oslo, and it borders only Sweden, Finland and Russia."
-  ] },
-  { "country": "Sweden", "clues": [
-    "Its pop exports run from ABBA to the songwriters behind half the modern charts.",
-    "It has not fought a war since 1814.",
-    "Flat-pack furniture, safe cars and music streaming were all invented here.",
-    "Its flag is blue with a yellow cross.",
-    "About 10.5 million people; the capital is Stockholm, spread across fourteen islands, and it borders Norway and Finland."
-  ] },
-  { "country": "Finland", "clues": [
-    "It has more saunas than cars, about one for every two people.",
-    "It is perennially ranked the happiest country in the world.",
-    "It turned back a Soviet invasion in the Winter War of 1939–40.",
-    "Its flag is blue with a white cross; a phone giant once made it a household name.",
-    "About 5.6 million people; the capital is Helsinki, and it borders Sweden, Norway and Russia."
-  ] },
-  { "country": "Denmark", "clues": [
-    "One of its writers gave the world The Little Mermaid, whose bronze statue sits in the capital's harbour.",
-    "The country proper is a peninsula plus some four hundred islands.",
-    "It is the birthplace of a certain interlocking plastic brick, and of the art of cosiness.",
-    "Greenland and the Faroe Islands belong to its kingdom, though not to the country proper.",
-    "About 6 million people; the capital is Copenhagen, and its only land border is with Germany."
-  ] },
-  { "country": "Iceland", "clues": [
-    "Nearly all its electricity and home heating comes from the ground: geothermal springs and glacial rivers.",
-    "It has no standing army, and its people still mostly use patronymics, not family surnames.",
-    "Its parliament, the Althing, was founded in the year 930, making it the world's oldest surviving one.",
-    "The island straddles a mid-ocean ridge and widens a couple of centimetres every year.",
-    "About 390,000 people; the capital is Reykjavik, and it has no land borders at all."
-  ] },
-  { "country": "Estonia", "clues": [
-    "It was one of the first countries in the world to allow voting over the internet.",
-    "Mass singing helped it win freedom from the Soviet Union, in what became known as the Singing Revolution.",
-    "Its flag is three horizontal stripes: blue, black and white.",
-    "The software behind Skype was largely written in its capital.",
-    "About 1.4 million people; the capital is Tallinn, and it borders Latvia and Russia."
-  ] },
-  { "country": "Lithuania", "clues": [
-    "It was the last pagan country in Europe, holding out until 1387.",
-    "A hill in its north is covered in tens of thousands of crosses, despite decades of Soviet bans.",
-    "In March 1990 it became the first Soviet republic to declare independence.",
-    "Basketball is close to a religion; its flag is yellow, green and red.",
-    "About 3 million people; the capital is Vilnius, and it borders Latvia, Belarus, Poland and Russia's Kaliningrad exclave."
-  ] },
-  { "country": "Belarus", "clues": [
-    "Its vast primeval forests, home to European bison, have earned it the nickname 'the lungs of Europe'.",
-    "It is often described as Europe's last dictatorship, and its long-serving president has ruled since 1994.",
-    "Its tractors, one state brand in particular, are a genuine national emblem.",
-    "Its flag is red and green with a traditional woven pattern at the hoist.",
-    "About 9 million people; the capital is Minsk, and it borders Russia, Ukraine, Poland, Lithuania and Latvia."
-  ] },
-  { "country": "Ukraine", "clues": [
-    "Its deep black soils, chernozem, made it the breadbasket of empires.",
-    "Borscht, varenyky and the painted Easter egg called pysanka belong to its kitchens.",
-    "In 1991 it inherited the world's third-largest nuclear arsenal, and gave it up by 1994.",
-    "The deepest metro station in the world, over a hundred metres down, is in its capital.",
-    "About 40 million people before recent conflict; the capital is Kyiv, and it borders Poland, Slovakia, Hungary, Romania, Moldova, Belarus and Russia."
-  ] },
-  { "country": "Malta", "clues": [
-    "It is the most densely populated country in the European Union.",
-    "Its knights once ruled the Mediterranean, and the eight-pointed cross they bore is still its emblem.",
-    "It drives on the left, a legacy of British rule, and the whole island was awarded the George Cross in 1942.",
-    "Its flag is white and red with that cross in the corner.",
-    "About 540,000 people; the capital is Valletta, and the islands lie south of Sicily with no land borders."
-  ] },
-  { "country": "Cyprus", "clues": [
-    "Its capital is the world's last divided capital, split by a United Nations buffer zone.",
-    "The goddess Aphrodite was said to have been born from its sea foam.",
-    "Geographically it sits in Asia, yet it is a member of the European Union.",
-    "Halloumi cheese and commandaria, one of the world's oldest named wines, come from here.",
-    "About 1.3 million people; the capital is Nicosia, and the island lies south of Turkey."
-  ] },
-  { "country": "Luxembourg", "clues": [
-    "It is the world's last grand duchy.",
-    "In 2020 it became the first country to make all public transport free.",
-    "Though smaller than many cities, it was a founding member of both the EU and NATO.",
-    "Its people chatter in Luxembourgish at home, with French and German as official languages too.",
-    "About 670,000 people; the capital shares the country's name, and it is bordered by Belgium, Germany and France."
-  ] },
-  { "country": "Moldova", "clues": [
-    "Its underground cellars at Mileștii Mici hold the world's largest wine collection, in two hundred kilometres of tunnels.",
-    "It is regularly cited as the least visited country in Europe.",
-    "Its language is essentially Romanian, and many of its people hold both passports.",
-    "A breakaway strip along its eastern edge, Transnistria, still flies Soviet-era symbols.",
-    "About 2.5 million people; the capital is Chișinău, and it is landlocked between Romania and Ukraine."
-  ] },
-  { "country": "San Marino", "clues": [
-    "It claims founding in the year 301, making it the world's oldest surviving republic.",
-    "It sits entirely on the slopes and summit of a single mountain, Monte Titano.",
-    "Its constitution, dating to 1600, is among the world's oldest still in force.",
-    "Stamp printing once became a small national industry, purely for collectors.",
-    "About 34,000 people; its capital shares the country's name, and it is an enclave entirely within Italy."
-  ] },
-  { "country": "Liechtenstein", "clues": [
-    "It is one of only two countries on earth that are doubly landlocked, surrounded entirely by landlocked neighbours.",
-    "Its industries range from postage stamps to precision tools — and it is a world leader in false teeth.",
-    "Its reigning prince still lives in the castle above the capital, Vaduz.",
-    "Its flag is blue over red with a golden crown at the hoist.",
-    "About 40,000 people; it is squeezed between Switzerland and Austria in the Alps."
-  ] },
-  { "country": "Russia", "clues": [
-    "It spans eleven time zones and touches three oceans.",
-    "It holds the world's deepest lake, Baikal, which alone holds a fifth of the planet's unfrozen fresh water.",
-    "Its Trans-Siberian Railway crosses the whole country in about a week.",
-    "Its flag is three horizontal stripes of white, blue and red.",
-    "About 144 million people; the capital is Moscow, and it borders fourteen countries, from Norway and Finland to China and North Korea."
-  ] },
-  { "country": "Turkey", "clues": [
-    "It is said to sit with one foot in Europe and the rest in Asia.",
-    "The original Saint Nicholas was born on its southern coast.",
-    "Its largest city straddles the Bosphorus strait, and was once Byzantium, then Constantinople.",
-    "Kebabs and Turkish delight are its exports; its flag is red with a white crescent and star.",
-    "About 85 million people; the capital is Ankara, not Istanbul, and it borders Greece, Bulgaria, Georgia, Armenia, Iran, Iraq and Syria."
-  ] },
-  { "country": "Japan", "clues": [
-    "Its trains are timed to the second, and its capital region is the most populous on earth.",
-    "A 2023 recount found it holds more than 14,000 islands, twice the official figure before.",
-    "It gave the world sushi, anime, and a word for something best avoided at sea: tsunami.",
-    "Its flag is a red disc on a white field, known as the sun disc.",
-    "About 124 million people; the capital is Tokyo, and it is an island nation with no land borders."
-  ] },
-  { "country": "China", "clues": [
-    "Paper, printing, gunpowder and the compass all began here.",
-    "Its great wall is the largest structure humans have built, though the myth that it is visible from space is false.",
-    "It has more neighbouring countries than any other state — fourteen, matched only by Russia.",
-    "Giant pandas live wild only within its borders; its flag is red with five golden stars.",
-    "About 1.4 billion people; the capital is Beijing, and it borders India, Russia, Vietnam, Mongolia and ten others."
-  ] },
-  { "country": "India", "clues": [
-    "It has more post offices than any other country in the world.",
-    "Chess, the numeral zero and the game of snakes and ladders all trace back to it.",
-    "Its railways carry well over twenty million passengers every day.",
-    "Its flag is saffron, white and green with a blue wheel of 24 spokes at its heart.",
-    "About 1.4 billion people, the world's most populous; the capital is New Delhi, and it borders Pakistan, China, Nepal, Bhutan, Bangladesh and Myanmar."
-  ] },
-  { "country": "South Korea", "clues": [
-    "Its capital region holds roughly half the country's entire population.",
-    "Its writing system, Hangul, was invented by a king in the 1440s and is famously logical.",
-    "Fast internet, K-pop and kimchi are its modern calling cards.",
-    "Its flag carries a red-and-blue yin-yang circle and four black trigrams.",
-    "About 52 million people; the capital is Seoul, and its only land border is with North Korea."
-  ] },
-  { "country": "North Korea", "clues": [
-    "It keeps its own calendar, counting the years from its founder's birth in 1912.",
-    "Its borders are among the most sealed on earth, and visitors are escorted at all times.",
-    "Its ruler is the third generation of the same family to hold absolute power.",
-    "Its flag is odd in the extreme: wide blue bands, thin white ones, and a red panel bearing a star.",
-    "About 26 million people; the capital is Pyongyang, and it borders China, Russia and South Korea."
-  ] },
-  { "country": "Thailand", "clues": [
-    "It is the only country in Southeast Asia that was never colonised by a European power.",
-    "It was known as Siam until 1939.",
-    "Its capital's full ceremonial name runs to 168 letters, the longest place name in the world.",
-    "Street food from pad thai to mango sticky rice defines its cuisine; its flag is red, white and blue stripes.",
-    "About 72 million people; the capital is Bangkok, and it borders Myanmar, Laos, Cambodia and Malaysia."
-  ] },
-  { "country": "Vietnam", "clues": [
-    "On a map it curls like the letter S down the eastern side of the Indochinese peninsula.",
-    "Noodle soup, pho, is its breakfast of champions.",
-    "It is the world's second-largest coffee exporter, and the leading source of robusta beans.",
-    "Its flag is a single yellow star on a red field.",
-    "About 100 million people; the capital is Hanoi, though its largest city is Ho Chi Minh City, and it borders China, Laos and Cambodia."
-  ] },
-  { "country": "Indonesia", "clues": [
-    "It strings more than 17,000 islands across a stretch of ocean 5,000 kilometres wide.",
-    "It is the world's largest Muslim-majority nation.",
-    "Komodo dragons roam wild nowhere else on earth.",
-    "Its flag is two equal bands, red over white.",
-    "About 280 million people, the world's fourth most populous; its capital is Jakarta, though a new capital is being built on Borneo."
-  ] },
-  { "country": "Malaysia", "clues": [
-    "Its territory is split by the South China Sea into two halves, on the mainland and on Borneo.",
-    "Its twin towers in Kuala Lumpur were the tallest buildings in the world from 1998 to 2004.",
-    "Its rainforests, in Borneo and Taman Negara, rank among the oldest on earth.",
-    "Its flag has 14 stripes and a blue canton bearing a crescent and star.",
-    "About 34 million people; the capital is Kuala Lumpur, and it borders Thailand and, on Borneo, Indonesia and Brunei."
-  ] },
-  { "country": "Singapore", "clues": [
-    "The sale of chewing gum has been all but banned here since 1992.",
-    "It is a city, an island and a sovereign country all at once.",
-    "It became independent involuntarily, expelled from a larger federation in 1965.",
-    "Its port is one of the busiest on earth, and its airport's indoor waterfall is a tourist attraction in itself.",
-    "About 6 million people; it sits at the southern tip of the Malay Peninsula, joined to Malaysia only by a causeway."
-  ] },
-  { "country": "Philippines", "clues": [
-    "Its territory embraces more than 7,000 islands.",
-    "It is Asia's largest predominantly Catholic nation, a legacy of Spanish rule.",
-    "Streets there still hum with jeepneys, converted American military jeeps from the Second World War.",
-    "Its flag is unusual in being flown upside down in wartime, red band uppermost.",
-    "About 115 million people; the capital is Manila, and its nearest neighbours are Taiwan, Malaysia and Indonesia."
-  ] },
-  { "country": "Myanmar", "clues": [
-    "It changed its English name from Burma in 1989.",
-    "Its great golden pagoda in Yangon is plated with genuine gold and topped with diamonds.",
-    "It has long been the world's leading exporter of teak.",
-    "Everyday dress includes the longyi skirt, and faces are smeared with thanaka paste.",
-    "About 55 million people; its capital is Naypyidaw, a ghost-quiet purpose-built city since 2005, and it borders China, India, Bangladesh, Laos and Thailand."
-  ] },
-  { "country": "Cambodia", "clues": [
-    "The largest religious monument on earth, Angkor Wat, stands here — and is the only national flag in the world to feature a building.",
-    "US dollar bills circulate freely alongside its own currency, the riel.",
-    "The Khmer Rouge emptied its cities in the 1970s, killing perhaps a quarter of the population.",
-    "Its flag is red with a white temple silhouette in the middle.",
-    "About 17 million people; the capital is Phnom Penh, and it borders Thailand, Laos and Vietnam."
-  ] },
-  { "country": "Laos", "clues": [
-    "It is the most heavily bombed country per capita in history, a legacy of the Vietnam War era.",
-    "It is the only landlocked country in Southeast Asia.",
-    "The Mekong river runs the length of it, and sticky rice is the staple of choice.",
-    "Its flag is red, blue and red with a white disc — no star, no emblem.",
-    "About 8 million people; the capital is Vientiane, and it borders Myanmar, China, Vietnam, Cambodia and Thailand."
-  ] },
-  { "country": "Bangladesh", "clues": [
-    "Its flag is a red disc on green, shifted towards the hoist.",
-    "It is one of the most densely populated countries on earth, sitting on the world's largest river delta.",
-    "Its independence in 1971 followed a brutal war of secession from Pakistan.",
-    "The Royal Bengal tiger prowls its Sundarbans mangrove forest.",
-    "About 170 million people; the capital is Dhaka, and it is almost entirely encircled by India, with a short border on Myanmar."
-  ] },
-  { "country": "Pakistan", "clues": [
-    "K2, the world's second-highest mountain, rises on its northern frontier.",
-    "One of humanity's oldest urban civilisations, the Indus Valley, flourished on its soil.",
-    "Lorries there are hand-painted into rolling folk art, a tradition so famous it has a name.",
-    "Its flag is green with a white crescent, star and vertical stripe.",
-    "About 240 million people, the world's fifth most populous; the capital is Islamabad, and it borders India, Afghanistan, Iran and China."
-  ] },
-  { "country": "Sri Lanka", "clues": [
-    "It was called Ceylon until 1972, and its tea still trades under the old name.",
-    "It hangs like a teardrop off the southeastern tip of India.",
-    "In 1960 it became the first country in the world to elect a woman as prime minister.",
-    "Its flag is one of the world's oldest designs, bearing a golden lion and four bo leaves.",
-    "About 22 million people; its commercial capital is Colombo, and its official capital, Sri Jayawardenepura Kotte, is a suburb of Colombo."
-  ] },
-  { "country": "Nepal", "clues": [
-    "Eight of the world's ten highest mountains stand on or beyond its northern frontier, Everest above them all.",
-    "Its flag is the world's only national flag that is not rectangular.",
-    "It was never colonised, though its Gurkha soldiers have fought for Britain for two centuries.",
-    "Its calendar runs roughly 57 years ahead of the Gregorian one.",
-    "About 30 million people; the capital is Kathmandu, and it is landlocked between India and China."
-  ] },
-  { "country": "Bhutan", "clues": [
-    "It measures national success in Gross National Happiness rather than gross domestic product.",
-    "Television was banned there until 1999.",
-    "A monastery called the Tiger's Nest clings to a cliff face 900 metres above its valley floor.",
-    "Chillies are eaten as a vegetable rather than a spice, in its national dish, ema datshi.",
-    "About 800,000 people; the capital is Thimphu, and it is a Himalayan kingdom tucked between India and China."
-  ] },
-  { "country": "Mongolia", "clues": [
-    "It is the world's second-largest landlocked country.",
-    "Its most famous son rode out from the steppe to build history's largest contiguous empire.",
-    "Roughly a quarter of its people still live a nomadic herding life.",
-    "Its flag is red, blue and red with a golden soyombo emblem at the hoist.",
-    "About 3.5 million people, spread thinner than almost anywhere on earth; the capital is Ulaanbaatar, and it is wedged entirely between Russia and China."
-  ] },
-  { "country": "Kazakhstan", "clues": [
-    "It is the world's largest landlocked country.",
-    "Crewed space launches still lift off from its Baikonur Cosmodrome, which Russia leases.",
-    "Apples are believed to have originated in the hills around its largest city, Almaty — 'father of apples'.",
-    "Its flag is pale blue with a golden sun and a steppe eagle beneath it.",
-    "About 20 million people; its capital is Astana, and it borders Russia, China, Kyrgyzstan, Uzbekistan and Turkmenistan."
-  ] },
-  { "country": "Uzbekistan", "clues": [
-    "Together with Liechtenstein, it is one of only two doubly landlocked countries on earth.",
-    "Its city of Samarkand was the jewel of the Silk Road.",
-    "Its Muruntau mine is one of the largest open-pit gold mines in the world.",
-    "Its flag is blue, white and green stripes with thin red separators.",
-    "About 37 million people; the capital is Tashkent, and it borders Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan and Turkmenistan."
-  ] },
-  { "country": "Afghanistan", "clues": [
-    "It has been called the graveyard of empires, humbling Britain, the Soviet Union and the United States in turn.",
-    "It is the world's largest producer of opium poppies.",
-    "Its national sport, buzkashi, is played on horseback with a goat carcass.",
-    "Its flag changed to a plain white banner with an Arabic creed when the Taliban returned in 2021.",
-    "About 42 million people; the capital is Kabul, and it borders Pakistan, Iran, Turkmenistan, Uzbekistan, Tajikistan and China."
-  ] },
-  { "country": "Iran", "clues": [
-    "It was known to the world as Persia until 1935.",
-    "Its poets, Hafez and Omar Khayyam among them, are still recited from memory.",
-    "The ruined ceremonial capital of an ancient empire, Persepolis, lies near Shiraz.",
-    "Its flag is green, white and red with a red emblem resembling a tulip.",
-    "About 90 million people; the capital is Tehran, and it borders Iraq, Turkey, Azerbaijan, Armenia, Turkmenistan, Afghanistan and Pakistan."
-  ] },
-  { "country": "Saudi Arabia", "clues": [
-    "It is the birthplace of Islam and home to that faith's two holiest cities.",
-    "It is the only country in the world named after a ruling family.",
-    "It has not a single permanent river.",
-    "Its flag bears a sword and the Islamic declaration of faith in white script on green.",
-    "About 36 million people; the capital is Riyadh, and it borders Jordan, Iraq, Kuwait, Qatar, the United Arab Emirates, Oman and Yemen."
-  ] },
-  { "country": "United Arab Emirates", "clues": [
-    "The tallest structure humans have built, at 828 metres, stands in its second city.",
-    "It is a federation of seven sheikhdoms, of which Dubai is one — but not the capital.",
-    "Most of its residents were born elsewhere; Emiratis are a minority in their own country.",
-    "Its flag combines the pan-Arab colours of green, white, black and red.",
-    "About 10 million people; the capital is Abu Dhabi, and it borders Saudi Arabia and Oman."
-  ] },
-  { "country": "Qatar", "clues": [
-    "In 2022 it hosted the first football World Cup ever played in the northern winter.",
-    "It sits atop one of the world's largest natural gas fields, and its income per head is among the highest on earth.",
-    "Its flag's maroon and white bands are divided by nine serrated points.",
-    "It is a peninsula jutting into the Persian Gulf, with only one land neighbour.",
-    "About 3 million people; the capital is Doha, and its sole land border is with Saudi Arabia."
-  ] },
-  { "country": "Jordan", "clues": [
-    "A rose-red city, half as old as time, is carved into its desert cliffs at Petra.",
-    "Its royal family claims descent from the Prophet Muhammad.",
-    "The Dead Sea, the lowest point on the earth's surface, laps its western edge.",
-    "Its flag is black, white and green stripes with a red triangle and a seven-pointed star.",
-    "About 11 million people; the capital is Amman, and it borders Saudi Arabia, Iraq, Syria, Israel and the Palestinian territories."
-  ] },
-  { "country": "Maldives", "clues": [
-    "It is the lowest-lying country on earth, averaging little more than a metre above the waves.",
-    "Nearly 1,200 coral islands are scattered across its stretch of the Indian Ocean.",
-    "In 2009 it held the world's first underwater cabinet meeting, to highlight rising seas.",
-    "Its flag is red with a green rectangle bearing a white crescent.",
-    "About 520,000 people; the capital is Malé, one of the world's most crowded islands, and it lies southwest of Sri Lanka."
-  ] },
-  { "country": "Georgia", "clues": [
-    "Winemaking here goes back some 8,000 years — the oldest evidence anywhere on earth.",
-    "It calls itself Sakartvelo, and its flowing alphabet resembles no other.",
-    "Joseph Stalin was born in its town of Gori.",
-    "Its flag is white with five red crosses, one large and four small.",
-    "About 3.7 million people; the capital is Tbilisi, and it borders Russia, Azerbaijan, Armenia and Turkey."
-  ] },
-  { "country": "Armenia", "clues": [
-    "In the year 301 it became the first nation to adopt Christianity as its state religion.",
-    "Its alphabet, invented in the year 405, still has 39 letters.",
-    "The mountain that crowns its national identity, Ararat, actually stands across the border in Turkey.",
-    "Its flag is three horizontal stripes: red, blue and orange.",
-    "About 3 million people; the capital is Yerevan, and it is landlocked between Turkey, Georgia, Azerbaijan and Iran."
-  ] },
-  { "country": "Azerbaijan", "clues": [
-    "It is called the Land of Fire, for its naturally burning gas vents such as Yanar Dag.",
-    "Its capital on the Caspian Sea was the world's first oil boomtown.",
-    "Nearly half of the world's mud volcanoes pockmark its coastline.",
-    "Its flag is blue, red and green with a white crescent and an eight-pointed star.",
-    "About 10 million people; the capital is Baku, and it borders Russia, Georgia, Armenia, Iran and Turkey's Nakhchivan exclave."
-  ] },
-  { "country": "Egypt", "clues": [
-    "A river runs through it, and the monuments along that river predate most nations' entire histories.",
-    "Its great pyramid was the tallest structure on earth for nearly four thousand years.",
-    "Hieroglyphs of kings and gods cover its temples; the Rosetta Stone that unlocked them was found at its delta.",
-    "Its flag is red, white and black with a golden eagle at the centre.",
-    "About 110 million people; the capital is Cairo, Africa's largest, and it bridges Africa and Asia across the Sinai peninsula."
-  ] },
-  { "country": "Morocco", "clues": [
-    "One of its cities, Chefchaouen, is painted blue from wall to wall.",
-    "A 1942 film made its largest city immortal, and its great mosque stands partly over the Atlantic.",
-    "It is the world's leading exporter of phosphate rock.",
-    "At the Strait of Gibraltar it comes within about 13 kilometres of Europe.",
-    "About 38 million people; the capital is Rabat, and it borders Algeria and the disputed Western Sahara."
-  ] },
-  { "country": "Tunisia", "clues": [
-    "A desert town there gave its name to the homeworld of Luke Skywalker in Star Wars.",
-    "Ancient Carthage, Hannibal's city, stood where its capital now sprawls.",
-    "It is the smallest country in North Africa.",
-    "Its flag is red with a white disc bearing a red crescent and star.",
-    "About 12 million people; the capital is Tunis, and it is sandwiched between Algeria and Libya on the Mediterranean."
-  ] },
-  { "country": "Algeria", "clues": [
-    "Since a neighbour split in two in 2011, it has been Africa's largest country by area.",
-    "More than four-fifths of its land lies within the Sahara.",
-    "It won independence from France in 1962 after an eight-year war.",
-    "Its flag is green and white halves with a red crescent and star.",
-    "About 46 million people; the capital is Algiers, and it borders Morocco, Mauritania, Mali, Niger, Libya and Tunisia."
-  ] },
-  { "country": "Libya", "clues": [
-    "It has the longest Mediterranean coastline of any single country.",
-    "More than nine-tenths of it is desert; almost everyone lives near the coast.",
-    "It was ruled for 42 years by a colonel who styled himself Brother Leader, until 2011.",
-    "Its flag — red, black and green with a crescent and star — was revived after his fall.",
-    "About 7 million people; the capital is Tripoli, and it borders Tunisia, Algeria, Niger, Chad, Sudan and Egypt."
-  ] },
-  { "country": "Sudan", "clues": [
-    "It has more pyramids than Egypt — around 250, built by the ancient Kingdom of Kush.",
-    "It was Africa's largest country until 2011, when its south broke away.",
-    "The Blue Nile and White Nile merge at its capital.",
-    "Its flag is red, white and black stripes with a green triangle at the hoist.",
-    "About 48 million people; the capital is Khartoum, and it borders Egypt, Libya, Chad, the Central African Republic, South Sudan, Ethiopia and Eritrea."
-  ] },
-  { "country": "Ethiopia", "clues": [
-    "It keeps its own calendar and clock — running years behind the West, with the day counted from dawn.",
-    "Coffee was first discovered here, in a region called Kaffa.",
-    "It humbled an invading Italian army at the battle of Adwa in 1896, and so avoided colonisation.",
-    "Its flag is green, yellow and red with a blue disc and star.",
-    "About 126 million people, Africa's second most populous; the capital is Addis Ababa, and it borders Eritrea, Djibouti, Somalia, Kenya, South Sudan and Sudan."
-  ] },
-  { "country": "Kenya", "clues": [
-    "The word 'safari' is Swahili, coined for the journeys taken here.",
-    "Its Great Rift Valley has yielded some of the oldest hominid fossils ever found.",
-    "Its runners dominate middle- and long-distance races worldwide.",
-    "Its flag is black, red and green stripes with a Maasai shield and crossed spears.",
-    "About 55 million people; the capital is Nairobi, and it borders Tanzania, Uganda, South Sudan, Ethiopia and Somalia."
-  ] },
-  { "country": "Tanzania", "clues": [
-    "Africa's highest mountain, Kilimanjaro, rises alone from its plains near the equator.",
-    "Its name welds together Tanganyika and Zanzibar, which united in 1964.",
-    "The Serengeti hosts the largest overland migration of animals on earth.",
-    "Its flag is green, black and blue divided by yellow diagonals.",
-    "About 67 million people; the capital is Dodoma, though Dar es Salaam is the largest city, and it borders eight countries from Kenya to Mozambique."
-  ] },
-  { "country": "Uganda", "clues": [
-    "Winston Churchill called it 'the pearl of Africa'.",
-    "The Nile leaves Lake Victoria at Jinja, in this country.",
-    "Roughly half of the world's remaining mountain gorillas live in its forests.",
-    "Its flag is black, yellow and red stripes with a grey crowned crane at the centre.",
-    "About 48 million people; the capital is Kampala, and it borders Kenya, Tanzania, Rwanda, the Democratic Republic of the Congo and South Sudan."
-  ] },
-  { "country": "Rwanda", "clues": [
-    "It is known as the land of a thousand hills.",
-    "In 1994 a genocide here killed around 800,000 people in a hundred days.",
-    "Plastic bags have been banned there since 2008; the streets are famously spotless.",
-    "Its parliament has one of the world's highest shares of women, over 60 per cent.",
-    "About 14 million people; the capital is Kigali, and it is landlocked between Uganda, Tanzania, Burundi and the Democratic Republic of the Congo."
-  ] },
-  { "country": "Nigeria", "clues": [
-    "Roughly one in every five Africans is its citizen.",
-    "Its film industry, Nollywood, is among the most prolific in the world.",
-    "Afrobeats stars from its largest city top charts around the globe.",
-    "Its flag is simply green, white and green vertical stripes.",
-    "About 220 million people; the capital is Abuja, though Lagos is far larger, and it borders Benin, Niger, Chad and Cameroon."
-  ] },
-  { "country": "Ghana", "clues": [
-    "In 1957 it became the first colony south of the Sahara to win independence.",
-    "Its coast is lined with European-built forts, first for gold, then for slaves.",
-    "It is the world's second-largest producer of cocoa.",
-    "Its flag is red, yellow and green with a black star — the same star as its football team's nickname.",
-    "About 34 million people; the capital is Accra, and it borders Côte d'Ivoire, Burkina Faso and Togo."
-  ] },
-  { "country": "Senegal", "clues": [
-    "Debates about whose jollof rice is best burn fiercest in West Africa, and this country has a claim.",
-    "For decades the Paris–Dakar rally ended in its capital.",
-    "Gorée Island, just offshore, was a departure point of the Atlantic slave trade.",
-    "Its flag is green, yellow and red with a green star at the centre.",
-    "About 18 million people; the capital is Dakar, the westernmost city on mainland Africa, and it almost entirely encloses the Gambia."
-  ] },
-  { "country": "Ivory Coast", "clues": [
-    "It grows around 40 per cent of the world's cocoa.",
-    "Its largest city, Abidjan, has been called the Paris of West Africa.",
-    "A footballer from it, Didier Drogba, is credited with helping to calm a civil war.",
-    "Its flag is orange, white and green vertical stripes.",
-    "About 29 million people; its official capital is Yamoussoukro, though Abidjan remains the seat of government, and it borders Liberia, Guinea, Mali, Burkina Faso and Ghana."
-  ] },
-  { "country": "Cameroon", "clues": [
-    "It is called 'Africa in miniature', holding rainforest, desert, mountains and coast in one country.",
-    "Its football team, the Indomitable Lions, were the first African side to reach a World Cup quarter-final, in 1990.",
-    "Both French and English are official, a legacy of two colonial masters.",
-    "Its flag is green, red and yellow stripes with a yellow star.",
-    "About 28 million people; the capital is Yaoundé, and it borders Nigeria, Chad, the Central African Republic, the Republic of the Congo, Gabon and Equatorial Guinea."
-  ] },
-  { "country": "Democratic Republic of the Congo", "clues": [
-    "It is the most populous French-speaking country in the world — larger than France itself.",
-    "Its great river is the deepest on earth, in places over 200 metres.",
-    "Its rainforest is the second-largest in the world, after the Amazon's.",
-    "It supplies roughly two-thirds of the world's cobalt, vital for batteries.",
-    "About 100 million people; the capital is Kinshasa, which faces Brazzaville across the river, and it borders nine countries."
-  ] },
-  { "country": "Angola", "clues": [
-    "Oil and diamonds fund its state; its civil war dragged on for 27 years until 2002.",
-    "Portuguese is its official language, and its capital has ranked among the priciest cities for expatriates.",
-    "Its flag is red and black with a golden gear, machete and star.",
-    "The Kalandula Falls on its Lucala river are among Africa's largest by volume.",
-    "About 37 million people; the capital is Luanda, and it borders Namibia, Zambia and the Democratic Republic of the Congo."
-  ] },
-  { "country": "Zambia", "clues": [
-    "The Victoria Falls thunder on its southern border.",
-    "It is one of the world's largest producers of copper.",
-    "Its currency, the kwacha, means 'dawn' — a nod to independence.",
-    "Its flag is green with a fish eagle above a block of red, black and orange.",
-    "About 21 million people; the capital is Lusaka, and this landlocked country borders eight states, from the Democratic Republic of the Congo to Zimbabwe."
-  ] },
-  { "country": "Zimbabwe", "clues": [
-    "Its name means 'houses of stone', after a walled medieval city of great stone enclosures.",
-    "The smoke that thunders — Mosi-oa-Tunya — is what locals call the falls it shares with a southern neighbour.",
-    "In 2008 its inflation ran so wild that it printed a 100-trillion-dollar banknote.",
-    "Its flag is green, yellow, red and black stripes with a soapstone bird emblem.",
-    "About 17 million people; the capital is Harare, and it is landlocked between South Africa, Botswana, Zambia and Mozambique."
-  ] },
-  { "country": "Mozambique", "clues": [
-    "Its flag is the only national flag in the world bearing a modern assault rifle.",
-    "It is named after an island off its own coast.",
-    "Portuguese is its official language, and its long coastline faces the Indian Ocean.",
-    "Its Gorongosa National Park is one of the great restoration stories in conservation.",
-    "About 34 million people; the capital is Maputo, and it borders Tanzania, Malawi, Zambia, Zimbabwe, South Africa and Eswatini."
-  ] },
-  { "country": "Namibia", "clues": [
-    "It has the world's oldest desert, and some of its tallest sand dunes.",
-    "It was a German colony, then South African territory, gaining independence only in 1990.",
-    "At roughly three people per square kilometre, it is one of the emptiest countries on earth.",
-    "Its flag is blue, red and green diagonals with a golden sun.",
-    "About 3 million people; the capital is Windhoek, and it borders South Africa, Botswana, Angola and Zambia."
-  ] },
-  { "country": "Botswana", "clues": [
-    "It is home to roughly a third of all the elephants in Africa.",
-    "At independence in 1966 it was among the world's poorest countries; diamonds made it a quiet success story.",
-    "Its currency, the pula, means 'rain' — the highest blessing in a dry land.",
-    "The Okavango Delta, a river that never reaches the sea, spreads across its north.",
-    "About 2.7 million people; the capital is Gaborone, and it is landlocked between South Africa, Namibia, Zambia and Zimbabwe."
-  ] },
-  { "country": "South Africa", "clues": [
-    "It keeps three capitals — one each for the executive, the parliament and the courts.",
-    "It has a dozen official languages, sign language included.",
-    "It is the only country to have built nuclear weapons and then dismantled them of its own accord.",
-    "Table Mountain watches over Cape Town, and the Big Five roam the Kruger park.",
-    "About 60 million people; it borders Namibia, Botswana, Zimbabwe, Mozambique and Eswatini, and entirely encloses one other country."
-  ] },
-  { "country": "Lesotho", "clues": [
-    "It is the only country in the world that lies entirely above 1,000 metres in elevation.",
-    "It is completely surrounded by one single neighbour.",
-    "Its people are famous for conical straw hats and heavy patterned blankets, worn whatever the weather.",
-    "Its flag is blue, white and green with a black mokorotlo hat.",
-    "About 2.3 million people; the capital is Maseru, and it is an enclave entirely within South Africa."
-  ] },
-  { "country": "Malawi", "clues": [
-    "It was called Nyasaland until 1964, and is nicknamed 'the warm heart of Africa'.",
-    "Its great lake holds more species of fish than any other lake on earth.",
-    "It is among the world's least-developed countries, yet consistently rated among the friendliest.",
-    "Its flag is black, red and green with a rising red sun.",
-    "About 21 million people; the capital is Lilongwe, and it is landlocked between Tanzania, Zambia and Mozambique."
-  ] },
-  { "country": "Madagascar", "clues": [
-    "Around nine-tenths of its wildlife is found nowhere else on earth.",
-    "It drifted from other landmasses tens of millions of years ago, letting life evolve in isolation.",
-    "More than a hundred species of lemur live wild only here.",
-    "Its flag is white, red and green — a white band at the hoist, red and green to the fly.",
-    "About 30 million people; the capital is Antananarivo, and it is the world's fourth-largest island, off southeast Africa."
-  ] },
-  { "country": "Mauritius", "clues": [
-    "Mark Twain wrote that heaven was copied from this place.",
-    "The dodo lived here — and died out here, by around 1681.",
-    "Off its southwest coast, sand and silt create the illusion of an underwater waterfall.",
-    "Its flag is four horizontal stripes: red, blue, yellow and green.",
-    "About 1.3 million people; the capital is Port Louis, and it is an island nation east of Madagascar."
-  ] },
-  { "country": "Cape Verde", "clues": [
-    "Its Portuguese name means 'green cape', though its volcanic islands are often dry and golden.",
-    "It is an Atlantic archipelago some 570 kilometres west of Senegal.",
-    "Cesária Évora, the barefoot diva of morna music, was its most famous voice.",
-    "Its flag is blue with stripes and a ring of ten stars for its main islands.",
-    "About 600,000 people; the capital is Praia, on the island of Santiago, and it has no land borders."
-  ] },
-  { "country": "Mali", "clues": [
-    "Timbuktu, once a byword for the middle of nowhere, is a real city here — and was once a great seat of learning.",
-    "Its medieval emperor Mansa Musa is often called the richest man who ever lived.",
-    "The Dogon people build their villages into the Bandiagara cliffs.",
-    "Its flag is green, yellow and red vertical stripes.",
-    "About 23 million people; the capital is Bamako, and it borders seven countries, from Algeria to Côte d'Ivoire."
-  ] },
-  { "country": "Equatorial Guinea", "clues": [
-    "It is the only African country with Spanish as an official language.",
-    "Its capital sits not on the mainland but on an island, Bioko.",
-    "Oil found in the 1990s made it suddenly rich — at least for a few.",
-    "Its flag is green, white and red with a pale blue triangle at the hoist.",
-    "About 1.7 million people; the capital is Malabo, and its mainland territory, Río Muni, borders Cameroon and Gabon."
-  ] },
-  { "country": "United States", "clues": [
-    "It operates the world's largest economy and awards more Nobel prizes than any other nation.",
-    "It contains nearly every climate on earth, from Arctic tundra to tropical rainforest.",
-    "Its constitution is the oldest written national constitution still in force.",
-    "Its flag carries 50 stars and 13 stripes.",
-    "About 335 million people; the capital is Washington, D.C., and its only land borders are with Canada and Mexico."
-  ] },
-  { "country": "Canada", "clues": [
-    "It holds more lakes than all the other countries of the world combined.",
-    "Its coastline is by far the longest of any country on earth.",
-    "Maple syrup, ice hockey and profuse apology are the stereotypes — and they mostly hold.",
-    "The leaf on its flag has eleven points.",
-    "About 40 million people; the capital is Ottawa, and its only land border is with the United States."
-  ] },
-  { "country": "Mexico", "clues": [
-    "It gave the world chocolate, vanilla, tomatoes, chillies, maize and avocados.",
-    "Its capital is slowly sinking, by as much as half a metre a year, as it drains the lake bed beneath it.",
-    "It has the largest Spanish-speaking population of any country.",
-    "Its flag is green, white and red with an eagle on a cactus, devouring a serpent.",
-    "About 130 million people; the capital is Mexico City, one of the world's largest, and it borders the United States, Guatemala and Belize."
-  ] },
-  { "country": "Guatemala", "clues": [
-    "The greatest cities of the Maya, Tikal among them, rose in its northern jungles.",
-    "It is the most populous country in Central America.",
-    "Its currency and its national bird share a name: the resplendent quetzal.",
-    "Its flag is sky-blue and white vertical stripes with a coat of arms at the centre.",
-    "About 18 million people; the capital is Guatemala City, and it borders Mexico, Belize, Honduras and El Salvador."
-  ] },
-  { "country": "Belize", "clues": [
-    "It is the only country in Central America with English as its official language.",
-    "A perfectly circular marine sinkhole, the Great Blue Hole, lies off its coast.",
-    "It guards the largest barrier reef in the northern hemisphere.",
-    "Its flag is blue with red stripes and a coat of arms flanked by two woodcutters.",
-    "About 400,000 people; its capital is Belmopan, one of the world's smallest capital cities, and it borders Mexico and Guatemala."
-  ] },
-  { "country": "El Salvador", "clues": [
-    "In 2021 it became the first country to adopt bitcoin as legal tender.",
-    "It is the only country in Central America without a coastline on the Caribbean.",
-    "It is called the land of volcanoes, with more than twenty of them.",
-    "Its flag is blue and white stripes, echoing the old Central American federation.",
-    "About 6.5 million people; the capital is San Salvador, and it borders only Guatemala and Honduras."
-  ] },
-  { "country": "Costa Rica", "clues": [
-    "It abolished its army in 1949 and has no standing military.",
-    "Its name means 'rich coast', given by Columbus hoping for gold; today the riches are forests and wildlife.",
-    "It generates nearly all its electricity from renewable sources and regularly tops happiness rankings.",
-    "'Pura vida' is its greeting, farewell and philosophy all at once.",
-    "About 5 million people; the capital is San José, and it borders Nicaragua and Panama."
-  ] },
-  { "country": "Panama", "clues": [
-    "An 82-kilometre waterway here joins two oceans and carries a sizable share of world shipping.",
-    "It is the only place on earth where one can watch the sun rise over the Pacific and set over the Atlantic.",
-    "Its flag is divided into quarters of white, red and blue, with stars.",
-    "Its capital's old quarter, Casco Viejo, is a tangle of colonial balconies and plazas.",
-    "About 4.5 million people; the capital is Panama City, and it borders Costa Rica and Colombia."
-  ] },
-  { "country": "Cuba", "clues": [
-    "It is the largest island in the Caribbean.",
-    "American cars from the 1950s still rumble through its streets, kept alive by ingenuity.",
-    "Cigars, rum and salsa are its famous exports.",
-    "Its flag is blue and white stripes with a red triangle and white star at the hoist.",
-    "About 11 million people; the capital is Havana, and it lies less than 150 kilometres from Florida."
-  ] },
-  { "country": "Jamaica", "clues": [
-    "It gave the world reggae, and reggae's most famous ambassador.",
-    "Its sprinters, one named Bolt above all, have dominated the track for a generation.",
-    "Coffee grown on its misty blue mountains is among the most prized in the world.",
-    "Its flag is green, gold and black diagonals, and its motto is 'Out of many, one people'.",
-    "About 2.8 million people; the capital is Kingston, and it lies south of Cuba."
-  ] },
-  { "country": "Haiti", "clues": [
-    "In 1804 it became the first nation ever born of a successful slave revolt — and the first black republic.",
-    "It shares the island of Hispaniola with its eastern neighbour.",
-    "It was once the richest colony in the world, producing much of Europe's sugar.",
-    "Its flag is blue and red halves bearing a coat of arms.",
-    "About 12 million people; the capital is Port-au-Prince, and vodou is officially recognised alongside Christianity."
-  ] },
-  { "country": "Dominican Republic", "clues": [
-    "The oldest permanent European settlement in the Americas, founded in 1496, stands in its capital.",
-    "Its all-inclusive beach resorts, Punta Cana chief among them, are a holiday staple.",
-    "More major-league baseball players are produced here than anywhere outside the United States.",
-    "Its flag is a quartered blue-and-red shield with a white cross and a Bible.",
-    "About 11 million people; the capital is Santo Domingo, and it shares the island of Hispaniola with Haiti."
-  ] },
-  { "country": "Bahamas", "clues": [
-    "Its waters are famed as the clearest in the world, glowing turquoise over white sand.",
-    "One of its cays is home to a beach-full of feral pigs that swim out to boats.",
-    "It was a British colony, and it still drives on the left.",
-    "Its flag is aquamarine, gold and black.",
-    "About 400,000 people; the capital is Nassau, and it is an archipelago of some 700 islands off the coast of Florida."
-  ] },
-  { "country": "Barbados", "clues": [
-    "Its most famous daughter is a global pop star, now declared a national hero.",
-    "In 2021 it removed the Queen and became a republic.",
-    "It is the easternmost island in the Caribbean.",
-    "Its flag is blue, gold and blue with a broken trident at the centre.",
-    "About 280,000 people; the capital is Bridgetown, and the island sits alone in the Atlantic, east of the Windward chain."
-  ] },
-  { "country": "Trinidad and Tobago", "clues": [
-    "The steelpan — often called the only major acoustic instrument invented in the twentieth century — was born here.",
-    "Its carnival is billed by its devotees as the greatest show on earth.",
-    "It has the world's largest natural deposit of asphalt, the Pitch Lake.",
-    "Its flag is red with a black diagonal edged in white.",
-    "About 1.5 million people; the capital is Port of Spain, and the twin islands sit just off the coast of Venezuela."
-  ] },
-  { "country": "Colombia", "clues": [
-    "It is one of the most biodiverse countries on earth, and the only one in South America with coasts on two oceans.",
-    "It is the world's leading source of emeralds.",
-    "Its Nobel laureate, Gabriel García Márquez, filled its towns with magical realism.",
-    "Its flag is yellow over blue over red, the yellow taking up half the height.",
-    "About 52 million people; the capital is Bogotá, high in the Andes, and it borders Venezuela, Brazil, Peru, Ecuador and Panama."
-  ] },
-  { "country": "Venezuela", "clues": [
-    "The world's highest waterfall, Angel Falls, plunges nearly a kilometre from its tabletop mountains.",
-    "Its name, 'little Venice', came from stilt villages its explorers mistook for the Italian city.",
-    "It sits atop the world's largest proven oil reserves.",
-    "Its flag is yellow, blue and red with an arc of white stars.",
-    "About 28 million people; the capital is Caracas, and it borders Colombia, Brazil and Guyana."
-  ] },
-  { "country": "Ecuador", "clues": [
-    "It is named after the invisible line that crosses it.",
-    "The islands that taught Darwin about evolution belong to it, 1,000 kilometres offshore.",
-    "It is the world's largest exporter of bananas.",
-    "Its flag is yellow, blue and red — near-identical to two neighbours' banners.",
+ {
+  "country": "France",
+  "clues": [
+   "Its most famous tower was meant to stand for only twenty years.",
+   "Baguettes are so serious here that a law dictates what one may be called.",
+   "It shares land borders with eight countries, from Belgium down to Italy.",
+   "The world's most visited museum, the Louvre, stands in its capital.",
+   "About 68 million people; the capital is Paris, and its neighbours include Germany, Spain, Italy and Switzerland."
+  ]
+ },
+ {
+  "country": "Germany",
+  "clues": [
+   "A wall that divided it for 28 years came down in 1989.",
+   "Millions flock to Munich each autumn for a beer festival that began as a royal wedding party.",
+   "Its motorways famously have stretches with no speed limit.",
+   "Its flag is three horizontal stripes of black, red and gold.",
+   "Around 84 million people; the capital is Berlin, and it borders nine countries, including Denmark, Poland, France and the Netherlands."
+  ]
+ },
+ {
+  "country": "Italy",
+  "clues": [
+   "On a map it looks like a boot kicking a rather sharp triangular stone.",
+   "Pizza and pasta were born here, though the tomato only arrived from the Americas in the 1500s.",
+   "It holds more UNESCO World Heritage sites than any other country.",
+   "Its flag is three vertical stripes of green, white and red.",
+   "About 59 million people; the capital is Rome, and it borders France, Switzerland, Austria and Slovenia."
+  ]
+ },
+ {
+  "country": "Spain",
+  "clues": [
+   "Its old empire was said to be one on which the sun never set.",
+   "One of its festivals each August sees thousands of people pelt each other with tomatoes.",
+   "Flamenco, paella and the afternoon nap are its famous trio.",
+   "Its flag is horizontal stripes of red and yellow, with a crest off-centre.",
+   "About 48 million people; the capital is Madrid, and it shares the Iberian Peninsula with Portugal."
+  ]
+ },
+ {
+  "country": "Portugal",
+  "clues": [
+   "Europe's mainland ends, at its westernmost point, on a cape in this country.",
+   "Fortified wine from its Douro Valley gives the country its name in English wine lists.",
+   "It once ruled Brazil and planted its language across four continents.",
+   "Mournful fado singing and blue-and-white ceramic tiles are its signatures.",
+   "About 10 million people; the capital is Lisbon, and its only land neighbour is Spain."
+  ]
+ },
+ {
+  "country": "Greece",
+  "clues": [
+   "Democracy, theatre and the long-distance race named after a messenger's run all began here.",
+   "Its whitewashed island villages, like Santorini's, are a million honeymoon photos waiting to happen.",
+   "Its flag is blue and white stripes with a cross in the corner.",
+   "Feta, olives and moussaka headline the table; the drachma gave way to the euro in 2002.",
+   "About 10 million people; the capital is Athens, and it borders Albania, North Macedonia, Bulgaria and Turkey."
+  ]
+ },
+ {
+  "country": "United Kingdom",
+  "clues": [
+   "Its four parts each keep an emblem: a rose, a thistle, a leek and a shamrock.",
+   "It gave the world football, rugby, cricket and the telly, though not always gracious defeat.",
+   "It was the first industrialised nation and once ruled a quarter of the world's land.",
+   "Its flag joins three crosses; its coins carry the monarch's portrait.",
+   "About 68 million people; the capital is London, and it shares its main island with Scotland and Wales."
+  ]
+ },
+ {
+  "country": "Ireland",
+  "clues": [
+   "It is the only country in the world with a musical instrument as its national symbol.",
+   "Its population is still smaller than it was before the Great Famine of the 1840s.",
+   "Halloween began here, as the old festival of Samhain.",
+   "Its green, white and orange tricolour was modelled on France's.",
+   "About 5 million people; the capital is Dublin, and its only land border is with the United Kingdom."
+  ]
+ },
+ {
+  "country": "Netherlands",
+  "clues": [
+   "A third of the country sits below sea level, kept dry by dikes, dunes and pumping stations.",
+   "Its people are among the tallest on earth, and regularly near the top of happiness rankings.",
+   "Tulips, windmills and canals fill the postcards; its footballers play in orange but have never won the World Cup.",
+   "The capital is Amsterdam, yet parliament and government sit in The Hague.",
+   "About 18 million people; it borders only Belgium and Germany, and its language is Dutch."
+  ]
+ },
+ {
+  "country": "Belgium",
+  "clues": [
+   "It invented the saxophone, and chips, which everyone else blames on the French.",
+   "Its capital hosts the headquarters of both the European Union and NATO.",
+   "It has three official languages and, at times, record-breaking spells without a government.",
+   "Monastic breweries and pralines make it a pilgrim site for beer and chocolate lovers.",
+   "About 12 million people; the capital is Brussels, wedged between France, Germany, Luxembourg and the Netherlands."
+  ]
+ },
+ {
+  "country": "Switzerland",
+  "clues": [
+   "It has taken part in no international war since 1815, and stayed neutral through both world wars.",
+   "Its soldiers keep their service rifles at home, and the country is riddled with nuclear shelters.",
+   "It runs on four national languages and direct democracy, with referendums most Sundays.",
+   "The Red Cross was founded in its city of Geneva, and its flag is the same cross in reverse.",
+   "About 9 million people; the seat of government is Bern, and it is ringed by France, Germany, Austria, Italy and Liechtenstein."
+  ]
+ },
+ {
+  "country": "Austria",
+  "clues": [
+   "Its most famous composer's son was born in Salzburg and never grew old.",
+   "It was once the heart of an empire ruled from Vienna; today it is a small alpine republic.",
+   "Skiing, apple strudel and a certain musical about nuns draw the tourists.",
+   "Its flag of red, white and red stripes is one of the oldest in the world.",
+   "About 9 million people; the capital is Vienna, and it borders eight countries from Germany to Italy."
+  ]
+ },
+ {
+  "country": "Poland",
+  "clues": [
+   "Its alphabet greets visitors with unfamiliar letters like ł, ą and ż.",
+   "It was wiped off the map for 123 years, carved up by three hungry empires.",
+   "Pierogi, bigos and żurek warm its winter tables.",
+   "Copernicus moved the earth round the sun and Chopin moved hearts; its flag is simply white over red.",
+   "About 37 million people; the capital is Warsaw, and it borders Germany, Czechia, Slovakia, Ukraine, Belarus, Lithuania and Russia's Kaliningrad exclave."
+  ]
+ },
+ {
+  "country": "Czechia",
+  "clues": [
+   "The word 'robot' was coined here, by a playwright, in 1920.",
+   "Its people drink more beer per head than any other nation.",
+   "Its capital's Charles Bridge and hilltop castle crowd every postcard stand.",
+   "Its flag is white and red like Poland's, but adds a blue wedge at the hoist.",
+   "About 11 million people; the capital is Prague, and it borders Germany, Poland, Slovakia and Austria."
+  ]
+ },
+ {
+  "country": "Hungary",
+  "clues": [
+   "Its language is related to Finnish and Estonian, and to nothing else for a thousand miles.",
+   "Its capital's thermal baths earned it the nickname 'City of Spas'.",
+   "A red spice ground from peppers, paprika, defines its cooking.",
+   "A professor here invented the best-selling puzzle toy in history, the cube that bears his name.",
+   "About 10 million people; the capital is Budapest, and it borders seven countries from Slovakia to Serbia."
+  ]
+ },
+ {
+  "country": "Romania",
+  "clues": [
+   "A fifteenth-century prince here, with a taste for impaling, inspired literature's most famous vampire.",
+   "The Carpathian mountains loop through the country like a necklace.",
+   "It has Europe's largest population of brown bears outside Russia.",
+   "Its Palace of the Parliament in Bucharest is the heaviest building on earth.",
+   "About 19 million people; the capital is Bucharest, and it borders Hungary, Serbia, Bulgaria, Moldova and Ukraine."
+  ]
+ },
+ {
+  "country": "Bulgaria",
+  "clues": [
+   "The bacteria that sours the world's yogurt carries this country's name.",
+   "Its Valley of the Roses perfumes the world's finest perfumes.",
+   "The Cyrillic alphabet, used by hundreds of millions, was developed here in the ninth century.",
+   "Its flag is three horizontal stripes: white, green and red.",
+   "About 6.5 million people; the capital is Sofia, and it borders Romania, Serbia, North Macedonia, Greece and Turkey."
+  ]
+ },
+ {
+  "country": "Croatia",
+  "clues": [
+   "The necktie takes its name, cravat, from the light cavalrymen of this country.",
+   "Its coast strings together well over a thousand islands.",
+   "A fantasy television series filmed its walled old town of Dubrovnik as King's Landing.",
+   "A nation of fewer than four million reached the football World Cup final in 2018.",
+   "About 3.8 million people; the capital is Zagreb, and it borders Slovenia, Hungary, Serbia, Bosnia and Herzegovina and Montenegro."
+  ]
+ },
+ {
+  "country": "Slovenia",
+  "clues": [
+   "Its language has a rare dual form, for speaking of exactly two things.",
+   "Its tourism board delights in the fact that 'love' sits inside the country's name.",
+   "A lake with an island church and a clifftop castle, Bled, is its postcard in one image.",
+   "Vast cave systems, like Postojna, run beneath its karst landscape.",
+   "About 2 million people; the capital is Ljubljana, and it borders Italy, Austria, Hungary and Croatia."
+  ]
+ },
+ {
+  "country": "Serbia",
+  "clues": [
+   "Its capital's great fortress overlooks the meeting of two rivers, the Sava and the Danube.",
+   "It is among the world's leading exporters of raspberries.",
+   "It and Montenegro parted ways in 2006, ending the last remnant of Yugoslavia.",
+   "Its flag flies the pan-Slavic colours of red, blue and white.",
+   "About 7 million people; the capital is Belgrade, and it borders Hungary, Romania, Bulgaria, North Macedonia, Montenegro, Bosnia and Herzegovina and Croatia."
+  ]
+ },
+ {
+  "country": "Bosnia and Herzegovina",
+  "clues": [
+   "A single assassination in its capital, in 1914, lit the fuse of the First World War.",
+   "Grilled ćevapi and slow sips of thick coffee anchor its table.",
+   "The 1984 Winter Olympics were held in its capital, Sarajevo.",
+   "Its shape is a rough triangle, pinched to a short, single stretch of Adriatic coast at Neum.",
+   "About 3.5 million people; the capital is Sarajevo, and it is wrapped mostly by Croatia and Serbia."
+  ]
+ },
+ {
+  "country": "Montenegro",
+  "clues": [
+   "Its name simply means 'black mountain'.",
+   "It is one of the world's youngest countries, independent only since 2006.",
+   "Its Bay of Kotor is often mistaken for a fjord, though no glacier ever carved it.",
+   "Its flag is crimson with a golden double-headed eagle at the centre.",
+   "About 620,000 people; the capital is Podgorica, and it borders Croatia, Bosnia and Herzegovina, Serbia, Kosovo and Albania."
+  ]
+ },
+ {
+  "country": "Albania",
+  "clues": [
+   "In 1967 it declared itself the world's first officially atheist state.",
+   "Its paranoid communist ruler scattered some 170,000 concrete bunkers across the land.",
+   "Its own name for itself, Shqipëria, means 'land of the eagles'.",
+   "Its flag shows a black double-headed eagle on red.",
+   "About 2.8 million people; the capital is Tirana, and it borders Montenegro, Kosovo, North Macedonia and Greece."
+  ]
+ },
+ {
+  "country": "North Macedonia",
+  "clues": [
+   "It spent nearly three decades in a naming dispute with a large southern neighbour, settled in 2019 by adding a compass point.",
+   "Lake Ohrid, which it shares with Albania, is one of Europe's oldest and deepest lakes.",
+   "Mother Teresa was born in its capital, Skopje.",
+   "Its flag is a golden sun with eight rays on a red field.",
+   "About 2 million people; the capital is Skopje, and it borders Kosovo, Serbia, Bulgaria, Greece and Albania."
+  ]
+ },
+ {
+  "country": "Norway",
+  "clues": [
+   "Its sovereign wealth fund, built on oil, owns roughly one and a half per cent of every listed company on earth.",
+   "In its far north the summer sun never sets, and winter never sees it rise.",
+   "Vikings sailed from its fjords a thousand years ago.",
+   "Its flag is red with a blue cross edged in white.",
+   "About 5.5 million people; the capital is Oslo, and it borders only Sweden, Finland and Russia."
+  ]
+ },
+ {
+  "country": "Sweden",
+  "clues": [
+   "Its pop exports run from ABBA to the songwriters behind half the modern charts.",
+   "It has not fought a war since 1814.",
+   "Flat-pack furniture, safe cars and music streaming were all invented here.",
+   "Its flag is blue with a yellow cross.",
+   "About 10.5 million people; the capital is Stockholm, spread across fourteen islands, and it borders Norway and Finland."
+  ]
+ },
+ {
+  "country": "Finland",
+  "clues": [
+   "It has more saunas than cars, about one for every two people.",
+   "It is perennially ranked the happiest country in the world.",
+   "It turned back a Soviet invasion in the Winter War of 1939–40.",
+   "Its flag is blue with a white cross; a phone giant once made it a household name.",
+   "About 5.6 million people; the capital is Helsinki, and it borders Sweden, Norway and Russia."
+  ]
+ },
+ {
+  "country": "Denmark",
+  "clues": [
+   "One of its writers gave the world The Little Mermaid, whose bronze statue sits in the capital's harbour.",
+   "The country proper is a peninsula plus some four hundred islands.",
+   "It is the birthplace of a certain interlocking plastic brick, and of the art of cosiness.",
+   "Greenland and the Faroe Islands belong to its kingdom, though not to the country proper.",
+   "About 6 million people; the capital is Copenhagen, and its only land border is with Germany."
+  ]
+ },
+ {
+  "country": "Iceland",
+  "clues": [
+   "Nearly all its electricity and home heating comes from the ground: geothermal springs and glacial rivers.",
+   "It has no standing army, and its people still mostly use patronymics, not family surnames.",
+   "Its parliament, the Althing, was founded in the year 930, making it the world's oldest surviving one.",
+   "The island straddles a mid-ocean ridge and widens a couple of centimetres every year.",
+   "About 390,000 people; the capital is Reykjavik, and it has no land borders at all."
+  ]
+ },
+ {
+  "country": "Estonia",
+  "clues": [
+   "It was one of the first countries in the world to allow voting over the internet.",
+   "Mass singing helped it win freedom from the Soviet Union, in what became known as the Singing Revolution.",
+   "Its flag is three horizontal stripes: blue, black and white.",
+   "The software behind Skype was largely written in its capital.",
+   "About 1.4 million people; the capital is Tallinn, and it borders Latvia and Russia."
+  ]
+ },
+ {
+  "country": "Lithuania",
+  "clues": [
+   "It was the last pagan country in Europe, holding out until 1387.",
+   "A hill in its north is covered in tens of thousands of crosses, despite decades of Soviet bans.",
+   "In March 1990 it became the first Soviet republic to declare independence.",
+   "Basketball is close to a religion; its flag is yellow, green and red.",
+   "About 3 million people; the capital is Vilnius, and it borders Latvia, Belarus, Poland and Russia's Kaliningrad exclave."
+  ]
+ },
+ {
+  "country": "Belarus",
+  "clues": [
+   "Its vast primeval forests, home to European bison, have earned it the nickname 'the lungs of Europe'.",
+   "It is often described as Europe's last dictatorship, and its long-serving president has ruled since 1994.",
+   "Its tractors, one state brand in particular, are a genuine national emblem.",
+   "Its flag is red and green with a traditional woven pattern at the hoist.",
+   "About 9 million people; the capital is Minsk, and it borders Russia, Ukraine, Poland, Lithuania and Latvia."
+  ]
+ },
+ {
+  "country": "Ukraine",
+  "clues": [
+   "Its deep black soils, chernozem, made it the breadbasket of empires.",
+   "Borscht, varenyky and the painted Easter egg called pysanka belong to its kitchens.",
+   "In 1991 it inherited the world's third-largest nuclear arsenal, and gave it up by 1994.",
+   "The deepest metro station in the world, over a hundred metres down, is in its capital.",
+   "About 40 million people before recent conflict; the capital is Kyiv, and it borders Poland, Slovakia, Hungary, Romania, Moldova, Belarus and Russia."
+  ]
+ },
+ {
+  "country": "Malta",
+  "clues": [
+   "It is the most densely populated country in the European Union.",
+   "Its knights once ruled the Mediterranean, and the eight-pointed cross they bore is still its emblem.",
+   "It drives on the left, a legacy of British rule, and the whole island was awarded the George Cross in 1942.",
+   "Its flag is white and red with that cross in the corner.",
+   "About 540,000 people; the capital is Valletta, and the islands lie south of Sicily with no land borders."
+  ]
+ },
+ {
+  "country": "Cyprus",
+  "clues": [
+   "Its capital is the world's last divided capital, split by a United Nations buffer zone.",
+   "The goddess Aphrodite was said to have been born from its sea foam.",
+   "Geographically it sits in Asia, yet it is a member of the European Union.",
+   "Halloumi cheese and commandaria, one of the world's oldest named wines, come from here.",
+   "About 1.3 million people; the capital is Nicosia, and the island lies south of Turkey."
+  ]
+ },
+ {
+  "country": "Luxembourg",
+  "clues": [
+   "It is the world's last grand duchy.",
+   "In 2020 it became the first country to make all public transport free.",
+   "Though smaller than many cities, it was a founding member of both the EU and NATO.",
+   "Its people chatter in Luxembourgish at home, with French and German as official languages too.",
+   "About 670,000 people; the capital shares the country's name, and it is bordered by Belgium, Germany and France."
+  ]
+ },
+ {
+  "country": "Moldova",
+  "clues": [
+   "Its underground cellars at Mileștii Mici hold the world's largest wine collection, in two hundred kilometres of tunnels.",
+   "It is regularly cited as the least visited country in Europe.",
+   "Its language is essentially Romanian, and many of its people hold both passports.",
+   "A breakaway strip along its eastern edge, Transnistria, still flies Soviet-era symbols.",
+   "About 2.5 million people; the capital is Chișinău, and it is landlocked between Romania and Ukraine."
+  ]
+ },
+ {
+  "country": "San Marino",
+  "clues": [
+   "It claims founding in the year 301, making it the world's oldest surviving republic.",
+   "It sits entirely on the slopes and summit of a single mountain, Monte Titano.",
+   "Its constitution, dating to 1600, is among the world's oldest still in force.",
+   "Stamp printing once became a small national industry, purely for collectors.",
+   "About 34,000 people; its capital shares the country's name, and it is an enclave entirely within Italy."
+  ]
+ },
+ {
+  "country": "Liechtenstein",
+  "clues": [
+   "It is one of only two countries on earth that are doubly landlocked, surrounded entirely by landlocked neighbours.",
+   "Its industries range from postage stamps to precision tools — and it is a world leader in false teeth.",
+   "Its reigning prince still lives in the castle above the capital, Vaduz.",
+   "Its flag is blue over red with a golden crown at the hoist.",
+   "About 40,000 people; it is squeezed between Switzerland and Austria in the Alps."
+  ]
+ },
+ {
+  "country": "Russia",
+  "clues": [
+   "It spans eleven time zones and touches three oceans.",
+   "It holds the world's deepest lake, Baikal, which alone holds a fifth of the planet's unfrozen fresh water.",
+   "Its Trans-Siberian Railway crosses the whole country in about a week.",
+   "Its flag is three horizontal stripes of white, blue and red.",
+   "About 144 million people; the capital is Moscow, and it borders fourteen countries, from Norway and Finland to China and North Korea."
+  ]
+ },
+ {
+  "country": "Turkey",
+  "clues": [
+   "It is said to sit with one foot in Europe and the rest in Asia.",
+   "The original Saint Nicholas was born on its southern coast.",
+   "Its largest city straddles the Bosphorus strait, and was once Byzantium, then Constantinople.",
+   "Kebabs and Turkish delight are its exports; its flag is red with a white crescent and star.",
+   "About 85 million people; the capital is Ankara, not Istanbul, and it borders Greece, Bulgaria, Georgia, Armenia, Iran, Iraq and Syria."
+  ]
+ },
+ {
+  "country": "Japan",
+  "clues": [
+   "Its trains are timed to the second, and its capital region is the most populous on earth.",
+   "A 2023 recount found it holds more than 14,000 islands, twice the official figure before.",
+   "It gave the world sushi, anime, and a word for something best avoided at sea: tsunami.",
+   "Its flag is a red disc on a white field, known as the sun disc.",
+   "About 124 million people; the capital is Tokyo, and it is an island nation with no land borders."
+  ]
+ },
+ {
+  "country": "China",
+  "clues": [
+   "Paper, printing, gunpowder and the compass all began here.",
+   "Its great wall is the largest structure humans have built, though the myth that it is visible from space is false.",
+   "It has more neighbouring countries than any other state — fourteen, matched only by Russia.",
+   "Giant pandas live wild only within its borders; its flag is red with five golden stars.",
+   "About 1.4 billion people; the capital is Beijing, and it borders India, Russia, Vietnam, Mongolia and ten others."
+  ]
+ },
+ {
+  "country": "India",
+  "clues": [
+   "It has more post offices than any other country in the world.",
+   "Chess, the numeral zero and the game of snakes and ladders all trace back to it.",
+   "Its railways carry well over twenty million passengers every day.",
+   "Its flag is saffron, white and green with a blue wheel of 24 spokes at its heart.",
+   "About 1.4 billion people, the world's most populous; the capital is New Delhi, and it borders Pakistan, China, Nepal, Bhutan, Bangladesh and Myanmar."
+  ]
+ },
+ {
+  "country": "South Korea",
+  "clues": [
+   "Its capital region holds roughly half the country's entire population.",
+   "Its writing system, Hangul, was invented by a king in the 1440s and is famously logical.",
+   "Fast internet, K-pop and kimchi are its modern calling cards.",
+   "Its flag carries a red-and-blue yin-yang circle and four black trigrams.",
+   "About 52 million people; the capital is Seoul, and its only land border is with North Korea."
+  ]
+ },
+ {
+  "country": "North Korea",
+  "clues": [
+   "It keeps its own calendar, counting the years from its founder's birth in 1912.",
+   "Its borders are among the most sealed on earth, and visitors are escorted at all times.",
+   "Its ruler is the third generation of the same family to hold absolute power.",
+   "Its flag is odd in the extreme: wide blue bands, thin white ones, and a red panel bearing a star.",
+   "About 26 million people; the capital is Pyongyang, and it borders China, Russia and South Korea."
+  ]
+ },
+ {
+  "country": "Thailand",
+  "clues": [
+   "It is the only country in Southeast Asia that was never colonised by a European power.",
+   "It was known as Siam until 1939.",
+   "Its capital's full ceremonial name runs to 168 letters, the longest place name in the world.",
+   "Street food from pad thai to mango sticky rice defines its cuisine; its flag is red, white and blue stripes.",
+   "About 72 million people; the capital is Bangkok, and it borders Myanmar, Laos, Cambodia and Malaysia."
+  ]
+ },
+ {
+  "country": "Vietnam",
+  "clues": [
+   "On a map it curls like the letter S down the eastern side of the Indochinese peninsula.",
+   "Noodle soup, pho, is its breakfast of champions.",
+   "It is the world's second-largest coffee exporter, and the leading source of robusta beans.",
+   "Its flag is a single yellow star on a red field.",
+   "About 100 million people; the capital is Hanoi, though its largest city is Ho Chi Minh City, and it borders China, Laos and Cambodia."
+  ]
+ },
+ {
+  "country": "Indonesia",
+  "clues": [
+   "It strings more than 17,000 islands across a stretch of ocean 5,000 kilometres wide.",
+   "It is the world's largest Muslim-majority nation.",
+   "Komodo dragons roam wild nowhere else on earth.",
+   "Its flag is two equal bands, red over white.",
+   "About 280 million people, the world's fourth most populous; its capital is Jakarta, though a new capital is being built on Borneo."
+  ]
+ },
+ {
+  "country": "Malaysia",
+  "clues": [
+   "Its territory is split by the South China Sea into two halves, on the mainland and on Borneo.",
+   "Its twin towers in Kuala Lumpur were the tallest buildings in the world from 1998 to 2004.",
+   "Its rainforests, in Borneo and Taman Negara, rank among the oldest on earth.",
+   "Its flag has 14 stripes and a blue canton bearing a crescent and star.",
+   "About 34 million people; the capital is Kuala Lumpur, and it borders Thailand and, on Borneo, Indonesia and Brunei."
+  ]
+ },
+ {
+  "country": "Singapore",
+  "clues": [
+   "The sale of chewing gum has been all but banned here since 1992.",
+   "It is a city, an island and a sovereign country all at once.",
+   "It became independent involuntarily, expelled from a larger federation in 1965.",
+   "Its port is one of the busiest on earth, and its airport's indoor waterfall is a tourist attraction in itself.",
+   "About 6 million people; it sits at the southern tip of the Malay Peninsula, joined to Malaysia only by a causeway."
+  ]
+ },
+ {
+  "country": "Philippines",
+  "clues": [
+   "Its territory embraces more than 7,000 islands.",
+   "It is Asia's largest predominantly Catholic nation, a legacy of Spanish rule.",
+   "Streets there still hum with jeepneys, converted American military jeeps from the Second World War.",
+   "Its flag is unusual in being flown upside down in wartime, red band uppermost.",
+   "About 115 million people; the capital is Manila, and its nearest neighbours are Taiwan, Malaysia and Indonesia."
+  ]
+ },
+ {
+  "country": "Myanmar",
+  "clues": [
+   "It changed its English name from Burma in 1989.",
+   "Its great golden pagoda in Yangon is plated with genuine gold and topped with diamonds.",
+   "It has long been the world's leading exporter of teak.",
+   "Everyday dress includes the longyi skirt, and faces are smeared with thanaka paste.",
+   "About 55 million people; its capital is Naypyidaw, a ghost-quiet purpose-built city since 2005, and it borders China, India, Bangladesh, Laos and Thailand."
+  ]
+ },
+ {
+  "country": "Cambodia",
+  "clues": [
+   "The largest religious monument on earth, Angkor Wat, stands here — and is the only national flag in the world to feature a building.",
+   "US dollar bills circulate freely alongside its own currency, the riel.",
+   "The Khmer Rouge emptied its cities in the 1970s, killing perhaps a quarter of the population.",
+   "Its flag is red with a white temple silhouette in the middle.",
+   "About 17 million people; the capital is Phnom Penh, and it borders Thailand, Laos and Vietnam."
+  ]
+ },
+ {
+  "country": "Laos",
+  "clues": [
+   "It is the most heavily bombed country per capita in history, a legacy of the Vietnam War era.",
+   "It is the only landlocked country in Southeast Asia.",
+   "The Mekong river runs the length of it, and sticky rice is the staple of choice.",
+   "Its flag is red, blue and red with a white disc — no star, no emblem.",
+   "About 8 million people; the capital is Vientiane, and it borders Myanmar, China, Vietnam, Cambodia and Thailand."
+  ]
+ },
+ {
+  "country": "Bangladesh",
+  "clues": [
+   "Its flag is a red disc on green, shifted towards the hoist.",
+   "It is one of the most densely populated countries on earth, sitting on the world's largest river delta.",
+   "Its independence in 1971 followed a brutal war of secession from Pakistan.",
+   "The Royal Bengal tiger prowls its Sundarbans mangrove forest.",
+   "About 170 million people; the capital is Dhaka, and it is almost entirely encircled by India, with a short border on Myanmar."
+  ]
+ },
+ {
+  "country": "Pakistan",
+  "clues": [
+   "K2, the world's second-highest mountain, rises on its northern frontier.",
+   "One of humanity's oldest urban civilisations, the Indus Valley, flourished on its soil.",
+   "Lorries there are hand-painted into rolling folk art, a tradition so famous it has a name.",
+   "Its flag is green with a white crescent, star and vertical stripe.",
+   "About 240 million people, the world's fifth most populous; the capital is Islamabad, and it borders India, Afghanistan, Iran and China."
+  ]
+ },
+ {
+  "country": "Sri Lanka",
+  "clues": [
+   "It was called Ceylon until 1972, and its tea still trades under the old name.",
+   "It hangs like a teardrop off the southeastern tip of India.",
+   "In 1960 it became the first country in the world to elect a woman as prime minister.",
+   "Its flag is one of the world's oldest designs, bearing a golden lion and four bo leaves.",
+   "About 22 million people; its commercial capital is Colombo, and its official capital, Sri Jayawardenepura Kotte, is a suburb of Colombo."
+  ]
+ },
+ {
+  "country": "Nepal",
+  "clues": [
+   "Eight of the world's ten highest mountains stand on or beyond its northern frontier, Everest above them all.",
+   "Its flag is the world's only national flag that is not rectangular.",
+   "It was never colonised, though its Gurkha soldiers have fought for Britain for two centuries.",
+   "Its calendar runs roughly 57 years ahead of the Gregorian one.",
+   "About 30 million people; the capital is Kathmandu, and it is landlocked between India and China."
+  ]
+ },
+ {
+  "country": "Bhutan",
+  "clues": [
+   "It measures national success in Gross National Happiness rather than gross domestic product.",
+   "Television was banned there until 1999.",
+   "A monastery called the Tiger's Nest clings to a cliff face 900 metres above its valley floor.",
+   "Chillies are eaten as a vegetable rather than a spice, in its national dish, ema datshi.",
+   "About 800,000 people; the capital is Thimphu, and it is a Himalayan kingdom tucked between India and China."
+  ]
+ },
+ {
+  "country": "Mongolia",
+  "clues": [
+   "It is the world's second-largest landlocked country.",
+   "Its most famous son rode out from the steppe to build history's largest contiguous empire.",
+   "Roughly a quarter of its people still live a nomadic herding life.",
+   "Its flag is red, blue and red with a golden soyombo emblem at the hoist.",
+   "About 3.5 million people, spread thinner than almost anywhere on earth; the capital is Ulaanbaatar, and it is wedged entirely between Russia and China."
+  ]
+ },
+ {
+  "country": "Kazakhstan",
+  "clues": [
+   "It is the world's largest landlocked country.",
+   "Crewed space launches still lift off from its Baikonur Cosmodrome, which Russia leases.",
+   "Apples are believed to have originated in the hills around its largest city, Almaty — 'father of apples'.",
+   "Its flag is pale blue with a golden sun and a steppe eagle beneath it.",
+   "About 20 million people; its capital is Astana, and it borders Russia, China, Kyrgyzstan, Uzbekistan and Turkmenistan."
+  ]
+ },
+ {
+  "country": "Uzbekistan",
+  "clues": [
+   "Together with Liechtenstein, it is one of only two doubly landlocked countries on earth.",
+   "Its city of Samarkand was the jewel of the Silk Road.",
+   "Its Muruntau mine is one of the largest open-pit gold mines in the world.",
+   "Its flag is blue, white and green stripes with thin red separators.",
+   "About 37 million people; the capital is Tashkent, and it borders Kazakhstan, Kyrgyzstan, Tajikistan, Afghanistan and Turkmenistan."
+  ]
+ },
+ {
+  "country": "Afghanistan",
+  "clues": [
+   "It has been called the graveyard of empires, humbling Britain, the Soviet Union and the United States in turn.",
+   "It is the world's largest producer of opium poppies.",
+   "Its national sport, buzkashi, is played on horseback with a goat carcass.",
+   "Its flag changed to a plain white banner with an Arabic creed when the Taliban returned in 2021.",
+   "About 42 million people; the capital is Kabul, and it borders Pakistan, Iran, Turkmenistan, Uzbekistan, Tajikistan and China."
+  ]
+ },
+ {
+  "country": "Iran",
+  "clues": [
+   "It was known to the world as Persia until 1935.",
+   "Its poets, Hafez and Omar Khayyam among them, are still recited from memory.",
+   "The ruined ceremonial capital of an ancient empire, Persepolis, lies near Shiraz.",
+   "Its flag is green, white and red with a red emblem resembling a tulip.",
+   "About 90 million people; the capital is Tehran, and it borders Iraq, Turkey, Azerbaijan, Armenia, Turkmenistan, Afghanistan and Pakistan."
+  ]
+ },
+ {
+  "country": "Saudi Arabia",
+  "clues": [
+   "It is the birthplace of Islam and home to that faith's two holiest cities.",
+   "It is the only country in the world named after a ruling family.",
+   "It has not a single permanent river.",
+   "Its flag bears a sword and the Islamic declaration of faith in white script on green.",
+   "About 36 million people; the capital is Riyadh, and it borders Jordan, Iraq, Kuwait, Qatar, the United Arab Emirates, Oman and Yemen."
+  ]
+ },
+ {
+  "country": "United Arab Emirates",
+  "clues": [
+   "The tallest structure humans have built, at 828 metres, stands in its second city.",
+   "It is a federation of seven sheikhdoms, of which Dubai is one — but not the capital.",
+   "Most of its residents were born elsewhere; Emiratis are a minority in their own country.",
+   "Its flag combines the pan-Arab colours of green, white, black and red.",
+   "About 10 million people; the capital is Abu Dhabi, and it borders Saudi Arabia and Oman."
+  ]
+ },
+ {
+  "country": "Qatar",
+  "clues": [
+   "In 2022 it hosted the first football World Cup ever played in the northern winter.",
+   "It sits atop one of the world's largest natural gas fields, and its income per head is among the highest on earth.",
+   "Its flag's maroon and white bands are divided by nine serrated points.",
+   "It is a peninsula jutting into the Persian Gulf, with only one land neighbour.",
+   "About 3 million people; the capital is Doha, and its sole land border is with Saudi Arabia."
+  ]
+ },
+ {
+  "country": "Jordan",
+  "clues": [
+   "A rose-red city, half as old as time, is carved into its desert cliffs at Petra.",
+   "Its royal family claims descent from the Prophet Muhammad.",
+   "The Dead Sea, the lowest point on the earth's surface, laps its western edge.",
+   "Its flag is black, white and green stripes with a red triangle and a seven-pointed star.",
+   "About 11 million people; the capital is Amman, and it borders Saudi Arabia, Iraq, Syria, Israel and the Palestinian territories."
+  ]
+ },
+ {
+  "country": "Maldives",
+  "clues": [
+   "It is the lowest-lying country on earth, averaging little more than a metre above the waves.",
+   "Nearly 1,200 coral islands are scattered across its stretch of the Indian Ocean.",
+   "In 2009 it held the world's first underwater cabinet meeting, to highlight rising seas.",
+   "Its flag is red with a green rectangle bearing a white crescent.",
+   "About 520,000 people; the capital is Malé, one of the world's most crowded islands, and it lies southwest of Sri Lanka."
+  ]
+ },
+ {
+  "country": "Georgia",
+  "clues": [
+   "Winemaking here goes back some 8,000 years — the oldest evidence anywhere on earth.",
+   "It calls itself Sakartvelo, and its flowing alphabet resembles no other.",
+   "Joseph Stalin was born in its town of Gori.",
+   "Its flag is white with five red crosses, one large and four small.",
+   "About 3.7 million people; the capital is Tbilisi, and it borders Russia, Azerbaijan, Armenia and Turkey."
+  ]
+ },
+ {
+  "country": "Armenia",
+  "clues": [
+   "In the year 301 it became the first nation to adopt Christianity as its state religion.",
+   "Its alphabet, invented in the year 405, still has 39 letters.",
+   "The mountain that crowns its national identity, Ararat, actually stands across the border in Turkey.",
+   "Its flag is three horizontal stripes: red, blue and orange.",
+   "About 3 million people; the capital is Yerevan, and it is landlocked between Turkey, Georgia, Azerbaijan and Iran."
+  ]
+ },
+ {
+  "country": "Azerbaijan",
+  "clues": [
+   "It is called the Land of Fire, for its naturally burning gas vents such as Yanar Dag.",
+   "Its capital on the Caspian Sea was the world's first oil boomtown.",
+   "Nearly half of the world's mud volcanoes pockmark its coastline.",
+   "Its flag is blue, red and green with a white crescent and an eight-pointed star.",
+   "About 10 million people; the capital is Baku, and it borders Russia, Georgia, Armenia, Iran and Turkey's Nakhchivan exclave."
+  ]
+ },
+ {
+  "country": "Egypt",
+  "clues": [
+   "A river runs through it, and the monuments along that river predate most nations' entire histories.",
+   "Its great pyramid was the tallest structure on earth for nearly four thousand years.",
+   "Hieroglyphs of kings and gods cover its temples; the Rosetta Stone that unlocked them was found at its delta.",
+   "Its flag is red, white and black with a golden eagle at the centre.",
+   "About 110 million people; the capital is Cairo, Africa's largest, and it bridges Africa and Asia across the Sinai peninsula."
+  ]
+ },
+ {
+  "country": "Morocco",
+  "clues": [
+   "One of its cities, Chefchaouen, is painted blue from wall to wall.",
+   "A 1942 film made its largest city immortal, and its great mosque stands partly over the Atlantic.",
+   "It is the world's leading exporter of phosphate rock.",
+   "At the Strait of Gibraltar it comes within about 13 kilometres of Europe.",
+   "About 38 million people; the capital is Rabat, and it borders Algeria and the disputed Western Sahara."
+  ]
+ },
+ {
+  "country": "Tunisia",
+  "clues": [
+   "A desert town there gave its name to the homeworld of Luke Skywalker in Star Wars.",
+   "Ancient Carthage, Hannibal's city, stood where its capital now sprawls.",
+   "It is the smallest country in North Africa.",
+   "Its flag is red with a white disc bearing a red crescent and star.",
+   "About 12 million people; the capital is Tunis, and it is sandwiched between Algeria and Libya on the Mediterranean."
+  ]
+ },
+ {
+  "country": "Algeria",
+  "clues": [
+   "Since a neighbour split in two in 2011, it has been Africa's largest country by area.",
+   "More than four-fifths of its land lies within the Sahara.",
+   "It won independence from France in 1962 after an eight-year war.",
+   "Its flag is green and white halves with a red crescent and star.",
+   "About 46 million people; the capital is Algiers, and it borders Morocco, Mauritania, Mali, Niger, Libya and Tunisia."
+  ]
+ },
+ {
+  "country": "Libya",
+  "clues": [
+   "It has the longest Mediterranean coastline of any single country.",
+   "More than nine-tenths of it is desert; almost everyone lives near the coast.",
+   "It was ruled for 42 years by a colonel who styled himself Brother Leader, until 2011.",
+   "Its flag — red, black and green with a crescent and star — was revived after his fall.",
+   "About 7 million people; the capital is Tripoli, and it borders Tunisia, Algeria, Niger, Chad, Sudan and Egypt."
+  ]
+ },
+ {
+  "country": "Sudan",
+  "clues": [
+   "It has more pyramids than Egypt — around 250, built by the ancient Kingdom of Kush.",
+   "It was Africa's largest country until 2011, when its south broke away.",
+   "The Blue Nile and White Nile merge at its capital.",
+   "Its flag is red, white and black stripes with a green triangle at the hoist.",
+   "About 48 million people; the capital is Khartoum, and it borders Egypt, Libya, Chad, the Central African Republic, South Sudan, Ethiopia and Eritrea."
+  ]
+ },
+ {
+  "country": "Ethiopia",
+  "clues": [
+   "It keeps its own calendar and clock — running years behind the West, with the day counted from dawn.",
+   "Coffee was first discovered here, in a region called Kaffa.",
+   "It humbled an invading Italian army at the battle of Adwa in 1896, and so avoided colonisation.",
+   "Its flag is green, yellow and red with a blue disc and star.",
+   "About 126 million people, Africa's second most populous; the capital is Addis Ababa, and it borders Eritrea, Djibouti, Somalia, Kenya, South Sudan and Sudan."
+  ]
+ },
+ {
+  "country": "Kenya",
+  "clues": [
+   "The word 'safari' is Swahili, coined for the journeys taken here.",
+   "Its Great Rift Valley has yielded some of the oldest hominid fossils ever found.",
+   "Its runners dominate middle- and long-distance races worldwide.",
+   "Its flag is black, red and green stripes with a Maasai shield and crossed spears.",
+   "About 55 million people; the capital is Nairobi, and it borders Tanzania, Uganda, South Sudan, Ethiopia and Somalia."
+  ]
+ },
+ {
+  "country": "Tanzania",
+  "clues": [
+   "Africa's highest mountain, Kilimanjaro, rises alone from its plains near the equator.",
+   "Its name welds together Tanganyika and Zanzibar, which united in 1964.",
+   "The Serengeti hosts the largest overland migration of animals on earth.",
+   "Its flag is green, black and blue divided by yellow diagonals.",
+   "About 67 million people; the capital is Dodoma, though Dar es Salaam is the largest city, and it borders eight countries from Kenya to Mozambique."
+  ]
+ },
+ {
+  "country": "Uganda",
+  "clues": [
+   "Winston Churchill called it 'the pearl of Africa'.",
+   "The Nile leaves Lake Victoria at Jinja, in this country.",
+   "Roughly half of the world's remaining mountain gorillas live in its forests.",
+   "Its flag is black, yellow and red stripes with a grey crowned crane at the centre.",
+   "About 48 million people; the capital is Kampala, and it borders Kenya, Tanzania, Rwanda, the Democratic Republic of the Congo and South Sudan."
+  ]
+ },
+ {
+  "country": "Rwanda",
+  "clues": [
+   "It is known as the land of a thousand hills.",
+   "In 1994 a genocide here killed around 800,000 people in a hundred days.",
+   "Plastic bags have been banned there since 2008; the streets are famously spotless.",
+   "Its parliament has one of the world's highest shares of women, over 60 per cent.",
+   "About 14 million people; the capital is Kigali, and it is landlocked between Uganda, Tanzania, Burundi and the Democratic Republic of the Congo."
+  ]
+ },
+ {
+  "country": "Nigeria",
+  "clues": [
+   "Roughly one in every five Africans is its citizen.",
+   "Its film industry, Nollywood, is among the most prolific in the world.",
+   "Afrobeats stars from its largest city top charts around the globe.",
+   "Its flag is simply green, white and green vertical stripes.",
+   "About 220 million people; the capital is Abuja, though Lagos is far larger, and it borders Benin, Niger, Chad and Cameroon."
+  ]
+ },
+ {
+  "country": "Ghana",
+  "clues": [
+   "In 1957 it became the first colony south of the Sahara to win independence.",
+   "Its coast is lined with European-built forts, first for gold, then for slaves.",
+   "It is the world's second-largest producer of cocoa.",
+   "Its flag is red, yellow and green with a black star — the same star as its football team's nickname.",
+   "About 34 million people; the capital is Accra, and it borders Côte d'Ivoire, Burkina Faso and Togo."
+  ]
+ },
+ {
+  "country": "Senegal",
+  "clues": [
+   "Debates about whose jollof rice is best burn fiercest in West Africa, and this country has a claim.",
+   "For decades the Paris–Dakar rally ended in its capital.",
+   "Gorée Island, just offshore, was a departure point of the Atlantic slave trade.",
+   "Its flag is green, yellow and red with a green star at the centre.",
+   "About 18 million people; the capital is Dakar, the westernmost city on mainland Africa, and it almost entirely encloses the Gambia."
+  ]
+ },
+ {
+  "country": "Ivory Coast",
+  "clues": [
+   "It grows around 40 per cent of the world's cocoa.",
+   "Its largest city, Abidjan, has been called the Paris of West Africa.",
+   "A footballer from it, Didier Drogba, is credited with helping to calm a civil war.",
+   "Its flag is orange, white and green vertical stripes.",
+   "About 29 million people; its official capital is Yamoussoukro, though Abidjan remains the seat of government, and it borders Liberia, Guinea, Mali, Burkina Faso and Ghana."
+  ]
+ },
+ {
+  "country": "Cameroon",
+  "clues": [
+   "It is called 'Africa in miniature', holding rainforest, desert, mountains and coast in one country.",
+   "Its football team, the Indomitable Lions, were the first African side to reach a World Cup quarter-final, in 1990.",
+   "Both French and English are official, a legacy of two colonial masters.",
+   "Its flag is green, red and yellow stripes with a yellow star.",
+   "About 28 million people; the capital is Yaoundé, and it borders Nigeria, Chad, the Central African Republic, the Republic of the Congo, Gabon and Equatorial Guinea."
+  ]
+ },
+ {
+  "country": "Democratic Republic of the Congo",
+  "clues": [
+   "It is the most populous French-speaking country in the world — larger than France itself.",
+   "Its great river is the deepest on earth, in places over 200 metres.",
+   "Its rainforest is the second-largest in the world, after the Amazon's.",
+   "It supplies roughly two-thirds of the world's cobalt, vital for batteries.",
+   "About 100 million people; the capital is Kinshasa, which faces Brazzaville across the river, and it borders nine countries."
+  ]
+ },
+ {
+  "country": "Angola",
+  "clues": [
+   "Oil and diamonds fund its state; its civil war dragged on for 27 years until 2002.",
+   "Portuguese is its official language, and its capital has ranked among the priciest cities for expatriates.",
+   "Its flag is red and black with a golden gear, machete and star.",
+   "The Kalandula Falls on its Lucala river are among Africa's largest by volume.",
+   "About 37 million people; the capital is Luanda, and it borders Namibia, Zambia and the Democratic Republic of the Congo."
+  ]
+ },
+ {
+  "country": "Zambia",
+  "clues": [
+   "The Victoria Falls thunder on its southern border.",
+   "It is one of the world's largest producers of copper.",
+   "Its currency, the kwacha, means 'dawn' — a nod to independence.",
+   "Its flag is green with a fish eagle above a block of red, black and orange.",
+   "About 21 million people; the capital is Lusaka, and this landlocked country borders eight states, from the Democratic Republic of the Congo to Zimbabwe."
+  ]
+ },
+ {
+  "country": "Zimbabwe",
+  "clues": [
+   "Its name means 'houses of stone', after a walled medieval city of great stone enclosures.",
+   "The smoke that thunders — Mosi-oa-Tunya — is what locals call the falls it shares with a southern neighbour.",
+   "In 2008 its inflation ran so wild that it printed a 100-trillion-dollar banknote.",
+   "Its flag is green, yellow, red and black stripes with a soapstone bird emblem.",
+   "About 17 million people; the capital is Harare, and it is landlocked between South Africa, Botswana, Zambia and Mozambique."
+  ]
+ },
+ {
+  "country": "Mozambique",
+  "clues": [
+   "Its flag is the only national flag in the world bearing a modern assault rifle.",
+   "It is named after an island off its own coast.",
+   "Portuguese is its official language, and its long coastline faces the Indian Ocean.",
+   "Its Gorongosa National Park is one of the great restoration stories in conservation.",
+   "About 34 million people; the capital is Maputo, and it borders Tanzania, Malawi, Zambia, Zimbabwe, South Africa and Eswatini."
+  ]
+ },
+ {
+  "country": "Namibia",
+  "clues": [
+   "It has the world's oldest desert, and some of its tallest sand dunes.",
+   "It was a German colony, then South African territory, gaining independence only in 1990.",
+   "At roughly three people per square kilometre, it is one of the emptiest countries on earth.",
+   "Its flag is blue, red and green diagonals with a golden sun.",
+   "About 3 million people; the capital is Windhoek, and it borders South Africa, Botswana, Angola and Zambia."
+  ]
+ },
+ {
+  "country": "Botswana",
+  "clues": [
+   "It is home to roughly a third of all the elephants in Africa.",
+   "At independence in 1966 it was among the world's poorest countries; diamonds made it a quiet success story.",
+   "Its currency, the pula, means 'rain' — the highest blessing in a dry land.",
+   "The Okavango Delta, a river that never reaches the sea, spreads across its north.",
+   "About 2.7 million people; the capital is Gaborone, and it is landlocked between South Africa, Namibia, Zambia and Zimbabwe."
+  ]
+ },
+ {
+  "country": "South Africa",
+  "clues": [
+   "It keeps three capitals — one each for the executive, the parliament and the courts.",
+   "It has a dozen official languages, sign language included.",
+   "It is the only country to have built nuclear weapons and then dismantled them of its own accord.",
+   "Table Mountain watches over Cape Town, and the Big Five roam the Kruger park.",
+   "About 60 million people; it borders Namibia, Botswana, Zimbabwe, Mozambique and Eswatini, and entirely encloses one other country."
+  ]
+ },
+ {
+  "country": "Lesotho",
+  "clues": [
+   "It is the only country in the world that lies entirely above 1,000 metres in elevation.",
+   "It is completely surrounded by one single neighbour.",
+   "Its people are famous for conical straw hats and heavy patterned blankets, worn whatever the weather.",
+   "Its flag is blue, white and green with a black mokorotlo hat.",
+   "About 2.3 million people; the capital is Maseru, and it is an enclave entirely within South Africa."
+  ]
+ },
+ {
+  "country": "Malawi",
+  "clues": [
+   "It was called Nyasaland until 1964, and is nicknamed 'the warm heart of Africa'.",
+   "Its great lake holds more species of fish than any other lake on earth.",
+   "It is among the world's least-developed countries, yet consistently rated among the friendliest.",
+   "Its flag is black, red and green with a rising red sun.",
+   "About 21 million people; the capital is Lilongwe, and it is landlocked between Tanzania, Zambia and Mozambique."
+  ]
+ },
+ {
+  "country": "Madagascar",
+  "clues": [
+   "Around nine-tenths of its wildlife is found nowhere else on earth.",
+   "It drifted from other landmasses tens of millions of years ago, letting life evolve in isolation.",
+   "More than a hundred species of lemur live wild only here.",
+   "Its flag is white, red and green — a white band at the hoist, red and green to the fly.",
+   "About 30 million people; the capital is Antananarivo, and it is the world's fourth-largest island, off southeast Africa."
+  ]
+ },
+ {
+  "country": "Mauritius",
+  "clues": [
+   "Mark Twain wrote that heaven was copied from this place.",
+   "The dodo lived here — and died out here, by around 1681.",
+   "Off its southwest coast, sand and silt create the illusion of an underwater waterfall.",
+   "Its flag is four horizontal stripes: red, blue, yellow and green.",
+   "About 1.3 million people; the capital is Port Louis, and it is an island nation east of Madagascar."
+  ]
+ },
+ {
+  "country": "Cape Verde",
+  "clues": [
+   "Its Portuguese name means 'green cape', though its volcanic islands are often dry and golden.",
+   "It is an Atlantic archipelago some 570 kilometres west of Senegal.",
+   "Cesária Évora, the barefoot diva of morna music, was its most famous voice.",
+   "Its flag is blue with stripes and a ring of ten stars for its main islands.",
+   "About 600,000 people; the capital is Praia, on the island of Santiago, and it has no land borders."
+  ]
+ },
+ {
+  "country": "Mali",
+  "clues": [
+   "Timbuktu, once a byword for the middle of nowhere, is a real city here — and was once a great seat of learning.",
+   "Its medieval emperor Mansa Musa is often called the richest man who ever lived.",
+   "The Dogon people build their villages into the Bandiagara cliffs.",
+   "Its flag is green, yellow and red vertical stripes.",
+   "About 23 million people; the capital is Bamako, and it borders seven countries, from Algeria to Côte d'Ivoire."
+  ]
+ },
+ {
+  "country": "Equatorial Guinea",
+  "clues": [
+   "It is the only African country with Spanish as an official language.",
+   "Its capital sits not on the mainland but on an island, Bioko.",
+   "Oil found in the 1990s made it suddenly rich — at least for a few.",
+   "Its flag is green, white and red with a pale blue triangle at the hoist.",
+   "About 1.7 million people; the capital is Malabo, and its mainland territory, Río Muni, borders Cameroon and Gabon."
+  ]
+ },
+ {
+  "country": "United States",
+  "clues": [
+   "It operates the world's largest economy and awards more Nobel prizes than any other nation.",
+   "It contains nearly every climate on earth, from Arctic tundra to tropical rainforest.",
+   "Its constitution is the oldest written national constitution still in force.",
+   "Its flag carries 50 stars and 13 stripes.",
+   "About 335 million people; the capital is Washington, D.C., and its only land borders are with Canada and Mexico."
+  ]
+ },
+ {
+  "country": "Canada",
+  "clues": [
+   "It holds more lakes than all the other countries of the world combined.",
+   "Its coastline is by far the longest of any country on earth.",
+   "Maple syrup, ice hockey and profuse apology are the stereotypes — and they mostly hold.",
+   "The leaf on its flag has eleven points.",
+   "About 40 million people; the capital is Ottawa, and its only land border is with the United States."
+  ]
+ },
+ {
+  "country": "Mexico",
+  "clues": [
+   "It gave the world chocolate, vanilla, tomatoes, chillies, maize and avocados.",
+   "Its capital is slowly sinking, by as much as half a metre a year, as it drains the lake bed beneath it.",
+   "It has the largest Spanish-speaking population of any country.",
+   "Its flag is green, white and red with an eagle on a cactus, devouring a serpent.",
+   "About 130 million people; the capital is Mexico City, one of the world's largest, and it borders the United States, Guatemala and Belize."
+  ]
+ },
+ {
+  "country": "Guatemala",
+  "clues": [
+   "The greatest cities of the Maya, Tikal among them, rose in its northern jungles.",
+   "It is the most populous country in Central America.",
+   "Its currency and its national bird share a name: the resplendent quetzal.",
+   "Its flag is sky-blue and white vertical stripes with a coat of arms at the centre.",
+   "About 18 million people; the capital is Guatemala City, and it borders Mexico, Belize, Honduras and El Salvador."
+  ]
+ },
+ {
+  "country": "Belize",
+  "clues": [
+   "It is the only country in Central America with English as its official language.",
+   "A perfectly circular marine sinkhole, the Great Blue Hole, lies off its coast.",
+   "It guards the largest barrier reef in the northern hemisphere.",
+   "Its flag is blue with red stripes and a coat of arms flanked by two woodcutters.",
+   "About 400,000 people; its capital is Belmopan, one of the world's smallest capital cities, and it borders Mexico and Guatemala."
+  ]
+ },
+ {
+  "country": "El Salvador",
+  "clues": [
+   "In 2021 it became the first country to adopt bitcoin as legal tender.",
+   "It is the only country in Central America without a coastline on the Caribbean.",
+   "It is called the land of volcanoes, with more than twenty of them.",
+   "Its flag is blue and white stripes, echoing the old Central American federation.",
+   "About 6.5 million people; the capital is San Salvador, and it borders only Guatemala and Honduras."
+  ]
+ },
+ {
+  "country": "Costa Rica",
+  "clues": [
+   "It abolished its army in 1949 and has no standing military.",
+   "Its name means 'rich coast', given by Columbus hoping for gold; today the riches are forests and wildlife.",
+   "It generates nearly all its electricity from renewable sources and regularly tops happiness rankings.",
+   "'Pura vida' is its greeting, farewell and philosophy all at once.",
+   "About 5 million people; the capital is San José, and it borders Nicaragua and Panama."
+  ]
+ },
+ {
+  "country": "Panama",
+  "clues": [
+   "An 82-kilometre waterway here joins two oceans and carries a sizable share of world shipping.",
+   "It is the only place on earth where one can watch the sun rise over the Pacific and set over the Atlantic.",
+   "Its flag is divided into quarters of white, red and blue, with stars.",
+   "Its capital's old quarter, Casco Viejo, is a tangle of colonial balconies and plazas.",
+   "About 4.5 million people; the capital is Panama City, and it borders Costa Rica and Colombia."
+  ]
+ },
+ {
+  "country": "Cuba",
+  "clues": [
+   "It is the largest island in the Caribbean.",
+   "American cars from the 1950s still rumble through its streets, kept alive by ingenuity.",
+   "Cigars, rum and salsa are its famous exports.",
+   "Its flag is blue and white stripes with a red triangle and white star at the hoist.",
+   "About 11 million people; the capital is Havana, and it lies less than 150 kilometres from Florida."
+  ]
+ },
+ {
+  "country": "Jamaica",
+  "clues": [
+   "It gave the world reggae, and reggae's most famous ambassador.",
+   "Its sprinters, one named Bolt above all, have dominated the track for a generation.",
+   "Coffee grown on its misty blue mountains is among the most prized in the world.",
+   "Its flag is green, gold and black diagonals, and its motto is 'Out of many, one people'.",
+   "About 2.8 million people; the capital is Kingston, and it lies south of Cuba."
+  ]
+ },
+ {
+  "country": "Haiti",
+  "clues": [
+   "In 1804 it became the first nation ever born of a successful slave revolt — and the first black republic.",
+   "It shares the island of Hispaniola with its eastern neighbour.",
+   "It was once the richest colony in the world, producing much of Europe's sugar.",
+   "Its flag is blue and red halves bearing a coat of arms.",
+   "About 12 million people; the capital is Port-au-Prince, and vodou is officially recognised alongside Christianity."
+  ]
+ },
+ {
+  "country": "Dominican Republic",
+  "clues": [
+   "The oldest permanent European settlement in the Americas, founded in 1496, stands in its capital.",
+   "Its all-inclusive beach resorts, Punta Cana chief among them, are a holiday staple.",
+   "More major-league baseball players are produced here than anywhere outside the United States.",
+   "Its flag is a quartered blue-and-red shield with a white cross and a Bible.",
+   "About 11 million people; the capital is Santo Domingo, and it shares the island of Hispaniola with Haiti."
+  ]
+ },
+ {
+  "country": "Bahamas",
+  "clues": [
+   "Its waters are famed as the clearest in the world, glowing turquoise over white sand.",
+   "One of its cays is home to a beach-full of feral pigs that swim out to boats.",
+   "It was a British colony, and it still drives on the left.",
+   "Its flag is aquamarine, gold and black.",
+   "About 400,000 people; the capital is Nassau, and it is an archipelago of some 700 islands off the coast of Florida."
+  ]
+ },
+ {
+  "country": "Barbados",
+  "clues": [
+   "Its most famous daughter is a global pop star, now declared a national hero.",
+   "In 2021 it removed the Queen and became a republic.",
+   "It is the easternmost island in the Caribbean.",
+   "Its flag is blue, gold and blue with a broken trident at the centre.",
+   "About 280,000 people; the capital is Bridgetown, and the island sits alone in the Atlantic, east of the Windward chain."
+  ]
+ },
+ {
+  "country": "Trinidad and Tobago",
+  "clues": [
+   "The steelpan — often called the only major acoustic instrument invented in the twentieth century — was born here.",
+   "Its carnival is billed by its devotees as the greatest show on earth.",
+   "It has the world's largest natural deposit of asphalt, the Pitch Lake.",
+   "Its flag is red with a black diagonal edged in white.",
+   "About 1.5 million people; the capital is Port of Spain, and the twin islands sit just off the coast of Venezuela."
+  ]
+ },
+ {
+  "country": "Colombia",
+  "clues": [
+   "It is one of the most biodiverse countries on earth, and the only one in South America with coasts on two oceans.",
+   "It is the world's leading source of emeralds.",
+   "Its Nobel laureate, Gabriel García Márquez, filled its towns with magical realism.",
+   "Its flag is yellow over blue over red, the yellow taking up half the height.",
+   "About 52 million people; the capital is Bogotá, high in the Andes, and it borders Venezuela, Brazil, Peru, Ecuador and Panama."
+  ]
+ },
+ {
+  "country": "Venezuela",
+  "clues": [
+   "The world's highest waterfall, Angel Falls, plunges nearly a kilometre from its tabletop mountains.",
+   "Its name, 'little Venice', came from stilt villages its explorers mistook for the Italian city.",
+   "It sits atop the world's largest proven oil reserves.",
+   "Its flag is yellow, blue and red with an arc of white stars.",
+   "About 28 million people; the capital is Caracas, and it borders Colombia, Brazil and Guyana."
+  ]
+ },
+ {
+  "country": "Ecuador",
+  "clues": [
+   "It is named after the invisible line that crosses it.",
+   "The islands that taught Darwin about evolution belong to it, 1,000 kilometres offshore.",
+
+   "It is the world's largest exporter of bananas.",
+   "Its flag is yellow, blue and red — near-identical to two neighbours' banners.",
+   "About 18 million people; the capital is Quito, whose centre was among the first World Heritage sites ever listed, and it borders Colombia and Peru."
+  ]
+ },
+ {
+  "country": "Peru",
+  "clues": [
+   "A lost Inca city, Machu Picchu, sits among its clouds.",
+   "Lake Titicaca, the highest navigable lake in the world, straddles its border.",
+   "Its cuisine — ceviche above all — is now counted among the world's finest.",
+   "Its flag is red and white vertical stripes.",
+   "About 34 million people; the capital is Lima, and it borders Ecuador, Colombia, Brazil, Bolivia and Chile."
+  ]
+ },
+ {
+  "country": "Bolivia",
+  "clues": [
+   "The world's largest salt flat spreads across its southwest, turning into a giant mirror after rain.",
+   "Its seat of government, La Paz, sits at 3,600 metres; its constitutional capital is Sucre.",
+   "It lost its coastline in a nineteenth-century war and has been landlocked ever since.",
+   "Its flag is red, yellow and green stripes with the state emblem.",
+   "About 12 million people; it borders Brazil, Peru, Chile, Argentina and Paraguay."
+  ]
+ },
+ {
+  "country": "Brazil",
+  "clues": [
+   "It is the only Portuguese-speaking country in the Americas.",
+   "It holds about sixty per cent of the Amazon rainforest.",
+   "Its carnival in Rio draws millions; its footballers have won a record five World Cups.",
+   "Its flag is green with a yellow rhombus and a blue globe reading 'Ordem e Progresso'.",
+   "About 215 million people, the largest in South America; the capital is Brasília, and it borders every other country on the continent except Chile and Ecuador."
+  ]
+ },
+ {
+  "country": "Chile",
+  "clues": [
+   "It is the world's longest country, stretching some 4,300 kilometres from north to south.",
+   "Its Atacama Desert is the driest place on earth; some weather stations there have never recorded rain.",
+   "It mines more copper than any other country.",
+   "Easter Island, with its great stone moai, belongs to it, far out in the Pacific.",
+   "About 20 million people; the capital is Santiago, and the country is a ribbon between the Andes and the sea."
+  ]
+ },
+ {
+  "country": "Argentina",
+  "clues": [
+   "Tango was born in the back streets of its capital.",
+   "It produced the two most celebrated footballers of all time, Maradona and Messi.",
+   "Its name comes from the Latin for silver.",
+   "Its beef, its Mendoza wines and its Patagonian wilderness headline every travel guide.",
+   "About 46 million people; the capital is Buenos Aires, and it borders Chile, Bolivia, Paraguay, Brazil and Uruguay."
+  ]
+ },
+ {
+  "country": "Uruguay",
+  "clues": [
+   "It hosted and won the first football World Cup, in 1930.",
+   "Its name, in Guaraní, means 'river of painted birds'.",
+   "It legalised same-sex marriage, abortion and cannabis well ahead of most of the world.",
+   "Its flag has nine stripes and a golden sun with a face.",
+   "About 3.5 million people; the capital is Montevideo, and it lies between Argentina and Brazil."
+  ]
+ },
+ {
+  "country": "Paraguay",
+  "clues": [
+   "One of the world's most powerful dams, Itaipu, sits on its border — and most of its output is exported.",
+   "An indigenous language, Guaraní, is spoken by nearly everyone alongside Spanish.",
+   "It lost perhaps half its population in the War of the Triple Alliance of the 1860s.",
+   "Its flag is the only national flag with a different emblem on each side.",
+   "About 7 million people; the capital is Asunción, and it is landlocked between Bolivia, Brazil and Argentina."
+  ]
+ },
+ {
+  "country": "Guyana",
+  "clues": [
+   "It is the only English-speaking country in South America.",
+   "Kaieteur Falls, its flagship wonder, is one of the most powerful single-drop waterfalls on earth.",
+   "Its name means 'land of many waters'.",
+   "Its flag is green with a yellow-and-white arrowhead and red-and-black trim — the Golden Arrowhead.",
+   "About 800,000 people; the capital is Georgetown, and offshore oil finds have lately made it the world's fastest-growing economy."
+  ]
+ },
+ {
+  "country": "Suriname",
+  "clues": [
+   "It is the smallest country in South America, and one of the most forested — over ninety per cent jungle.",
+   "Dutch is its official language, a leftover of colonial rule from The Hague.",
+   "Its people are a striking mix of South Asian, African, Javanese, Chinese and Indigenous descent.",
+   "Its flag is green and white bands with a wide red one and a golden star.",
+   "About 600,000 people; the capital is Paramaribo, and it borders Guyana, Brazil and French Guiana."
+  ]
+ },
+ {
+  "country": "Australia",
+  "clues": [
+   "It has more kangaroos than people.",
+   "It is the only country that is also a continent.",
+   "Its Great Barrier Reef is the largest living structure on earth.",
+   "Its flag is blue with the Union Jack, a federation star and the Southern Cross.",
+   "About 27 million people; the capital is Canberra — not Sydney or Melbourne — and it is the sixth-largest country on earth."
+  ]
+ },
+ {
+  "country": "New Zealand",
+  "clues": [
+   "In 1893 it became the first country in the world to give women the vote.",
+   "It has roughly five sheep for every person.",
+   "The haka, performed before its rugby matches, is its most famous spectacle.",
+   "Middle-earth, as seen in the films, was shot entirely within its borders.",
+   "About 5 million people; the capital is Wellington, and the country lies southeast of Australia."
+  ]
+ },
+ {
+  "country": "Fiji",
+  "clues": [
+   "It is an archipelago of more than 300 islands, ringed with soft coral.",
+   "Its people greet one another with a single word: 'bula'.",
+   "Its rugby sevens side took Olympic gold in 2016, and the nation wept.",
+   "Its flag is pale blue with the Union Jack and a shield.",
+   "About 900,000 people; the capital is Suva, and it lies in the South Pacific between Vanuatu and Tonga."
+  ]
+ },
+ {
+  "country": "Papua New Guinea",
+  "clues": [
+   "More than 800 languages are spoken here — more than in any other country.",
+   "It occupies the eastern half of the world's second-largest island.",
+   "Its flag is divided diagonally, bearing a bird of paradise and the Southern Cross.",
+   "Tribal cultures with more than a thousand distinct groups survive across its highlands.",
+   "About 10 million people; the capital is Port Moresby, and the country lies north of its former ruler, Australia."
+  ]
+ },
+ {
+  "country": "Solomon Islands",
+  "clues": [
+   "One of the Pacific War's pivotal battles, Guadalcanal, was fought on its soil.",
+   "It is a scattering of nearly a thousand islands, most of them uninhabited.",
+   "Pidgin English is the everyday lingua franca among its many language groups.",
+   "Its flag is blue and green diagonals with a yellow stripe and five stars.",
+   "About 750,000 people; the capital is Honiara, and the chain lies east of Papua New Guinea."
+  ]
+ },
+ {
+  "country": "Vanuatu",
+  "clues": [
+   "The United Nations ranks it the most natural-disaster-prone country on earth.",
+   "Until 1980 it was ruled jointly by Britain and France under the strangest colonial arrangement going, the New Hebrides condominium.",
+   "Land diving — men leaping from towers with vines tied to their ankles — is the original bungee jump, a harvest ritual here.",
+   "Its flag is black, red and green with a golden Y and a boar's tusk emblem.",
+   "About 300,000 people; the capital is Port Vila, and the island chain lies east of Australia, west of Fiji."
+  ]
+ },
+ {
+  "country": "Samoa",
+  "clues": [
+   "In 2011 it skipped an entire day, jumping the international date line to align with its trading partners.",
+   "Robert Louis Stevenson spent his final years here and is buried on its slopes.",
+   "Fa'a Sāmoa — the Samoan way — still governs family, village and church life.",
+   "Its flag is red with a blue canton of white stars.",
+   "About 220,000 people; the capital is Apia, and the islands lie northeast of Fiji."
+  ]
+ },
+ {
+  "country": "Tonga",
+  "clues": [
+   "It is the Pacific's only remaining kingdom, with a monarchy a thousand years old.",
+   "Its islands are among the first places on earth to see each new day.",
+   "Swimming with humpback whales is legal and famous in its waters.",
+   "Its flag is red with a white canton bearing a red cross.",
+   "About 100,000 people; the capital is Nuku'alofa, and the islands lie south of Samoa and east of Fiji."
+  ]
+ },
+ {
+  "country": "Palau",
+  "clues": [
+   "One of its lakes lets swimmers drift among millions of stingless jellyfish.",
+   "One of the Pacific War's fiercest battles, at Peleliu, was fought on its islands.",
+   "Its flag is pale blue with a yellow disc, set slightly off-centre like a full moon.",
+   "Its constitution bans nuclear weapons, written into a Compact of Free Association with the United States.",
+   "About 18,000 people — among the world's smallest nations; its capital is Ngerulmud, and it lies east of the Philippines."
+  ]
+ },
+ {
+  "country": "Kiribati",
+  "clues": [
+   "It is the only country in the world with territory in all four hemispheres.",
+   "It moved the international date line east in 1995 so its far islands would share a single day.",
+   "Most of its land lies less than two metres above the sea, making it the poster child for climate change.",
+   "Its flag is red with a frigatebird, a rising golden sun and blue-and-white waves.",
+   "About 130,000 people; the capital is Tarawa, and its islands — once called the Gilberts — straddle the equator in the central Pacific."
+  ]
+ },
+ {
+  "country": "Tuvalu",
+  "clues": [
+   "It is the world's fourth-smallest country, and among those most endangered by rising seas.",
+   "It earns millions of dollars a year leasing its internet domain, '.tv'.",
+   "It has proposed preserving itself as a 'digital nation' should the ocean take the land.",
+   "Its flag is pale blue with the Union Jack and nine yellow stars.",
+   "About 11,000 people; the capital is Funafuti, and the atolls lie midway between Hawaii and Australia."
+  ]
+ },
+ {
+  "country": "Nauru",
+  "clues": [
+   "It is the world's smallest republic and the smallest island country.",
+   "It grew rich on phosphate — fossilised bird droppings — and spent it nearly as fast.",
+   "It has no official capital; the government sits in the Yaren district.",
+   "Its flag is blue with a narrow yellow stripe and a white twelve-pointed star.",
+   "About 12,000 people; it sits in the Pacific northeast of Papua New Guinea, and was once named Pleasant Island."
+  ]
+ },
+ {
+  "country": "Marshall Islands",
+  "clues": [
+   "It was ground zero for dozens of post-war nuclear tests, at Bikini and Enewetak atolls.",
+   "A famous two-piece swimsuit was named after one of its atolls.",
+   "Its navigators read the sea with stick charts made of palm ribs and shells.",
+   "Its flag is blue with orange and white rays and a white star.",
+   "About 40,000 people; the capital is Majuro, and the nation of 29 atolls lies between Hawaii and the Philippines."
+  ]
+ }
+]
