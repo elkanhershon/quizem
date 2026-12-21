@@ -40,6 +40,9 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
         ) : <span className="masthead-spacer" />}
         <div className="wordmark">
           <div className="logo-cat-wrap">
+            <span className="logo-bubble-slot">
+              <span key={quote} className="meow-bubble" style={{ fontSize: quoteSize }}>{quote}</span>
+            </span>
             <span className="logo-img-box">
               <img
                 className="masthead-img"
@@ -60,7 +63,6 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
                   }}
                 />
               ))}
-              <span key={quote} className="meow-bubble" style={{ fontSize: quoteSize }}>{quote}</span>
             </span>
           </div>
           {dateLine && <p className="dateline">{dateLine}</p>}

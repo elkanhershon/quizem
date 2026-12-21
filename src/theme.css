@@ -90,8 +90,9 @@ button { font-family: var(--font-ui); cursor: pointer; }
 }
 .masthead .back-link:hover { border-bottom-color: var(--burgundy); }
 .masthead .wordmark { text-align: center; flex: 1; min-width: 0; }
-.logo-cat-wrap { position: relative; }
-.logo-img-box { position: relative; display: block; width: min(100%, 420px); margin: 0 auto; line-height: 0; }
+.logo-cat-wrap { position: relative; display: flex; justify-content: center; align-items: flex-start; }
+.logo-bubble-slot { position: relative; flex: none; width: 0; height: 0; }
+.logo-img-box { position: relative; display: block; width: min(420px, 100%); line-height: 0; }
 .masthead-img { display: block; width: 100%; height: auto; }
 .eyelid {
   position: absolute;
@@ -107,9 +108,10 @@ button { font-family: var(--font-ui); cursor: pointer; }
 }
 .meow-bubble {
   position: absolute;
-  left: 0;
-  bottom: 0;
-  max-width: min(72vw, 320px);
+  top: 34px;
+  right: 10px;
+  width: 160px;
+  max-width: 160px;
   background: rgba(255, 255, 255, 0.97);
   border: 2.5px solid #000;
   border-radius: 14px;
@@ -121,7 +123,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
   text-align: center;
   color: #000;
   animation: meowPop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1) both;
-  transform-origin: 85% 100%;
+  transform-origin: 100% 50%;
   pointer-events: none;
   z-index: 2;
 }
@@ -132,17 +134,37 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .meow-bubble::after {
   content: '';
   position: absolute;
-  right: 18px;
-  top: -7px;
+  right: -7px;
+  top: 16px;
   width: 11px;
   height: 11px;
   background: #fff;
   border-right: 2.5px solid #000;
   border-bottom: 2.5px solid #000;
-  transform: rotate(225deg);
+  transform: rotate(-45deg);
 }
-@media (max-width: 620px) {
+/* Phones + tablets: not enough room beside the banner, so the bubble sits
+   above it, left-aligned, tail pointing down at the cat's mouth. */
+@media (max-width: 860px) {
   .masthead .masthead-spacer { width: 44px; }
+  .logo-cat-wrap { flex-direction: column; align-items: center; }
+  .logo-bubble-slot { width: auto; height: auto; align-self: flex-start; }
+  .meow-bubble {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: auto;
+    max-width: min(100%, 300px);
+    margin: 0 0 8px 2px;
+    transform-origin: 0% 100%;
+  }
+  .meow-bubble::after {
+    right: auto;
+    left: 22px;
+    top: auto;
+    bottom: -7px;
+    transform: rotate(45deg);
+  }
   .logo-img-box { width: min(100%, 300px); }
 }
 .masthead .dateline {
@@ -376,6 +398,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 
 /* ---- archive + stats ---- */
 .archive-list { display: grid; gap: 8px; }
+
 .archive-row {
   display: flex; justify-content: space-between; align-items: center;
   background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm);
@@ -398,7 +421,6 @@ button { font-family: var(--font-ui); cursor: pointer; }
   font-family: var(--font-ui);
   font-size: 13px;
   font-weight: 700;
-
   padding: 6px;
   line-height: 1.2;
   transition: background 0.12s ease, transform 0.1s ease;
