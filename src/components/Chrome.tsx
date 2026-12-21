@@ -12,7 +12,6 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
         ) : <span className="masthead-spacer" />}
         <div className="wordmark">
           <div className="logo-cat-wrap">
-            <span className="meow-bubble">meow!</span>
             <span className="logo-img-box">
               <img
                 className="masthead-img"
@@ -33,6 +32,7 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
                   }}
                 />
               ))}
+              <span className="meow-bubble">meow!</span>
             </span>
           </div>
           {dateLine && <p className="dateline">{dateLine}</p>}

@@ -61,7 +61,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .masthead {
   background: var(--paper);
   border-bottom: 1px solid var(--ink);
-  padding: 20px 16px 0;
+  padding: 10px 16px 0;
   position: sticky;
   top: 0;
   z-index: 40;
@@ -90,7 +90,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 }
 .masthead .back-link:hover { border-bottom-color: var(--burgundy); }
 .masthead .wordmark { text-align: center; flex: 1; min-width: 0; }
-.logo-cat-wrap { position: relative; padding-top: 36px; }
+.logo-cat-wrap { position: relative; }
 .logo-img-box { position: relative; display: block; width: min(100%, 420px); margin: 0 auto; line-height: 0; }
 .masthead-img { display: block; width: 100%; height: auto; }
 .eyelid {
@@ -108,7 +108,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .meow-bubble {
   position: absolute;
   left: 0;
-  top: 0;
+  bottom: 0;
   background: #fff;
   border: 2.5px solid #000;
   border-radius: 14px;
@@ -121,21 +121,21 @@ button { font-family: var(--font-ui); cursor: pointer; }
   white-space: nowrap;
   opacity: 0;
   transform: scale(0.4) rotate(-8deg);
-  transform-origin: 20% 100%;
+  transform-origin: 85% 0%;
   animation: meowCycle 9s infinite;
   pointer-events: none;
 }
 .meow-bubble::after {
   content: '';
   position: absolute;
-  left: 18px;
-  bottom: -8px;
+  right: 18px;
+  top: -7px;
   width: 11px;
   height: 11px;
   background: #fff;
   border-right: 2.5px solid #000;
   border-bottom: 2.5px solid #000;
-  transform: rotate(45deg);
+  transform: rotate(225deg);
 }
 @keyframes meowCycle {
   0%, 62% { opacity: 0; transform: scale(0.4) rotate(-8deg); }
@@ -146,7 +146,6 @@ button { font-family: var(--font-ui); cursor: pointer; }
 @media (max-width: 620px) {
   .masthead .masthead-spacer { width: 44px; }
   .logo-img-box { width: min(100%, 300px); }
-  .logo-cat-wrap { padding-top: 30px; }
   .meow-bubble { font-size: 14px; }
 }
 .masthead .dateline {
@@ -398,8 +397,8 @@ button { font-family: var(--font-ui); cursor: pointer; }
   background: #f0efeC;
   color: var(--ink);
   border: 1px solid var(--line);
-
   border-radius: var(--radius-sm);
+
   font-family: var(--font-ui);
   font-size: 13px;
   font-weight: 700;
@@ -638,5 +637,6 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .page-cat { display: flex; justify-content: center; margin: 28px 0 10px; }
 .section-label .cat { flex: none; }
 .result-cat { display: block; margin: 0 auto 16px; }
+.tile-cat { margin-top: 6px; }
 .preview-card { position: relative; }
 .preview-cat { position: absolute; top: -16px; right: 10px; }

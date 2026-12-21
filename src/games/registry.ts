@@ -19,7 +19,7 @@ export interface GameProps {
 
 export const GAMES: GameMeta[] = [
   {
-    id: 'speedem', name: "Speed'Em", tagline: 'General knowledge.', color: '#d9482b', schedule: 'daily', maxScore: 10,
+    id: 'speedem', name: "Speed'Em", tagline: 'Test your general knowledge.', color: '#d9482b', schedule: 'daily', maxScore: 10,
     byline: 'Ten general-knowledge questions against a ten-second clock.',
     instructions: 'Ten questions. Ten seconds each. Go!'
   },
@@ -39,17 +39,17 @@ export const GAMES: GameMeta[] = [
     instructions: 'Name any actor from a film. You get ten seconds to maximise your points. Otherwise, try to think for your guess!'
   },
   {
-    id: 'chartem', name: "Chart'Em", tagline: 'The music quiz.', color: '#d63d8f', schedule: 'daily', maxScore: 10,
+    id: 'chartem', name: "Chart'Em", tagline: 'A daily music quiz.', color: '#d63d8f', schedule: 'daily', maxScore: 10,
     byline: 'Popmaster energy, from the Sixties to this month’s releases.',
     instructions: 'Ten questions on music trivia for you – how many can you get?'
   },
   {
-    id: 'filmem', name: "Film'Em", tagline: 'The movie grid.', color: '#2f7fd6', schedule: 'daily', maxScore: 9,
+    id: 'filmem', name: "Film'Em", tagline: 'Logic meets film knowledge.', color: '#2f7fd6', schedule: 'daily', maxScore: 9,
     byline: 'A three-by-three grid of clues. Name the film where the row meets the column.',
     instructions: 'For each square, insert a movie that satisfies both conditions on the x and y axes. You have three chances to get a grid wrong.'
   },
   {
-    id: 'verseem', name: "Verse'Em", tagline: 'Complete the line.', color: '#0f9e8e', schedule: 'daily', maxScore: 10,
+    id: 'verseem', name: "Verse'Em", tagline: 'Lines from music or poetry.', color: '#0f9e8e', schedule: 'daily', maxScore: 10,
     byline: 'Song lyrics and poems, five missing words – plus a bonus point for naming the artist or poet.',
     instructions: 'A song lyric or poem line – all you need to do is complete the line. Bonus points if you can name the artist or poet.'
   },
@@ -59,7 +59,7 @@ export const GAMES: GameMeta[] = [
     instructions: 'Guess obscure answers for categories. The nicher you can go, the more you will score.'
   },
   {
-    id: 'religem', name: "Relig'Em", tagline: 'A religions quiz.', color: '#b8860b', schedule: 'daily', maxScore: 5,
+    id: 'religem', name: "Relig'Em", tagline: 'Improve your religion trivia.', color: '#b8860b', schedule: 'daily', maxScore: 5,
     byline: 'From Genesis to Guru Granth Sahib, Olympus to the Eightfold Path.',
     instructions: 'Five questions to do with religion. Simply provide the answer.'
   }

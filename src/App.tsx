@@ -99,8 +99,8 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
         <button className="tile" style={{ ['--tile-color' as any]: 'var(--gold)' }} onClick={onStats}>
           <h3>Your Statistics</h3>
           <p>Streaks, bests and games played across every puzzle.</p>
+          <Cat pose="stretch" size={110} anim="stretch" className="tile-cat" />
         </button>
-        <div className="home-cat-row"><Cat pose="stretch" size={140} anim="stretch" /></div>
       </div>
     </>
   );
