@@ -3,6 +3,7 @@ import { GAMES, GAME_COMPONENTS } from './games/registry';
 import type { GameId } from './types';
 import { Masthead, StatChips } from './components/Chrome';
 import { GameIcon } from './components/Icons';
+import { Cat } from './components/Cats';
 import { getResult, getResults, getStreak, getPlayedCount, getBest } from './lib/storage';
 import { formatDate, todayKey } from './lib/dates';
 
@@ -91,13 +92,15 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
     <>
       <Masthead dateLine={formatDate(today)} />
       <div className="home">
-        <p className="section-label">Today’s Puzzles</p>
+        <p className="section-label">Today’s Puzzles <Cat pose="strut" size={40} anim="strut" /></p>
         <div className="tile-grid">{dailies.map(tile)}</div>
+        <div className="home-cat-row"><Cat pose="loaf" size={120} anim="bob" /></div>
         <p className="section-label">More</p>
         <button className="tile" style={{ ['--tile-color' as any]: 'var(--gold)' }} onClick={onStats}>
           <h3>Your Statistics</h3>
           <p>Streaks, bests and games played across every puzzle.</p>
         </button>
+        <div className="home-cat-row"><Cat pose="stretch" size={140} anim="stretch" /></div>
       </div>
     </>
   );
@@ -114,6 +117,7 @@ function Preview({ id, today, onBack, onPlay, onArchive }: {
       <Masthead showBack onBack={onBack} />
       <div className="game">
         <div className="preview-card" style={{ ['--tile-color' as any]: meta.color } as any}>
+          <Cat pose="face" size={72} anim="peek" className="preview-cat" />
           <div className="preview-icon"><GameIcon id={id} size={40} /></div>
           <h2 className="game-title">{meta.name}</h2>
           <p className="preview-title">{meta.tagline}</p>
@@ -154,6 +158,7 @@ function Archive({ id, onBack }: { id: GameId; onBack: () => void }) {
             </div>
           ))}
         </div>
+        <div className="page-cat"><Cat pose="sitSide" size={90} anim="sway" /></div>
       </div>
     </>
   );
@@ -176,6 +181,7 @@ function Stats({ onBack }: { onBack: () => void }) {
             ]} />
           </div>
         ))}
+        <div className="page-cat"><Cat pose="tailUp" size={110} anim="bob" /></div>
       </div>
     </>
   );

@@ -60,3 +60,5 @@ Every push to `main`:
 ## Credits
 
 - Puzzle icons: hand-drawn artwork supplied by the site owner, embedded as data URIs (see `scripts/process-user-icons.mjs`).
+- Display & reading font: [Cooper*](https://github.com/indestructibletype/Cooper) by Owen Earl (Indestructible Type), SIL Open Font License 1.1 – see `licenses/Cooper-OFL.txt`.
+- Cat artwork (header, app icon, animated mascots): supplied by the site owner, embedded as data URIs (see `scripts/process-cats.mjs`).

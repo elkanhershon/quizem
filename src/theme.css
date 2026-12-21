@@ -3,7 +3,7 @@
    (hairlines, links, small labels, focus washes). Display serif for masthead
    and titles, Source Serif for questions, Inter for UI. */
 
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
   --bg: #ffffff;
@@ -23,8 +23,8 @@
   --bad: #b3261e;
   --bad-wash: #fdf1f0;
 
-  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
-  --font-reading: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-display: 'Cooper', Georgia, 'Times New Roman', serif;
+  --font-reading: 'Cooper', Georgia, 'Times New Roman', serif;
   --font-ui: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
 
   --radius: 10px;
@@ -89,25 +89,64 @@ button { font-family: var(--font-ui); cursor: pointer; }
   transition: border-color 0.15s ease;
 }
 .masthead .back-link:hover { border-bottom-color: var(--burgundy); }
-.masthead .wordmark { text-align: center; flex: 1; }
-.masthead .logo-word {
+.masthead .wordmark { text-align: center; flex: 1; min-width: 0; }
+.logo-cat-wrap { position: relative; display: inline-block; max-width: 100%; padding-top: 36px; }
+.masthead-img { display: block; width: min(100%, 420px); height: auto; margin: 0 auto; }
+.eyelid {
+  position: absolute;
+  background: #000;
+  border-radius: 50%;
+  transform: translate(-50%, -50%) scaleY(0);
+  animation: catBlink 6.5s infinite;
+  pointer-events: none;
+}
+@keyframes catBlink {
+  0%, 91%, 98%, 100% { transform: translate(-50%, -50%) scaleY(0); }
+  93%, 95.5% { transform: translate(-50%, -50%) scaleY(1); }
+}
+.meow-bubble {
+  position: absolute;
+  left: 0;
+  top: 0;
+  background: #fff;
+  border: 2.5px solid #000;
+  border-radius: 14px;
+  padding: 3px 12px 5px;
   font-family: var(--font-display);
   font-weight: 900;
-  font-style: italic;
-  font-size: 44px;
-  line-height: 1;
+  font-size: 17px;
+  line-height: 1.2;
   color: #000;
-  letter-spacing: -0.01em;
+  white-space: nowrap;
+  opacity: 0;
+  transform: scale(0.4) rotate(-8deg);
+  transform-origin: 20% 100%;
+  animation: meowCycle 9s infinite;
+  pointer-events: none;
 }
-.masthead .logo-word .apos { color: inherit; }
-.masthead .logo-kicker {
-  font-family: var(--font-ui);
-  font-size: 9.5px;
-  font-weight: 600;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-  margin-top: 6px;
+.meow-bubble::after {
+  content: '';
+  position: absolute;
+  left: 18px;
+  bottom: -8px;
+  width: 11px;
+  height: 11px;
+  background: #fff;
+  border-right: 2.5px solid #000;
+  border-bottom: 2.5px solid #000;
+  transform: rotate(45deg);
+}
+@keyframes meowCycle {
+  0%, 62% { opacity: 0; transform: scale(0.4) rotate(-8deg); }
+  66% { opacity: 1; transform: scale(1.08) rotate(3deg); }
+  70%, 84% { opacity: 1; transform: scale(1) rotate(-2deg); }
+  90%, 100% { opacity: 0; transform: scale(0.4) rotate(-8deg); }
+}
+@media (max-width: 620px) {
+  .masthead .masthead-spacer { width: 44px; }
+  .masthead-img { width: min(100%, 300px); }
+  .logo-cat-wrap { padding-top: 30px; }
+  .meow-bubble { font-size: 14px; }
 }
 .masthead .dateline {
   font-family: var(--font-reading);
@@ -359,6 +398,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
   color: var(--ink);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
+
   font-family: var(--font-ui);
   font-size: 13px;
   font-weight: 700;
@@ -398,7 +438,6 @@ button { font-family: var(--font-ui); cursor: pointer; }
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-
   padding: 30px 20px 24px;
   box-shadow: var(--shadow);
   margin-bottom: 16px;
@@ -577,3 +616,26 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .pp-wrong-mark { font-weight: 800; }
 .pp-incorrect-label { font-style: italic; font-size: 13px; }
 .pp-points.bad { color: var(--bad); }
+
+/* ---- v6: cat mascots + animations ---- */
+.cat { display: inline-block; user-select: none; -webkit-user-drag: none; }
+@keyframes catBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7%); } }
+@keyframes catSway { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
+@keyframes catPeek { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-9%) rotate(4deg); } }
+@keyframes catFlop { 0%, 100% { transform: rotate(-3deg) translateY(0); } 50% { transform: rotate(3deg) translateY(-5%); } }
+@keyframes catStrut { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-12%) rotate(2deg); } }
+@keyframes catStretch { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.07) translateY(-2%); } }
+.cat-anim-bob { animation: catBob 3.6s ease-in-out infinite; }
+.cat-anim-sway { animation: catSway 4.2s ease-in-out infinite; transform-origin: 50% 100%; }
+.cat-anim-peek { animation: catPeek 5s ease-in-out infinite; }
+.cat-anim-flop { animation: catFlop 5.5s ease-in-out infinite; transform-origin: 50% 90%; }
+.cat-anim-strut { animation: catStrut 1.7s ease-in-out infinite; }
+.cat-anim-stretch { animation: catStretch 4s ease-in-out infinite; transform-origin: 50% 100%; }
+.cat-anim-none { animation: none; }
+
+.home-cat-row { display: flex; justify-content: center; margin: 24px 0 4px; }
+.page-cat { display: flex; justify-content: center; margin: 28px 0 10px; }
+.section-label .cat { flex: none; }
+.result-cat { display: block; margin: 0 auto 16px; }
+.preview-card { position: relative; }
+.preview-cat { position: absolute; top: -16px; right: 10px; }
