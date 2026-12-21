@@ -11,11 +11,11 @@ Quiz'Em is a NYT-inspired daily puzzle app with a burgundy, editorial design. Ev
 | 1 | **Speed'Em** | 10 general-knowledge questions, 10 seconds each |
 | 2 | **Connect'Em** | The Wall – find four groups of four (owner-set daily) |
 | 3 | **Map'Em** | Five clues, one country. Guess early, score more |
-| 4 | **Cast'Em** | Name the actors in the film; dodge the decoys |
+| 4 | **Cast'Em** | One film, name one actor – 200 points if quick, 100 minimum |
 | 5 | **Chart'Em** | Popmaster-style music quiz, every decade, Gen-Z friendly |
 | 6 | **Film'Em** | The 3×3 movie matrix: where the row meets the column |
 | 7 | **Verse'Em** | Complete the poetry line + bonus poet point |
-| 8 | **Name'Em** | Pointless-style scoring – go niche, score low |
+| 8 | **Name'Em** | Pointless-style scoring – name 3 things, go niche, score low |
 | 9 | **Relig'Em** | Five questions on faith, ancient to modern |
 
 ## Install (Android APK)

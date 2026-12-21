@@ -1,5 +1,4 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <rect width="1024" height="1024" fill="#5e1224"/>
-  <rect x="184" y="740" width="656" height="34" fill="#a97e2f"/>
-  <text x="512" y="420" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="420" fill="#faf6ef" text-anchor="middle">Q&#8217;Em</text>
+  <text x="512" y="730" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="640" fill="#faf6ef" text-anchor="middle">Q</text>
 </svg>

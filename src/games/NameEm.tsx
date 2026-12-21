@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { GameMeta, PointlessPuzzle, PointlessRound } from '../types';
 import { GameShell, ResultCard } from '../components/Chrome';
 import { answerMatches, dailyPick } from '../lib/dates';
@@ -87,30 +87,52 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
   const round: PointlessRound | null = puzzle ? puzzle.rounds[roundIdx] ?? null : null;
   const roundGiven: Given[] = given[roundIdx] ?? [];
   const totalPoints = given.reduce((s, r) => s + (r || []).reduce((t, a) => t + a.points, 0), 0);
-
-  const suggestions = useMemo(() => {
-    if (!round || !isList(round)) return [];
-    const q = norm(typed.trim());
-    if (!q) return [];
-    const taken = new Set(roundGiven.map((g) => norm(g.answer)));
-    return round.answers
-      .filter((a) => !taken.has(norm(a.answer)) && norm(a.answer).includes(q))
-      .slice(0, 6);
-  }, [typed, round, roundGiven]);
+  const [didYouMean, setDidYouMean] = useState<string | null>(null);
 
   const persist = (g: Given[][], idx: number) => saveState(stateKey, { roundIdx: idx, given: g });
+
+  // small edit-distance for spell suggestions
+  const editDistance = (a: string, b: string): number => {
+    const m = a.length, n = b.length;
+    const dp: number[][] = Array.from({ length: m + 1 }, (_, i) => [i, ...Array(n).fill(0)]);
+    for (let j = 0; j <= n; j++) dp[0][j] = j;
+    for (let i = 1; i <= m; i++) {
+      for (let j = 1; j <= n; j++) {
+        dp[i][j] = Math.min(
+          dp[i - 1][j] + 1,
+          dp[i][j - 1] + 1,
+          dp[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)
+        );
+      }
+    }
+    return dp[m][n];
+  };
 
   const submitListAnswer = (raw: string) => {
     if (!round || !isList(round) || roundGiven.length >= SLOTS) return;
     const q = raw.trim();
     if (!q) return;
+    setDidYouMean(null);
     const match = round.answers.find((a) => answerMatches(q, a.answer));
     if (!match) {
-      setMsg('Not one of our answers – try something else.');
+      // spell-correction suggestion instead of an autocomplete list
+      const nq = norm(q);
+      const taken = new Set(roundGiven.map((g) => norm(g.answer)));
+      const close = round.answers
+        .filter((a) => !taken.has(norm(a.answer)))
+        .map((a) => ({ a, d: editDistance(nq, norm(a.answer)) }))
+        .filter((x) => x.d <= Math.max(2, Math.floor(nq.length / 4)))
+        .sort((x, y) => x.d - y.d)[0];
+      if (close) {
+        setDidYouMean(close.a.answer);
+        setMsg(null);
+      } else {
+        setMsg('Not on the board – try another.');
+      }
       return;
     }
     if (roundGiven.some((g) => g.answer === match.answer)) {
-      setMsg('You\'ve given that one already.');
+      setMsg('You’ve given that one already.');
       return;
     }
     const next = [...roundGiven, { answer: match.answer, points: match.points }];
@@ -118,17 +140,6 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
     setGiven(g);
     setTyped('');
     setMsg(match.points <= 2 ? '🏆 A pointless answer!' : null);
-    persist(g, roundIdx);
-  };
-
-  const pickGrid = (i: number) => {
-    if (!round || round.kind !== 'grid' || roundGiven.length >= SLOTS) return;
-    const a = round.answers[i];
-    if (!a || roundGiven.some((g) => g.answer === a.answer)) return;
-    const next = [...roundGiven, { answer: a.answer, points: a.points }];
-    const g = given.map((x, k) => (k === roundIdx ? next : x));
-    setGiven(g);
-    setMsg(a.points <= 2 ? '🏆 A pointless answer!' : null);
     persist(g, roundIdx);
   };
 
@@ -218,16 +229,20 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
                 placeholder="Type an answer…"
                 value={typed}
                 autoFocus
-                onChange={(e) => { setTyped(e.target.value); setMsg(null); }}
+                onChange={(e) => { setTyped(e.target.value); setMsg(null); setDidYouMean(null); }}
                 onKeyDown={(e) => { if (e.key === 'Enter') submitListAnswer(typed); }}
               />
-              {suggestions.length > 0 && (
-                <div className="pp-suggest">
-                  {suggestions.map((a) => (
-                    <button key={a.answer} className="pp-suggest-item" onClick={() => submitListAnswer(a.answer)}>
-                      {a.answer}
-                    </button>
-                  ))}
+              {didYouMean && (
+                <div className="pp-didyoumean">
+                  <span>Did you mean <b>{didYouMean}</b>?</span>
+                  <button className="btn secondary" style={{ padding: '6px 16px', fontSize: 13 }}
+                    onClick={() => { setTyped(didYouMean); submitListAnswer(didYouMean); }}>
+                    Yes, submit it
+                  </button>
+                  <button className="btn ghost" style={{ padding: '6px 16px', fontSize: 13 }}
+                    onClick={() => setDidYouMean(null)}>
+                    No
+                  </button>
                 </div>
               )}
               <div style={{ display: 'flex', gap: 10, marginTop: 10 }}>
@@ -238,37 +253,6 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
             </div>
           )}
         </>
-      ) : round.kind === 'grid' ? (
-        <table className="pp-table">
-          <thead>
-            <tr><th>{round.category}</th><th style={{ width: 130 }}>Your pick</th></tr>
-          </thead>
-          <tbody>
-            {round.prompts.map((pr, i) => {
-              const a = round.answers[i];
-              if (!a) return null;
-              const picked = roundGiven.find((g) => g.answer === a.answer);
-              return (
-                <tr key={i} className={picked ? 'pp-picked' : ''}>
-                  <td>{pr}</td>
-                  <td className="pp-pick-cell">
-                    {picked ? (
-                      <span className="pp-points">
-                        {picked.answer}{picked.points <= 2 ? ' 🏆' : ''} · {picked.points}
-                      </span>
-                    ) : slotsLeft > 0 ? (
-                      <button className="btn secondary pp-pick-btn" onClick={() => pickGrid(i)}>
-                        Pick ({slotsLeft} left)
-                      </button>
-                    ) : (
-                      <span className="pp-muted">–</span>
-                    )}
-                  </td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
       ) : null}
 
       {msg && (

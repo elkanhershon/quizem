@@ -182,27 +182,25 @@ function VerseEditor({ data, setData }: EditorProps) {
 }
 
 function CastEditor({ data, setData }: EditorProps) {
-  const rounds = data.rounds || [];
+  const films = data.films || [];
   const update = (i: number, patch: any) => {
-    const next = [...rounds];
+    const next = [...films];
     next[i] = { ...next[i], ...patch };
-    setData({ ...data, rounds: next });
+    setData({ ...data, films: next });
   };
   return (
     <div>
-      <p className="hint">One round per film. List the true cast, then decoy actors who are NOT in the film. The app builds the name grid from these.</p>
-      {rounds.map((r: any, i: number) => (
-        <Card key={i} title={`Round ${i + 1}`} onRemove={() => setData({ ...data, rounds: rounds.filter((_: any, j: number) => j !== i) })}>
-          <Field label="Film title" value={r.movie} onChange={(v) => update(i, { movie: v })} />
-          <Field label="Year" value={String(r.year || '')} onChange={(v) => update(i, { year: v })} />
-          <Field label="True cast (comma-separated actor names)" value={r.castText || ''}
-            onChange={(v) => update(i, { castText: v })} />
-          <Field label="Decoys – actors NOT in the film (comma-separated)" value={r.decoyText || ''}
-            onChange={(v) => update(i, { decoyText: v })}
-            hint="Aim for 6–10 decoys so the grid totals about 16 names." />
+      <p className="hint">One film per card – the player names ONE actor from it. List the film's principal cast (comma-separated); any of them is accepted. Five films make a full daily puzzle.</p>
+      {films.map((f: any, i: number) => (
+        <Card key={i} title={`Film ${i + 1}`} onRemove={() => setData({ ...data, films: films.filter((_: any, j: number) => j !== i) })}>
+          <Field label="Film title" value={f.title} onChange={(v) => update(i, { title: v })} />
+          <Field label="Year" value={String(f.year || '')} onChange={(v) => update(i, { year: v })} />
+          <Field label="Cast (comma-separated actor names)" value={f.castText || ''}
+            onChange={(v) => update(i, { castText: v })}
+            hint="6–10 principal cast members. Any one of them scores." />
         </Card>
       ))}
-      <button className="mini-btn" onClick={() => setData({ ...data, rounds: [...rounds, { movie: '', year: 2020, castText: '', decoyText: '' }] })}>+ Add round</button>
+      <button className="mini-btn" onClick={() => setData({ ...data, films: [...films, { title: '', year: 2020, castText: '' }] })}>+ Add film</button>
     </div>
   );
 }
@@ -254,36 +252,13 @@ function NameEditor({ data, setData }: EditorProps) {
   };
   return (
     <div>
-      <p className="hint">Pointless-style: points estimate how many of 100 people would give each answer. Niche answers score low. Five rounds per day.</p>
+      <p className="hint">Pointless-style: points estimate how many of 100 people would give each answer. Niche answers score low. Five rounds per day, each a “name anything” prompt.</p>
       {rounds.map((r: any, i: number) => (
         <Card key={i} title={`Round ${i + 1}`} onRemove={() => setData({ ...data, rounds: rounds.filter((_: any, j: number) => j !== i) })}>
-          <label>Round type</label>
-          <select value={r.kind} onChange={(e) => {
-            const kind = e.target.value;
-            update(i, kind === 'grid'
-              ? { kind, prompts: r.prompts || ['', '', '', '', '', '', '', ''], answers: r.answers?.length === 8 ? r.answers : Array.from({ length: 8 }, () => ({ answer: '', points: 50 })) }
-              : { kind, prompt: r.prompt || '' });
-          }} style={{ marginBottom: 10 }}>
-            <option value="list">Name anything in this category</option>
-            <option value="grid">Pick from eight prompts</option>
-          </select>
           <Field label="Category" value={r.category} onChange={(v) => update(i, { category: v })} />
-          {r.kind === 'list' ? (
-            <Field label="Prompt (the specific question players answer)" value={r.prompt} onChange={(v) => update(i, { prompt: v })}
-              placeholder="e.g. Anyone credited in three episodes or more of Stranger Things?" />
-          ) : (
-            <div>
-              <label>The eight prompts</label>
-              {(r.prompts || []).map((p: string, pi: number) => (
-                <input key={pi} type="text" value={p} placeholder={`Prompt ${pi + 1}`} onChange={(e) => {
-                  const prompts = [...r.prompts];
-                  prompts[pi] = e.target.value;
-                  update(i, { prompts });
-                }} />
-              ))}
-            </div>
-          )}
-          <label>Answers and points {r.kind === 'grid' ? '(in the same order as the prompts)' : ''}</label>
+          <Field label="Prompt (the specific question players answer)" value={r.prompt} onChange={(v) => update(i, { prompt: v })}
+            placeholder="e.g. Anyone credited in three episodes or more of Stranger Things?" />
+          <label>Answers and points</label>
           {(r.answers || []).map((a: any, ai: number) => (
             <div key={ai} style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
               <input type="text" value={a.answer} placeholder="Answer" onChange={(e) => {
@@ -313,7 +288,7 @@ const TEMPLATES: Record<GameId, any> = {
   speedem: { questions: [{ q: '', choices: ['', '', '', ''], answerIndex: 0 }] },
   connectem: { groups: [0, 1, 2, 3].map(() => ({ theme: '', words: ['', '', '', ''] })) },
   mapem: { country: '', clues: ['', '', '', '', ''] },
-  castem: { rounds: [{ movie: '', year: 2020, castText: '', decoyText: '' }] },
+  castem: { films: [{ title: '', year: 2020, castText: '' }] },
   chartem: { questions: [{ q: '', choices: ['', '', '', ''], answerIndex: 0 }] },
   filmem: {
     rows: [{ label: '' }, { label: '' }, { label: '' }],
@@ -406,11 +381,10 @@ function validate(game: GameId, data: any): string[] {
       });
       break;
     case 'castem':
-      push((data.rounds || []).length >= 1, 'Add at least one round');
-      (data.rounds || []).forEach((r: any, i: number) => {
-        push(!!r.movie?.trim(), `Round ${i + 1}: film title is empty`);
-        push(splitList(r.castText || '').length >= 3, `Round ${i + 1}: list at least 3 cast members`);
-        push(splitList(r.castText || '').length + splitList(r.decoyText || '').length >= 8, `Round ${i + 1}: add decoys so the grid has 8+ names`);
+      push((data.films || []).length >= 1, 'Add at least one film');
+      (data.films || []).forEach((f: any, i: number) => {
+        push(!!f.title?.trim(), `Film ${i + 1}: title is empty`);
+        push(splitList(f.castText || '').length >= 3, `Film ${i + 1}: list at least 3 cast members`);
       });
       break;
     case 'filmem':
@@ -437,16 +411,11 @@ function validate(game: GameId, data: any): string[] {
 function cleanForExport(game: GameId, data: any): any {
   const clone = JSON.parse(JSON.stringify(data));
   if (game === 'castem') {
-    clone.rounds = (clone.rounds || []).map((r: any) => {
-      const cast = splitList(r.castText || '');
-      const decoys = splitList(r.decoyText || '');
-      return {
-        movie: r.movie,
-        year: Number(r.year) || 0,
-        cast,
-        grid: [...cast, ...decoys]
-      };
-    });
+    clone.films = (clone.films || []).map((f: any) => ({
+      title: f.title,
+      year: Number(f.year) || 0,
+      cast: splitList(f.castText || '')
+    }));
   }
   return clone;
 }

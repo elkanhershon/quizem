@@ -75,13 +75,8 @@ export interface CrosswordPuzzle {
   // grid derived from entries
 }
 
-export interface CastRound {
-  movie: string;
-  year: number;
-  grid: string[]; // 16 actor names; subset are in the cast
-  cast: string[]; // which grid names are correct
-}
-export interface CastPuzzle { rounds: CastRound[] }
+export interface CastFilm { title: string; year: number; cast: string[] }
+export interface CastPuzzle { films: CastFilm[] }
 
 export interface FilmMatrixPuzzle {
   rows: { label: string }[];

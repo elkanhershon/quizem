@@ -1,159 +1,172 @@
-import { useEffect, useState } from 'react';
-import type { CastRound, GameMeta } from '../types';
+import { useEffect, useRef, useState } from 'react';
+import type { GameMeta } from '../types';
 import { GameShell, ResultCard } from '../components/Chrome';
-import { dailyRotation, hashStr, seededRandom, shuffle } from '../lib/dates';
+import { answerMatches, dailyRotation } from '../lib/dates';
 import { saveResult } from '../lib/storage';
 import bank from '../../content/banks/castem.json';
 import { useOverride } from '../lib/content';
 
-const DECOYS_IN_GRID = 16;
-const STRIKES_ALLOWED = 3;
-const MAX_PER_ROUND = 4;
+// Cast'Em v2 — Vulture Castmaster style: one film, name one actor.
+// Points decay from 200 to 100 over a 10-second window; after the window
+// each correct guess is worth a flat 100. Pass moves to the next film.
 
-interface FilmEntry { title: string; year: number; cast: string[] }
-interface CastPuzzleOverride { rounds: CastRound[] }
+const FILMS_PER_DAY = 5;
+const WINDOW_SECONDS = 10;
+const MAX_SCORE = FILMS_PER_DAY * 200;
 
-function buildRound(film: FilmEntry, all: FilmEntry[], seedKey: string): CastRound {
-  const castSet = new Set(film.cast);
-  const pool = new Set<string>();
-  for (const f of all) {
-    if (f.title === film.title && f.year === film.year) continue;
-    for (const c of f.cast) if (!castSet.has(c)) pool.add(c);
-  }
-  const decoysNeeded = Math.max(0, DECOYS_IN_GRID - film.cast.length);
-  const decoys = shuffle([...pool], seededRandom(hashStr(seedKey))).slice(0, decoysNeeded);
-  const grid = shuffle([...film.cast, ...decoys], seededRandom(hashStr(seedKey + '|grid')));
-  return { movie: film.title, year: film.year, grid, cast: [...film.cast] };
+interface Film { title: string; year: number; cast: string[] }
+interface CastPuzzle { films: Film[] }
+
+function pointsFor(elapsedMs: number): number {
+  const elapsed = elapsedMs / 1000;
+  if (elapsed >= WINDOW_SECONDS) return 100;
+  return Math.max(100, Math.round(200 - (elapsed / WINDOW_SECONDS) * 100));
 }
 
 export function CastEm({ meta, dateKey, onFinish, result }: {
   meta: GameMeta; dateKey: string; onFinish: () => void; result: { score: number; maxScore: number } | null;
 }) {
-  const [rounds, setRounds] = useState<CastRound[] | null>(null);
-  const [roundIdx, setRoundIdx] = useState(0);
-  const [picked, setPicked] = useState<string[]>([]);   // correct picks
-  const [missed, setMissed] = useState<string[]>([]);   // wrong picks
-  const [strikes, setStrikes] = useState(0);
-  const [scores, setScores] = useState<number[]>([]);
-  const [roundOver, setRoundOver] = useState(false);
-  const [gameOver, setGameOver] = useState(false);
+  const [films, setFilms] = useState<Film[] | null>(null);
+  const [idx, setIdx] = useState(0);
+  const [typed, setTyped] = useState('');
+  const [feedback, setFeedback] = useState<{ text: string; good: boolean } | null>(null);
+  const [score, setScore] = useState(0);
+  const [elapsed, setElapsed] = useState(0); // ms since film shown
+  const [solved, setSolved] = useState(false);
+  const startRef = useRef(0);
+  const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
   useEffect(() => {
     let live = true;
     (async () => {
-      const ov = await useOverride<CastPuzzleOverride>('castem', dateKey);
+      const ov = await useOverride<CastPuzzle>('castem', dateKey);
       if (!live) return;
-      if (ov?.rounds?.length) {
-        setRounds(ov.rounds);
-        return;
+      if (ov?.films?.length) {
+        setFilms(ov.films.slice(0, FILMS_PER_DAY));
+      } else {
+        const picks = dailyRotation(bank as unknown as Film[], FILMS_PER_DAY, dateKey);
+        setFilms(picks);
       }
-      const films = dailyRotation(bank as FilmEntry[], 3, dateKey);
-      setRounds(films.map((f, i) => buildRound(f, bank as FilmEntry[], `${dateKey}:${i}`)));
     })();
     return () => { live = false; };
   }, [dateKey]);
 
-  const finishGame = (finalScores: number[]) => {
-    const total = finalScores.reduce((a, b) => a + b, 0);
-    saveResult(meta.id, { dateKey, score: total, maxScore: 12, completedAt: Date.now(), won: total >= 9 });
-    setGameOver(true);
-    onFinish();
-  };
-
-  const endRound = (correctPicks: number, allScores: number[]) => {
-    const next = [...allScores, Math.min(MAX_PER_ROUND, correctPicks)];
-    setScores(next);
-    setRoundOver(true);
-    if (next.length === 3) finishGame(next);
-  };
-
-  const pickTile = (name: string) => {
-    if (!rounds || roundOver || gameOver) return;
-    const round = rounds[roundIdx];
-    if (picked.includes(name) || missed.includes(name)) return;
-    if (round.cast.includes(name)) {
-      const next = [...picked, name];
-      setPicked(next);
-      if (next.length === round.cast.length) endRound(next.length, scores);
-    } else {
-      const s = strikes + 1;
-      setMissed([...missed, name]);
-      setStrikes(s);
-      if (s >= STRIKES_ALLOWED) endRound(picked.length, scores);
-    }
-  };
-
-  const nextRound = () => {
-    setRoundIdx(roundIdx + 1);
-    setPicked([]);
-    setMissed([]);
-    setStrikes(0);
-    setRoundOver(false);
-  };
+  // timer for the current film
+  useEffect(() => {
+    if (!films || solved) return;
+    startRef.current = Date.now();
+    setElapsed(0);
+    timerRef.current = setInterval(() => {
+      setElapsed(Date.now() - startRef.current);
+    }, 100);
+    return () => { if (timerRef.current) clearInterval(timerRef.current); };
+  }, [idx, films, solved]);
 
   if (result) {
     const pct = result.maxScore ? result.score / result.maxScore : 0;
-    const verdict = pct === 1 ? 'A flawless casting call.' : pct >= 0.75 ? 'Sharp eye for a cast.' : pct >= 0.4 ? 'Some of these faces ring a bell.' : 'Extras only today.';
+    const verdict = pct >= 0.9 ? 'Casting director material.' : pct >= 0.7 ? 'You know your screen legends.' : pct >= 0.5 ? 'A solid opening weekend.' : pct > 0 ? 'The usher shows you to your seat.' : 'Intermission, permanently.';
     return (
       <GameShell meta={meta}>
-        <ResultCard meta={meta} verdict={verdict} score={result.score} maxScore={result.maxScore} />
+        <ResultCard meta={meta} verdict={verdict} score={result.score} maxScore={result.maxScore}
+          sub="200 points for a lightning-fast name, 100 minimum – the clock is always running." />
       </GameShell>
     );
   }
-  if (!rounds) return <GameShell meta={meta}><p>Loading…</p></GameShell>;
+  if (!films) return <GameShell meta={meta}><p>Loading…</p></GameShell>;
 
-  const round = rounds[roundIdx];
-  const remainingCast = round.cast.filter((c) => !picked.includes(c));
+  const film = films[idx];
+  const inWindow = elapsed < WINDOW_SECONDS * 1000;
+  const potential = solved ? 0 : pointsFor(elapsed);
+
+  const finishGame = (finalScore: number) => {
+    saveResult(meta.id, { dateKey, score: finalScore, maxScore: MAX_SCORE, completedAt: Date.now(), won: finalScore >= MAX_SCORE * 0.6 });
+    onFinish();
+  };
+
+  const advance = (newScore: number) => {
+    if (timerRef.current) clearInterval(timerRef.current);
+    if (idx + 1 >= films.length) {
+      finishGame(newScore);
+    } else {
+      setScore(newScore);
+      setIdx(idx + 1);
+      setTyped('');
+      setFeedback(null);
+      setSolved(false);
+    }
+  };
+
+  const submit = () => {
+    const q = typed.trim();
+    if (!q || solved) return;
+    const hit = film.cast.find((c) => answerMatches(q, c));
+    if (hit) {
+      const pts = pointsFor(Date.now() - startRef.current);
+      const newScore = score + pts;
+      setSolved(true);
+      setScore(newScore);
+      setFeedback({ text: `+${pts} – ${hit} is in ${film.title}.`, good: true });
+      setTimeout(() => advance(newScore), 1400);
+    } else {
+      setFeedback({ text: 'Not in this film – try again, or pass.', good: false });
+      setTyped('');
+    }
+  };
+
+  const pass = () => {
+    setFeedback({ text: `Passed – one of the cast: ${film.cast[0]}.`, good: false });
+    setSolved(true);
+    setTimeout(() => advance(score), 1400);
+  };
 
   return (
     <GameShell meta={meta}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <span className="progress-note">Round {roundIdx + 1} of {rounds.length}</span>
-        <span className="progress-note">Strikes: {strikes} of {STRIKES_ALLOWED}</span>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
+        <span className="progress-note">Film {idx + 1} of {films.length}</span>
+        <span className="progress-note">Score {score}</span>
       </div>
-      <div className="mistakes-dots">
-        {Array.from({ length: STRIKES_ALLOWED }).map((_, i) => (
-          <span key={i} className={'dot' + (i < STRIKES_ALLOWED - strikes ? '' : ' used')} />
-        ))}
-      </div>
-      <div className="card" style={{ textAlign: 'center' }}>
-        <p className="cast-movie-title">{round.movie}</p>
-        <p style={{ margin: '2px 0 0', fontSize: 14, color: 'var(--ink-soft)', fontStyle: 'italic' }}>{round.year}</p>
-      </div>
-      {roundOver ? (
-        <div>
-          <div className="card">
-            <p style={{ margin: '0 0 10px', fontStyle: 'italic', color: 'var(--burgundy)' }}>
-              {missed.length === 0 ? 'A clean round – no decoys caught you.' : 'The round is over. The full cast:'}
-            </p>
-            {remainingCast.map((c) => (
-              <div className="reveal-row" key={c}><span className="r-a">{c}</span><span className="tag">In the cast</span></div>
-            ))}
-            {remainingCast.length === 0 && <p style={{ margin: 0, color: 'var(--good)', fontSize: 14 }}>Every name found.</p>}
-          </div>
-          {scores.length < 3 && (
-            <div style={{ textAlign: 'center' }}>
-              <button className="btn" onClick={nextRound}>Next film</button>
+
+      <div className="cast-film-card" style={{ marginTop: 14 }}>
+        <h3 className="cast-film-title">{film.title}</h3>
+        <p className="cast-film-year">{film.year}</p>
+        <p className="cast-points-potential">
+          <small>{solved ? '' : inWindow ? 'This guess is worth' : 'Timer ended – guesses now worth'}</small>
+          {solved ? '' : potential}
+        </p>
+        {!solved && (
+          <>
+            <div className="timer-bar">
+              <div
+                className={'fill' + (inWindow && elapsed > WINDOW_SECONDS * 700 ? ' low' : '')}
+                style={{ width: `${Math.max(0, 100 - (elapsed / (WINDOW_SECONDS * 1000)) * 100)}%` }}
+              />
             </div>
-          )}
+            <div className={'timer-count' + (inWindow && elapsed > WINDOW_SECONDS * 700 ? ' low' : '')}>
+              {inWindow ? `${Math.ceil((WINDOW_SECONDS * 1000 - elapsed) / 1000)}s` : 'timer ended – still worth 100'}
+            </div>
+          </>
+        )}
+      </div>
+
+      {!solved ? (
+        <div>
+          <input
+            className="text-input"
+            placeholder="Name one actor from this film…"
+            value={typed}
+            autoFocus
+            onChange={(e) => { setTyped(e.target.value); setFeedback(null); }}
+            onKeyDown={(e) => { if (e.key === 'Enter') submit(); }}
+          />
+          {feedback && <p className={'cast-feedback ' + (feedback.good ? 'good' : 'bad')}>{feedback.text}</p>}
+          <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 14 }}>
+            <button className="btn" onClick={submit} disabled={!typed.trim()}>Submit name</button>
+            <button className="btn ghost" onClick={pass}>Pass</button>
+          </div>
         </div>
       ) : (
-        <div className="cast-grid">
-          {round.grid.map((name) => {
-            let cls = 'cast-tile';
-            if (picked.includes(name)) cls += ' hit';
-            else if (missed.includes(name)) cls += ' miss';
-            return (
-              <button key={name} className={cls} onClick={() => pickTile(name)} disabled={picked.includes(name) || missed.includes(name)}>
-                {name}
-              </button>
-            );
-          })}
-        </div>
+        <p className={'cast-feedback ' + (feedback?.good ? 'good' : 'bad')}>{feedback?.text}</p>
       )}
-      <p style={{ textAlign: 'center', fontSize: 13, color: 'var(--ink-soft)', marginTop: 12 }}>
-        Tap the actors who appear in {round.movie}. Three wrong names and the round ends.
-      </p>
     </GameShell>
   );
 }
