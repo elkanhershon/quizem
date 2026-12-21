@@ -23,7 +23,9 @@ export function MapEm({ meta, dateKey, onFinish, result }: {
     (async () => {
       const ov = await useOverride<MapPuzzle>('mapem', dateKey);
       if (!live) return;
-      if (ov?.country) setPuzzle(ov);
+      const ovOk = ov && typeof ov.country === 'string' && ov.country.trim() &&
+        Array.isArray(ov.clues) && ov.clues.length === 5 && ov.clues.every((c) => typeof c === 'string' && c.trim());
+      if (ovOk) setPuzzle(ov);
       else setPuzzle(dailyPick(bank as MapPuzzle[], dateKey));
     })();
     return () => { live = false; };

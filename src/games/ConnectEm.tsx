@@ -26,18 +26,24 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
     let live = true;
     (async () => {
       let p: ConnectPuzzle | null = await useOverride<ConnectPuzzle>('connectem', dateKey);
-      if (!p) {
+      const ovOk = p && Array.isArray(p.groups) && p.groups.length === 4 &&
+        p.groups.every((g: any) => g && typeof g.theme === 'string' && Array.isArray(g.words) && g.words.length === 4);
+      if (!ovOk) {
         const walls = bank as ConnectPuzzle[];
         p = walls[daysSinceEpoch(dateKey) % walls.length];
       }
       if (!live || !p) return;
-      const saved = loadState<{ tiles: string[]; solved: { theme: string; words: string[] }[]; mistakes: number }>(stateKey);
+      const sig = p.groups.map((g) => g.theme).join('|');
+      const saved = loadState<{ tiles: string[]; solved: { theme: string; words: string[] }[]; mistakes: number; sig?: string }>(stateKey);
       const rand = seededRandom(hashStr(dateKey));
       const freshTiles = shuffle(p.groups.flatMap((g) => g.words), rand);
-      if (saved && saved.tiles?.length === 16) {
+      const savedOk = saved && saved.sig === sig && Array.isArray(saved.tiles) && saved.tiles.length === 16 &&
+        Array.isArray(saved.solved) && typeof saved.mistakes === 'number';
+      if (savedOk) {
         setPuzzle(p); setTiles(saved.tiles); setSolved(saved.solved); setMistakes(saved.mistakes);
         if (saved.solved.length === 4) setPhase('done');
       } else {
+        if (saved) clearState(stateKey);
         setPuzzle(p); setTiles(freshTiles);
       }
     })();
@@ -80,7 +86,7 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
         saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: true });
         onFinish();
       } else {
-        saveState(stateKey, { tiles, solved: next, mistakes });
+        saveState(stateKey, { tiles, solved: next, mistakes, sig: puzzle.groups.map((g) => g.theme).join('|') });
       }
       return;
     }
@@ -93,7 +99,7 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
     setShake(true);
     setTimeout(() => setShake(false), 400);
     setSelected([]);
-    saveState(stateKey, { tiles, solved, mistakes: m });
+    saveState(stateKey, { tiles, solved, mistakes: m, sig: puzzle.groups.map((g) => g.theme).join('|') });
     if (m >= MISTAKES_ALLOWED) {
       failWall();
     } else {

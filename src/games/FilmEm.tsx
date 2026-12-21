@@ -34,9 +34,10 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
     (async () => {
       const ov = await useOverride<MatrixPuzzle>('filmem', dateKey);
       if (!live) return;
-      const p = ov && ov.rows?.length === 3 && ov.cols?.length === 3
-        ? ov
-        : dailyPick(bank as MatrixPuzzle[], dateKey);
+      const ovOk = ov && Array.isArray(ov.rows) && ov.rows.length === 3 && Array.isArray(ov.cols) && ov.cols.length === 3 &&
+        Array.isArray(ov.answers) && ov.answers.length === 3 &&
+        ov.answers.every((row) => Array.isArray(row) && row.length === 3 && row.every((cell) => Array.isArray(cell) && cell.length > 0));
+      const p = ovOk ? ov : dailyPick(bank as MatrixPuzzle[], dateKey);
       setPuzzle(p);
     })();
     return () => { live = false; };

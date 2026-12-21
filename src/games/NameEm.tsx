@@ -10,13 +10,20 @@ const SLOTS = 3;
 const WIN_TARGET = 60; // final score (100 − points) needed to win
 const ROUNDS = 5;
 
-type Given = { answer: string; points: number };
-type SavedState = { roundIdx: number; given: Given[][] };
+type Given = { answer: string; points: number; incorrect?: boolean };
+type SavedState = { roundIdx: number; given: Given[][]; sig?: string };
 type ListRound = Extract<PointlessRound, { kind: 'list' }>;
 
 const BANK = bank as unknown as PointlessPuzzle[];
 
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+const puzzleSig = (p: PointlessPuzzle) =>
+  p.rounds.map((r) => r.category).join('|');
+
+const isValidGiven = (g: any): g is Given[][] =>
+  Array.isArray(g) && g.length === ROUNDS && g.every((r) =>
+    Array.isArray(r) && r.every((a) => a && typeof a.answer === 'string' && typeof a.points === 'number' && isFinite(a.points)));
 
 function isList(r: PointlessRound): r is ListRound {
   return r.kind === 'list';
@@ -61,12 +68,17 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
     (async () => {
       let p: PointlessPuzzle | null = await useOverride<PointlessPuzzle>('nameem', dateKey);
       if (!live) return;
-      if (!p || !Array.isArray(p.rounds) || p.rounds.length !== ROUNDS) {
+      // accept overrides only if well-formed and all-list (grid rounds were retired)
+      const ovOk = p && Array.isArray(p.rounds) && p.rounds.length === ROUNDS &&
+        p.rounds.every((r: any) => r && r.kind === 'list' && Array.isArray(r.answers) && r.answers.length > 0);
+      if (!ovOk) {
         p = dailyPick(BANK, dateKey);
       }
       if (!live || !p) return;
       const saved = loadState<SavedState>(stateKey);
-      if (saved && Array.isArray(saved.given) && saved.given.length === ROUNDS) {
+      const sigOk = !saved?.sig || saved.sig === puzzleSig(p);
+      const idxOk = saved && Number.isInteger(saved.roundIdx) && saved.roundIdx >= 0 && saved.roundIdx <= ROUNDS;
+      if (saved && sigOk && idxOk && isValidGiven(saved.given)) {
         if (saved.roundIdx >= ROUNDS) {
           setPuzzle(p);
           finishWith(saved.given);
@@ -76,6 +88,7 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
         setRoundIdx(saved.roundIdx);
         setGiven(saved.given);
       } else {
+        if (saved) clearState(stateKey);
         setPuzzle(p);
         setGiven(Array.from({ length: ROUNDS }, () => []));
       }
@@ -89,7 +102,9 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
   const totalPoints = given.reduce((s, r) => s + (r || []).reduce((t, a) => t + a.points, 0), 0);
   const [didYouMean, setDidYouMean] = useState<string | null>(null);
 
-  const persist = (g: Given[][], idx: number) => saveState(stateKey, { roundIdx: idx, given: g });
+  const persist = (g: Given[][], idx: number) => {
+    if (puzzle) saveState(stateKey, { roundIdx: idx, given: g, sig: puzzleSig(puzzle) });
+  };
 
   // small edit-distance for spell suggestions
   const editDistance = (a: string, b: string): number => {
@@ -106,6 +121,19 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
       }
     }
     return dp[m][n];
+  };
+
+  const recordIncorrect = (raw: string) => {
+    if (!round || roundGiven.length >= SLOTS) return;
+    const q = raw.trim();
+    if (!q) return;
+    const next = [...roundGiven, { answer: q, points: 100, incorrect: true }];
+    const g = given.map((x, i) => (i === roundIdx ? next : x));
+    setGiven(g);
+    setTyped('');
+    setDidYouMean(null);
+    setMsg('Not on the board – that answer scores 100 points.');
+    persist(g, roundIdx);
   };
 
   const submitListAnswer = (raw: string) => {
@@ -127,7 +155,7 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
         setDidYouMean(close.a.answer);
         setMsg(null);
       } else {
-        setMsg('Not on the board – try another.');
+        recordIncorrect(q);
       }
       return;
     }
@@ -213,9 +241,13 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
             {Array.from({ length: SLOTS }).map((_, i) => {
               const g = roundGiven[i];
               return g ? (
-                <div className="pp-slot filled" key={i}>
-                  <span className="pp-slot-a">{g.answer}{g.points <= 2 ? ' 🏆' : ''}</span>
-                  <span className="pp-points">{g.points}</span>
+                <div className={'pp-slot filled' + (g.incorrect ? ' incorrect' : '')} key={i}>
+                  <span className="pp-slot-a">
+                    {g.incorrect && <span className="pp-wrong-mark">✗ </span>}
+                    {g.answer}{!g.incorrect && g.points <= 2 ? ' 🏆' : ''}
+                    {g.incorrect && <span className="pp-incorrect-label"> – incorrect</span>}
+                  </span>
+                  <span className={'pp-points' + (g.incorrect ? ' bad' : '')}>{g.points}</span>
                 </div>
               ) : (
                 <div className="pp-slot empty" key={i}>Answer {i + 1}</div>
@@ -240,8 +272,8 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
                     Yes, submit it
                   </button>
                   <button className="btn ghost" style={{ padding: '6px 16px', fontSize: 13 }}
-                    onClick={() => setDidYouMean(null)}>
-                    No
+                    onClick={() => recordIncorrect(typed)}>
+                    No, that’s wrong
                   </button>
                 </div>
               )}

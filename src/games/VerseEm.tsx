@@ -58,6 +58,11 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
     setStage('revealed');
   };
 
+  const skipPoet = () => {
+    setPoetOk(false);
+    setStage('revealed');
+  };
+
   const next = () => {
     if (idx + 1 >= puzzle.passages.length) {
       saveResult(meta.id, { dateKey, score, maxScore: puzzle.passages.length * 2, completedAt: Date.now() });
@@ -111,14 +116,14 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
               placeholder="The poet…"
               autoFocus
             />
-            <button className="btn" onClick={checkPoet}>Submit poet</button>
-            <button className="btn ghost" style={{ marginLeft: 8 }} onClick={checkPoet}>Skip</button>
+            <button className="btn" onClick={checkPoet}>Submit name</button>
+            <button className="btn ghost" style={{ marginLeft: 8 }} onClick={skipPoet}>Skip</button>
           </div>
         )}
         {stage === 'revealed' && (
           <div>
             <p style={{ fontSize: 14, margin: '6px 0', color: poetOk ? 'var(--good)' : 'var(--bad)' }}>
-              {poetOk ? `Bonus point!` : `The poet was ${p.poet}${p.work ? ` – ${p.work}` : ''}.`}
+              {poetOk ? `Bonus point!` : `By ${p.poet}${p.work ? ` – ${p.work}` : ''}.`}
             </p>
             <button className="btn" onClick={next}>
               {idx + 1 >= puzzle.passages.length ? 'See results' : 'Next passage'}
