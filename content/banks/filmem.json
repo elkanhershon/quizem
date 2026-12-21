@@ -1,0 +1,218 @@
+[
+  {
+    "rows": [{ "label": "Directed by Christopher Nolan" }, { "label": "Directed by Steven Spielberg" }, { "label": "Directed by Denis Villeneuve" }],
+    "cols": [{ "label": "2000s" }, { "label": "2010s" }, { "label": "2020s" }],
+    "answers": [
+      [["The Prestige", "Memento", "The Dark Knight"], ["Inception", "Interstellar", "Dunkirk"], ["Tenet", "Oppenheimer"]],
+      [["Minority Report", "Catch Me If You Can", "Munich"], ["Lincoln", "Bridge of Spies", "The Post"], ["West Side Story", "The Fabelmans"]],
+      [["Polytechnique", "Maelstrom"], ["Prisoners", "Sicario", "Arrival", "Blade Runner 2049"], ["Dune", "Dune: Part Two"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Directed by Quentin Tarantino" }, { "label": "Directed by Martin Scorsese" }, { "label": "Directed by the Coen Brothers" }],
+    "cols": [{ "label": "1990s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["Pulp Fiction", "Reservoir Dogs", "Jackie Brown"], ["Kill Bill: Vol. 1", "Kill Bill: Vol. 2", "Death Proof", "Inglourious Basterds"], ["Django Unchained", "The Hateful Eight", "Once Upon a Time in Hollywood"]],
+      [["Goodfellas", "Casino", "Cape Fear"], ["Gangs of New York", "The Aviator", "The Departed"], ["Shutter Island", "The Wolf of Wall Street", "The Irishman"]],
+      [["Fargo", "The Big Lebowski", "Barton Fink"], ["No Country for Old Men", "O Brother, Where Art Thou?", "Burn After Reading"], ["True Grit", "Inside Llewyn Davis", "Hail, Caesar!"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Features Tom Hanks" }, { "label": "Features Denzel Washington" }, { "label": "Features Meryl Streep" }],
+    "cols": [{ "label": "1990s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["Forrest Gump", "Apollo 13", "Saving Private Ryan"], ["Cast Away", "The Terminal", "Catch Me If You Can"], ["Captain Phillips", "Bridge of Spies", "Sully"]],
+      [["Philadelphia", "Malcolm X", "The Hurricane"], ["Training Day", "American Gangster", "Man on Fire"], ["Flight", "The Equalizer", "Fences"]],
+      [["The Bridges of Madison County", "Death Becomes Her", "The River Wild"], ["The Devil Wears Prada", "Adaptation", "Mamma Mia!"], ["The Iron Lady", "The Post", "Little Women"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Features Robert De Niro" }, { "label": "Features Jack Nicholson" }, { "label": "Features Jodie Foster" }],
+    "cols": [{ "label": "1970s" }, { "label": "1980s" }, { "label": "1990s" }],
+    "answers": [
+      [["The Godfather Part II", "Taxi Driver", "The Deer Hunter", "Mean Streets"], ["Raging Bull", "The King of Comedy", "Once Upon a Time in America", "Midnight Run"], ["Goodfellas", "Cape Fear", "Casino", "Heat"]],
+      [["Chinatown", "One Flew Over the Cuckoo's Nest", "Five Easy Pieces", "The Last Detail"], ["The Shining", "Terms of Endearment", "Batman", "Prizzi's Honor"], ["A Few Good Men", "As Good as It Gets", "Mars Attacks!"]],
+      [["Taxi Driver", "Bugsy Malone", "Freaky Friday"], ["The Accused", "Foxes"], ["The Silence of the Lambs", "Contact", "Nell"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Set in the 1940s" }, { "label": "Set in the 1970s" }, { "label": "Set in the 1980s" }],
+    "cols": [{ "label": "United States" }, { "label": "United Kingdom" }, { "label": "Germany" }],
+    "answers": [
+      [["Casablanca", "It's a Wonderful Life", "The Maltese Falcon"], ["Brief Encounter", "The Third Man"], ["Downfall", "The Counterfeiters"]],
+      [["Boogie Nights", "Dazed and Confused", "Almost Famous"], ["24 Hour Party People", "The Damned United"], ["The Baader Meinhof Complex", "The American Friend"]],
+      [["The Breakfast Club", "Ferris Bueller's Day Off", "Say Anything"], ["Billy Elliot", "This Is England", "Gregory's Girl"], ["The Lives of Others", "Good Bye, Lenin!"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "A romantic comedy" }, { "label": "A horror film" }, { "label": "A heist film" }],
+    "cols": [{ "label": "1970s" }, { "label": "1990s" }, { "label": "2000s" }],
+    "answers": [
+      [["Annie Hall", "Manhattan"], ["Pretty Woman", "Sleepless in Seattle", "Four Weddings and a Funeral"], ["Love Actually", "Bridget Jones's Diary", "500 Days of Summer"]],
+      [["The Exorcist", "Halloween", "The Texas Chain Saw Massacre", "Carrie"], ["Scream", "The Sixth Sense", "Misery"], ["28 Days Later", "Saw", "The Descent"]],
+      [["The Sting", "Dog Day Afternoon"], ["Heat", "The Usual Suspects", "Ronin"], ["Ocean's Eleven", "The Italian Job", "Inside Man"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "A James Bond film" }, { "label": "A Batman film" }, { "label": "A Star Trek film" }],
+    "cols": [{ "label": "1980s" }, { "label": "1990s" }, { "label": "2000s" }],
+    "answers": [
+      [["Octopussy", "The Living Daylights", "For Your Eyes Only"], ["GoldenEye", "Tomorrow Never Dies"], ["Casino Royale", "Die Another Day"]],
+      [["Batman"], ["Batman Returns"], ["Batman Begins", "The Dark Knight"]],
+      [["Star Trek II: The Wrath of Khan", "Star Trek IV: The Voyage Home"], ["Star Trek: First Contact"], ["Star Trek"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Features Robert De Niro" }, { "label": "Features Al Pacino" }, { "label": "Features Meryl Streep" }],
+    "cols": [{ "label": "1970s" }, { "label": "1990s" }, { "label": "2000s" }],
+    "answers": [
+      [["The Godfather Part II", "Taxi Driver", "Mean Streets"], ["Heat", "Casino", "Ronin"], ["Meet the Parents", "Meet the Fockers"]],
+      [["The Godfather", "Dog Day Afternoon", "Serpico"], ["Heat", "Scent of a Woman", "The Devil's Advocate"], ["Insomnia", "Ocean's Thirteen", "Righteous Kill"]],
+      [["The Deer Hunter", "Kramer vs. Kramer", "Manhattan"], ["The Bridges of Madison County", "Death Becomes Her"], ["The Devil Wears Prada", "Mamma Mia!", "Adaptation"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Set at Christmas" }, { "label": "Set on a plane" }, { "label": "Set in prison" }],
+    "cols": [{ "label": "1980s" }, { "label": "1990s" }, { "label": "2000s" }],
+    "answers": [
+      [["Die Hard", "Gremlins"], ["Home Alone", "Batman Returns"], ["Love Actually", "Elf"]],
+      [["Airplane!"], ["Con Air", "Air Force One"], ["Red Eye", "Snakes on a Plane"]],
+      [["Stir Crazy"], ["The Shawshank Redemption", "The Green Mile"], ["O Brother, Where Art Thou?", "The Longest Yard"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Directed by Ridley Scott" }, { "label": "Directed by James Cameron" }, { "label": "Directed by Kathryn Bigelow" }],
+    "cols": [{ "label": "1980s" }, { "label": "1990s" }, { "label": "2000s" }],
+    "answers": [
+      [["Blade Runner", "Black Rain"], ["Thelma & Louise", "White Squall"], ["Gladiator", "Black Hawk Down", "American Gangster"]],
+      [["The Terminator", "Aliens"], ["Titanic", "True Lies"], ["Avatar"]],
+      [["Near Dark", "Blue Steel"], ["Point Break", "Strange Days"], ["The Hurt Locker", "K-19: The Widowmaker"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Set in space" }, { "label": "Set at sea" }, { "label": "Set in New York City" }],
+    "cols": [{ "label": "1990s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["Apollo 13", "Contact"], ["Sunshine", "Moon"], ["Interstellar", "Gravity", "The Martian"]],
+      [["Titanic", "Waterworld"], ["Master and Commander: The Far Side of the World", "Finding Nemo", "The Perfect Storm"], ["Life of Pi", "In the Heart of the Sea"]],
+      [["You've Got Mail", "Home Alone 2: Lost in New York"], ["Gangs of New York", "Spider-Man"], ["Birdman", "The Avengers"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Features Tom Hardy" }, { "label": "Features Cillian Murphy" }, { "label": "Features Gary Oldman" }],
+    "cols": [{ "label": "Directed by Christopher Nolan" }, { "label": "A superhero film" }, { "label": "A war film" }],
+    "answers": [
+      [["Inception", "The Dark Knight Rises", "Dunkirk"], ["The Dark Knight Rises", "Venom"], ["Dunkirk"]],
+      [["Batman Begins", "Inception", "Oppenheimer", "Dunkirk"], ["Batman Begins"], ["Dunkirk"]],
+      [["The Dark Knight", "The Dark Knight Rises", "Oppenheimer"], ["The Dark Knight", "The Dark Knight Rises"], ["Dunkirk", "Darkest Hour"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "A sports film" }, { "label": "A music film" }, { "label": "Based on a true story" }],
+    "cols": [{ "label": "1980s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["Chariots of Fire", "Caddyshack"], ["The Wrestler", "Bend It Like Beckham"], ["Moneyball", "Rush", "Ford v Ferrari"]],
+      [["This Is Spinal Tap", "Amadeus"], ["School of Rock", "Almost Famous", "Walk the Line"], ["Whiplash", "La La Land", "Bohemian Rhapsody"]],
+      [["Amadeus", "The Right Stuff"], ["Catch Me If You Can", "The Pursuit of Happyness", "Cinderella Man"], ["The Social Network", "The Imitation Game", "Spotlight"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "A Japanese film" }, { "label": "A French film" }, { "label": "An Italian film" }],
+    "cols": [{ "label": "Released in the 1950s or 1960s" }, { "label": "Released in the 1990s" }, { "label": "Released in the 2000s" }],
+    "answers": [
+      [["Seven Samurai", "Rashomon", "Yojimbo"], ["Princess Mononoke", "Ghost in the Shell"], ["Spirited Away", "Battle Royale"]],
+      [["Breathless", "The 400 Blows", "Jules and Jim"], ["La Haine", "Three Colours: Red"], ["Amelie", "A Prophet"]],
+      [["La Dolce Vita", "8 1/2"], ["Life Is Beautiful", "Il Postino"], ["Gomorrah"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "A Pixar film" }, { "label": "A Studio Ghibli film" }, { "label": "A stop-motion film" }],
+    "cols": [{ "label": "1990s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["Toy Story", "Toy Story 2", "A Bug's Life"], ["Finding Nemo", "The Incredibles", "Ratatouille", "Up"], ["Toy Story 3", "Inside Out", "Coco"]],
+      [["Princess Mononoke", "Kiki's Delivery Service"], ["Spirited Away", "Howl's Moving Castle", "Ponyo"], ["The Wind Rises", "From Up on Poppy Hill"]],
+      [["The Nightmare Before Christmas", "James and the Giant Peach"], ["Chicken Run", "Wallace & Gromit: The Curse of the Were-Rabbit", "Corpse Bride"], ["Isle of Dogs", "Kubo and the Two Strings"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Directed by David Fincher" }, { "label": "Directed by the Coen Brothers" }, { "label": "Directed by Paul Thomas Anderson" }],
+    "cols": [{ "label": "1990s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["Se7en", "Fight Club"], ["Zodiac", "The Curious Case of Benjamin Button"], ["The Social Network", "Gone Girl"]],
+      [["Fargo", "The Big Lebowski"], ["No Country for Old Men", "O Brother, Where Art Thou?", "Burn After Reading"], ["True Grit", "Inside Llewyn Davis"]],
+      [["Boogie Nights", "Magnolia"], ["There Will Be Blood", "Punch-Drunk Love"], ["The Master", "Phantom Thread"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Set in Scotland" }, { "label": "Set in Ireland" }, { "label": "Set in London" }],
+    "cols": [{ "label": "Released in the 1980s or earlier" }, { "label": "Released in the 1990s" }, { "label": "Released in the 2010s" }],
+    "answers": [
+      [["Local Hero", "Gregory's Girl", "Whisky Galore!"], ["Trainspotting", "Braveheart", "Rob Roy"], ["T2 Trainspotting", "Filth", "Sunshine on Leith"]],
+      [["The Quiet Man", "My Left Foot"], ["In the Name of the Father", "Michael Collins", "Waking Ned Devine"], ["Sing Street", "Brooklyn"]],
+      [["Mary Poppins", "My Fair Lady", "The Long Good Friday"], ["Notting Hill", "Lock, Stock and Two Smoking Barrels", "Four Weddings and a Funeral"], ["Paddington", "The King's Speech", "Darkest Hour"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Features Philip Seymour Hoffman" }, { "label": "Features Frances McDormand" }, { "label": "Features Nicole Kidman" }],
+    "cols": [{ "label": "1990s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["Boogie Nights", "The Big Lebowski", "The Talented Mr. Ripley"], ["Almost Famous", "Capote", "Charlie Wilson's War"], ["The Master", "Moneyball", "The Ides of March"]],
+      [["Fargo"], ["Almost Famous", "Wonder Boys", "Burn After Reading"], ["Moonrise Kingdom", "Three Billboards Outside Ebbing, Missouri"]],
+      [["Eyes Wide Shut", "To Die For", "Batman Forever"], ["Moulin Rouge!", "The Hours", "The Others"], ["Lion", "Bombshell"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "A Western" }, { "label": "A courtroom drama" }, { "label": "A musical" }],
+    "cols": [{ "label": "Released in the 1950s or 1960s" }, { "label": "Released in the 2000s" }, { "label": "Released in the 2010s" }],
+    "answers": [
+      [["The Searchers", "The Good, the Bad and the Ugly", "Butch Cassidy and the Sundance Kid"], ["3:10 to Yuma", "The Assassination of Jesse James by the Coward Robert Ford"], ["True Grit", "Django Unchained"]],
+      [["12 Angry Men", "Witness for the Prosecution", "Anatomy of a Murder"], ["Michael Clayton", "Fracture"], ["Dark Waters", "The Judge"]],
+      [["Singin' in the Rain", "West Side Story", "My Fair Lady", "Mary Poppins"], ["Chicago", "Moulin Rouge!", "Mamma Mia!"], ["La La Land", "Les Miserables", "The Greatest Showman", "Rocketman"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Set during World War II" }, { "label": "Set on the American frontier" }, { "label": "Set in space" }],
+    "cols": [{ "label": "Released in the 1950s or 1960s" }, { "label": "Released in the 1990s or 2000s" }, { "label": "Released in the 2010s or later" }],
+    "answers": [
+      [["The Bridge on the River Kwai", "The Great Escape"], ["Schindler's List", "Saving Private Ryan", "Life Is Beautiful", "Inglourious Basterds"], ["Dunkirk", "1917", "Jojo Rabbit", "Darkest Hour"]],
+      [["The Searchers", "The Magnificent Seven"], ["Dances with Wolves", "The Last of the Mohicans", "Unforgiven", "Gangs of New York"], ["The Revenant", "True Grit", "The Hateful Eight"]],
+      [["2001: A Space Odyssey", "Forbidden Planet"], ["Apollo 13", "Contact", "Star Trek", "Sunshine"], ["Interstellar", "Gravity", "The Martian", "Dune"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Features Kate Winslet" }, { "label": "Features Cate Blanchett" }, { "label": "Features Emma Thompson" }],
+    "cols": [{ "label": "1990s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["Titanic", "Sense and Sensibility", "Heavenly Creatures"], ["Eternal Sunshine of the Spotless Mind", "The Reader", "Finding Neverland"], ["Steve Jobs", "The Dressmaker", "Divergent"]],
+      [["Elizabeth", "Oscar and Lucinda", "The Talented Mr. Ripley"], ["The Aviator", "The Lord of the Rings: The Fellowship of the Ring", "Notes on a Scandal"], ["Blue Jasmine", "Carol", "Thor: Ragnarok"]],
+      [["Howards End", "The Remains of the Day", "Sense and Sensibility"], ["Love Actually", "Nanny McPhee"], ["Saving Mr. Banks", "Brave", "Late Night"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Directed by Guillermo del Toro" }, { "label": "Directed by Park Chan-wook" }, { "label": "Directed by Hayao Miyazaki" }],
+    "cols": [{ "label": "2000s" }, { "label": "2010s" }, { "label": "2020s" }],
+    "answers": [
+      [["Pan's Labyrinth", "Hellboy", "The Devil's Backbone", "Blade II"], ["The Shape of Water", "Crimson Peak"], ["Nightmare Alley", "Pinocchio", "Frankenstein"]],
+      [["Oldboy", "Joint Security Area", "Sympathy for Lady Vengeance"], ["The Handmaiden", "Stoker"], ["Decision to Leave"]],
+      [["Spirited Away", "Howl's Moving Castle", "Ponyo"], ["The Wind Rises"], ["The Boy and the Heron"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Features Keanu Reeves" }, { "label": "Features Sandra Bullock" }, { "label": "Features Will Smith" }],
+    "cols": [{ "label": "1990s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["The Matrix", "Speed", "Point Break"], ["The Matrix Reloaded", "The Matrix Revolutions", "Constantine"], ["John Wick"]],
+      [["Speed", "While You Were Sleeping"], ["Miss Congeniality", "Crash", "The Blind Side"], ["Gravity", "The Heat", "Bird Box"]],
+      [["Independence Day", "Men in Black", "Bad Boys"], ["I, Robot", "Hitch", "The Pursuit of Happyness"], ["Suicide Squad", "Aladdin"]]
+    ]
+  },
+  {
+    "rows": [{ "label": "Directed by Danny Boyle" }, { "label": "Directed by Sam Mendes" }, { "label": "Directed by Guy Ritchie" }],
+    "cols": [{ "label": "1990s" }, { "label": "2000s" }, { "label": "2010s" }],
+    "answers": [
+      [["Trainspotting", "Shallow Grave"], ["28 Days Later", "Slumdog Millionaire", "Sunshine"], ["127 Hours", "Steve Jobs", "T2 Trainspotting"]],
+      [["American Beauty"], ["Road to Perdition", "Jarhead", "Revolutionary Road"], ["Skyfall", "1917"]],
+      [["Lock, Stock and Two Smoking Barrels"], ["Snatch", "RocknRolla"], ["The Man from U.N.C.L.E.", "King Arthur: Legend of the Sword", "Aladdin"]]
+    ]
+  }
+]
