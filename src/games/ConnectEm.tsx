@@ -116,6 +116,11 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
   };
 
   const allSolvedOrFailed = phase === 'done';
+  const GROUP_COLORS = ['#c9a227', '#2e9e6b', '#2f7fd6', '#7c5cd6'];
+  const colorFor = (theme: string) => {
+    const idx = puzzle.groups.findIndex((g) => g.theme === theme);
+    return GROUP_COLORS[idx >= 0 ? idx : 0];
+  };
 
   return (
     <GameShell meta={meta}>
@@ -128,33 +133,32 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
           <span key={i} className={'dot' + (i < MISTAKES_ALLOWED - mistakes ? '' : ' used')} />
         ))}
       </div>
-      {message && <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)' }}>{message}</p>}
-      <div className="wall-grid" style={shake ? { transform: 'translateX(0)', animation: 'none', opacity: 0.85 } : undefined}>
+      {message && <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontFamily: 'var(--font-ui)', fontSize: 14 }}>{message}</p>}
+      <div className="wall-grid">
         {solved.map((g) => (
-          <div className="wall-group-label" key={g.theme}>
-            <b>{g.theme}</b>
-            <span>{g.words.join(', ')}</span>
+          <div className="wall-solved" key={g.theme} style={{ background: colorFor(g.theme) }}>
+            <span className="ws-theme">{g.theme}</span>
+            <span className="ws-words">{g.words.join(', ')}</span>
           </div>
         ))}
         {!allSolvedOrFailed && remainingTiles.map((w) => (
           <button
             key={w}
-            className={'wall-tile' + (selected.includes(w) ? ' sel' : '')}
+            className={'wall-tile' + (selected.includes(w) ? ' sel' : '') + (shake && selected.length === 0 ? ' hint' : '')}
             onClick={() => toggle(w)}
           >{w}</button>
         ))}
-        {allSolvedOrFailed && !solved.length && null}
       </div>
       {!allSolvedOrFailed ? (
-        <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 16 }}>
+        <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 18, flexWrap: 'wrap' }}>
           <button className="btn ghost" onClick={shuffleTiles}>Shuffle</button>
           <button className="btn secondary" onClick={() => setSelected([])} disabled={!selected.length}>Deselect all</button>
           <button className="btn" onClick={submit} disabled={selected.length !== 4}>Submit</button>
         </div>
       ) : (
-        <div style={{ textAlign: 'center', marginTop: 16 }}>
-          <p style={{ fontStyle: 'italic', color: 'var(--ink-soft)' }}>
-            {solved.length === 4 ? 'A clean sweep of the wall.' : 'Out of guesses — the solutions are shown.'}
+        <div style={{ textAlign: 'center', marginTop: 18 }}>
+          <p style={{ fontStyle: 'italic', color: 'var(--ink-soft)', fontFamily: 'var(--font-ui)', fontSize: 14 }}>
+            {solved.length === 4 ? 'A clean sweep of the wall.' : 'Out of guesses – the solutions are shown above.'}
           </p>
         </div>
       )}

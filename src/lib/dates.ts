@@ -56,13 +56,16 @@ export function seededRandom(seed: number): () => number {
   };
 }
 
-/** Deterministic daily rotation: pick n items from a bank, offset by day. */
+/** Deterministic daily selection: seeded shuffle of the bank, take n. Same for everyone on a given date. */
 export function dailyRotation<T>(bank: T[], n: number, dateKey: string): T[] {
   if (bank.length === 0) return [];
-  const offset = daysSinceEpoch(dateKey) % bank.length;
-  const out: T[] = [];
-  for (let i = 0; i < Math.min(n, bank.length); i++) out.push(bank[(offset + i) % bank.length]);
-  return out;
+  const rand = seededRandom(hashStr('pick:' + dateKey));
+  const idx = bank.map((_, i) => i);
+  for (let i = idx.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [idx[i], idx[j]] = [idx[j], idx[i]];
+  }
+  return idx.slice(0, Math.min(n, bank.length)).map((i) => bank[i]);
 }
 
 /** Pick one item from a bank for a given key (e.g. one wall per day). */

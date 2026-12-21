@@ -13,7 +13,7 @@ function check(cond, msg) {
   if (!cond) errors.push(msg);
 }
 
-const need = ['speedem', 'pressem', 'connectem', 'mapem', 'castem', 'chartem', 'filmem', 'verseem', 'nameem', 'religem'];
+const need = ['speedem', 'connectem', 'mapem', 'castem', 'chartem', 'filmem', 'verseem', 'nameem', 'religem'];
 
 if (!existsSync(banks)) {
   console.error('content/banks missing');
@@ -55,17 +55,6 @@ for (const game of need) {
       arr.forEach((q, i) => {
         if (Array.isArray(q.choices)) check(q.choices.length === 4, `${game}[${i}]: needs 4 choices`);
         else check(typeof q.answer === 'string', `${game}[${i}]: neither choice nor typed question`);
-      });
-      break;
-    case 'pressem':
-      check(arr.length >= 1, `${game}: want 8 weekly sets, got ${arr.length}`);
-      arr.forEach((w, i) => {
-        check(typeof w.weekKey === 'string', `${game}[${i}]: bad weekKey`);
-        check(Array.isArray(w.questions) && w.questions.length === 7, `${game}[${i}]: needs 7 questions`);
-        w.questions.forEach((q, j) => {
-          check(Array.isArray(q.choices) && q.choices.length === 4, `${game}[${i}].q${j}: needs 4 choices`);
-          check(Number.isInteger(q.answerIndex), `${game}[${i}].q${j}: bad answerIndex`);
-        });
       });
       break;
     case 'connectem':

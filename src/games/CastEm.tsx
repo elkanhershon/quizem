@@ -124,7 +124,7 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
         <div>
           <div className="card">
             <p style={{ margin: '0 0 10px', fontStyle: 'italic', color: 'var(--burgundy)' }}>
-              {missed.length === 0 ? 'A clean round — no decoys caught you.' : 'The round is over. The full cast:'}
+              {missed.length === 0 ? 'A clean round – no decoys caught you.' : 'The round is over. The full cast:'}
             </p>
             {remainingCast.map((c) => (
               <div className="reveal-row" key={c}><span className="r-a">{c}</span><span className="tag">In the cast</span></div>

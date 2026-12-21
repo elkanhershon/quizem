@@ -51,16 +51,17 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
     onFinish();
   };
 
-  const submit = () => {
+  const submit = (idx: number = active) => {
     if (!puzzle || over) return;
-    const row = Math.floor(active / 3);
-    const col = active % 3;
+    const row = Math.floor(idx / 3);
+    const col = idx % 3;
     const answers = puzzle.answers[row][col];
-    const input = values[active];
+    const input = values[idx];
+    if (!input.trim()) return;
     if (answerMatches(input, answers[0], answers.slice(1))) {
       const nextStatus = [...status];
-      nextStatus[active] = 'solved';
-      const nextActive = nextStatus.findIndex((s, i) => s === 'open' && i !== active);
+      nextStatus[idx] = 'solved';
+      const nextActive = nextStatus.findIndex((s, i) => s === 'open' && i !== idx);
       setStatus(nextStatus);
       if (nextActive === -1) finish(nextStatus, values);
       else {
@@ -71,8 +72,8 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
     } else {
       const l = lives - 1;
       setLives(l);
-      setValues(values.map((v, i) => (i === active ? '' : v)));
-      setMessage(`Not on the card — ${l} ${l === 1 ? 'life' : 'lives'} left.`);
+      setValues(values.map((v, i) => (i === idx ? '' : v)));
+      setMessage(`Not on the card – ${l} ${l === 1 ? 'life' : 'lives'} left.`);
       if (l <= 0) {
         const nextStatus = [...status];
         for (let i = 0; i < 9; i++) if (nextStatus[i] === 'open') nextStatus[i] = 'miss';
@@ -143,7 +144,8 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
                     <input
                       value={values[idx]}
                       onChange={(e) => setValues(values.map((v, i) => (i === idx ? e.target.value : v)))}
-                      onKeyDown={(e) => { if (e.key === 'Enter' && values[idx].trim()) submit(); }}
+                      onFocus={() => setActive(idx)}
+                      onKeyDown={(e) => { if (e.key === 'Enter') submit(idx); }}
                       placeholder="Film?"
                       aria-label={`Row ${ri + 1}, column ${ci + 1}`}
                     />
@@ -162,13 +164,13 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
       </div>
       {!over && (
         <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 14 }}>
-          <button className="btn" onClick={submit} disabled={!values[active].trim()}>Submit</button>
+          <button className="btn" onClick={() => submit(active)} disabled={!values[active].trim()}>Submit</button>
           <button className="btn ghost" onClick={giveUp}>Give up on this cell</button>
         </div>
       )}
       {over && (
         <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--ink-soft)', marginTop: 12 }}>
-          {status.every((s) => s === 'solved') ? 'Nine for nine — the grid is yours.' : lives <= 0 ? 'Out of lives — the missing titles are revealed.' : 'The grid is complete.'}
+          {status.every((s) => s === 'solved') ? 'Nine for nine – the grid is yours.' : lives <= 0 ? 'Out of lives – the missing titles are revealed.' : 'The grid is complete.'}
         </p>
       )}
     </GameShell>

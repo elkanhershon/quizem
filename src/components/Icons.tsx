@@ -8,8 +8,6 @@ export function GameIcon({ id, size = 26 }: { id: GameId; size?: number }) {
   switch (id) {
     case 'speedem': return (
       <svg {...p}><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" /></svg>);
-    case 'pressem': return (
-      <svg {...p}><path d="M4 5h13v14a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2V5Z" /><path d="M17 8h3v11a2 2 0 0 1-2 2" /><path d="M7 8.5h7M7 12h7M7 15.5h4" /></svg>);
     case 'connectem': return (
       <svg {...p}><rect x="3" y="3" width="7" height="7" rx="1" /><rect x="14" y="3" width="7" height="7" rx="1" /><rect x="3" y="14" width="7" height="7" rx="1" /><rect x="14" y="14" width="7" height="7" rx="1" /></svg>);
     case 'mapem': return (

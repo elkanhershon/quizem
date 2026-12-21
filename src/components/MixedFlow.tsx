@@ -55,7 +55,7 @@ export function MixedQuestionFlow({ meta, questions, onDone }: {
         <span className="progress-note">Score {correct}</span>
       </div>
       <div className="card" style={{ marginTop: 12 }}>
-        <p style={{ fontSize: 19, lineHeight: 1.45, margin: '0 0 14px' }}>{q.q}</p>
+        <p className="question-text">{q.q}</p>
         {choice ? (
           (q as ChoiceQuestion).choices.map((c, i) => {
             let cls = 'choice-btn';

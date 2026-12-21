@@ -32,7 +32,7 @@ export function MapEm({ meta, dateKey, onFinish, result }: {
   if (result) {
     return (
       <GameShell meta={meta}>
-        <ResultCard meta={meta} verdict={result.score >= 75 ? 'Cartographer extraordinaire.' : result.score > 0 ? 'Found it — eventually.' : 'Lost at sea.'}
+        <ResultCard meta={meta} verdict={result.score >= 75 ? 'Cartographer extraordinaire.' : result.score > 0 ? 'Found it – eventually.' : 'Lost at sea.'}
           score={result.score} maxScore={result.maxScore}
           sub={result.score > 0 ? undefined : undefined} />
       </GameShell>

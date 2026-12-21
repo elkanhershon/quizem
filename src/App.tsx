@@ -57,7 +57,6 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
   today: string; onOpen: (id: GameId) => void; onArchive: (id: GameId) => void; onStats: () => void; tick: number;
 }) {
   const dailies = useMemo(() => GAMES.filter((g) => g.schedule === 'daily'), []);
-  const weekly = useMemo(() => GAMES.filter((g) => g.schedule === 'weekly'), []);
 
   const tile = (g: (typeof GAMES)[number]) => (
     <div key={g.id + tick}>
@@ -80,8 +79,6 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
       <div className="home">
         <p className="section-label">Today’s Puzzles</p>
         <div className="tile-grid">{dailies.map(tile)}</div>
-        <p className="section-label">This Week</p>
-        <div className="tile-grid">{weekly.map(tile)}</div>
         <p className="section-label">More</p>
         <button className="tile" style={{ ['--tile-color' as any]: 'var(--gold)' }} onClick={onStats}>
           <h3>Your Statistics</h3>
@@ -100,7 +97,7 @@ function Archive({ id, onBack }: { id: GameId; onBack: () => void }) {
     <>
       <Masthead showBack onBack={onBack} />
       <div className="game">
-        <h2 className="game-title" style={{ color: meta.color }}>{meta.name} — Archive</h2>
+        <h2 className="game-title" style={{ color: meta.color }}>{meta.name} – Archive</h2>
         <hr className="game-rule" />
         {keys.length === 0 && <p style={{ fontStyle: 'italic', color: 'var(--ink-soft)' }}>No plays yet. The archive fills as you go.</p>}
         <div className="archive-list">

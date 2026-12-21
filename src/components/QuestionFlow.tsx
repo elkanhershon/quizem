@@ -74,7 +74,7 @@ export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone }: {
         </>
       ) : <div style={{ height: 12 }} />}
       <div className="card">
-        <p style={{ fontSize: 19, lineHeight: 1.45, margin: '0 0 14px' }}>{q.q}</p>
+        <p className="question-text">{q.q}</p>
         {q.choices.map((c, i) => {
           let cls = 'choice-btn';
           if (picked !== null || timedOut) {

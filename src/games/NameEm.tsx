@@ -106,7 +106,7 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
     if (!q) return;
     const match = round.answers.find((a) => answerMatches(q, a.answer));
     if (!match) {
-      setMsg('Not one of our answers — try something else.');
+      setMsg('Not one of our answers – try something else.');
       return;
     }
     if (roundGiven.some((g) => g.answer === match.answer)) {
@@ -153,7 +153,7 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
           verdict={verdictFor(result.score)}
           score={result.score}
           maxScore={result.maxScore}
-          sub={result.score >= WIN_TARGET ? 'Target beaten — nicely niche.' : 'Target: 60 or more.'}
+          sub={result.score >= WIN_TARGET ? 'Target beaten – nicely niche.' : 'Target: 60 or more.'}
         >
           <p className="pp-foot">{FOOTNOTE}</p>
         </ResultCard>
@@ -169,7 +169,7 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
           verdict={verdictFor(finalScore)}
           score={finalScore}
           maxScore={100}
-          sub={finalScore >= WIN_TARGET ? 'Target beaten — nicely niche.' : 'Target: 60 or more.'}
+          sub={finalScore >= WIN_TARGET ? 'Target beaten – nicely niche.' : 'Target: 60 or more.'}
         >
           <p className="pp-foot">{FOOTNOTE}</p>
         </ResultCard>
@@ -191,7 +191,7 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
         <span className="progress-note">Points scored: {totalPoints}</span>
       </div>
       <p className="pp-targetnote">
-        Fewer points is better — your final score is 100 minus the points you collect. Score {WIN_TARGET}+ to win.
+        Fewer points is better – your final score is 100 minus the points you collect. Score {WIN_TARGET}+ to win.
       </p>
       <div className="pp-banner">Round {roundIdx + 1}: {round.category}</div>
       {list && <p className="pp-prompt">{round.prompt}</p>}
@@ -261,7 +261,7 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
                         Pick ({slotsLeft} left)
                       </button>
                     ) : (
-                      <span className="pp-muted">—</span>
+                      <span className="pp-muted">–</span>
                     )}
                   </td>
                 </tr>
@@ -276,10 +276,18 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
       )}
 
       <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 16 }}>
-        <button className="btn" onClick={nextRound}>
+        <button
+          className="btn"
+          onClick={nextRound}
+          disabled={roundGiven.length === 0}
+          title={roundGiven.length === 0 ? 'Give at least one answer first' : undefined}
+        >
           {roundIdx + 1 >= ROUNDS ? 'See my score' : 'Next round'}
         </button>
       </div>
+      {roundGiven.length === 0 && (
+        <p className="pp-foot" style={{ marginTop: 8 }}>Give at least one answer to move on to the next round.</p>
+      )}
 
       <p className="pp-foot">{FOOTNOTE}</p>
     </GameShell>

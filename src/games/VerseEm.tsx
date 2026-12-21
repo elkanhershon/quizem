@@ -88,7 +88,7 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
             />
           ) : (
             <span style={{ color: lineOk ? 'var(--good)' : 'var(--bad)', fontWeight: 600, textDecoration: lineOk ? 'none' : 'line-through' }}>
-              {line.trim() || '—'}
+              {line.trim() || '–'}
             </span>
           )}
           {after}
@@ -99,9 +99,9 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
         {stage === 'poet' && (
           <div>
             <p style={{ fontSize: 14, color: lineOk ? 'var(--good)' : 'var(--bad)', margin: '6px 0 10px' }}>
-              {lineOk ? `Correct — the line reads "${p.answer}".` : `Not quite — the line reads "${p.answer}".`}
+              {lineOk ? `Correct – the line reads "${p.answer}".` : `Not quite – the line reads "${p.answer}".`}
             </p>
-            <label style={{ fontSize: 14 }}>Bonus point — who wrote it?</label>
+            <label style={{ fontSize: 14 }}>Bonus point – who wrote it?</label>
             <input
               className="text-input"
               style={{ margin: '6px 0 10px' }}
@@ -118,7 +118,7 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
         {stage === 'revealed' && (
           <div>
             <p style={{ fontSize: 14, margin: '6px 0', color: poetOk ? 'var(--good)' : 'var(--bad)' }}>
-              {poetOk ? `Bonus point!` : `The poet was ${p.poet}${p.work ? ` — ${p.work}` : ''}.`}
+              {poetOk ? `Bonus point!` : `The poet was ${p.poet}${p.work ? ` – ${p.work}` : ''}.`}
             </p>
             <button className="btn" onClick={next}>
               {idx + 1 >= puzzle.passages.length ? 'See results' : 'Next passage'}

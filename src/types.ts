@@ -1,7 +1,7 @@
 // Quiz'Em shared types
 
 export type GameId =
-  | 'speedem' | 'pressem' | 'connectem' | 'mapem'
+  | 'speedem' | 'connectem' | 'mapem'
   | 'castem' | 'chartem' | 'filmem' | 'verseem' | 'nameem' | 'religem';
 
 export interface GameResult {
@@ -39,7 +39,6 @@ export interface FreeQuestion {
 }
 
 export interface SpeedPuzzle { questions: ChoiceQuestion[] }
-export interface PressPuzzle { weekKey: string; questions: ChoiceQuestion[] }
 export interface ReligPuzzle { questions: FreeQuestion[] }
 export interface ChartPuzzle { questions: (ChoiceQuestion | FreeQuestion)[] }
 

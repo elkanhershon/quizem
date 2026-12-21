@@ -1,19 +1,16 @@
 import type { ReactNode } from 'react';
 import type { GameMeta } from '../types';
+import { LogoLockup } from './Logo';
 
 export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; showBack?: boolean; onBack?: () => void }) {
   return (
     <header className="masthead">
       <div className="masthead-row">
         {showBack ? (
-          <button className="back-link" onClick={onBack}>← Back</button>
-        ) : <span />}
-        <div>
-          <p className="kicker">The Daily Puzzle Portfolio</p>
-          <h1>Quiz<span className="apos">&rsquo;</span>Em</h1>
-          {dateLine && <p className="dateline">{dateLine}</p>}
-        </div>
-        {showBack ? <span style={{ width: 58 }} /> : <span style={{ width: 58 }} />}
+          <button className="back-link" onClick={onBack}>← All games</button>
+        ) : <span className="masthead-spacer" />}
+        <LogoLockup dateLine={dateLine} />
+        <span className="masthead-spacer" />
       </div>
     </header>
   );
@@ -36,7 +33,7 @@ export function ResultCard({ meta, verdict, score, maxScore, sub, children }: {
   return (
     <div className="result-card">
       <p className="result-verdict" style={{ color: meta.color }}>{verdict}</p>
-      <p className="result-score">{score}<span style={{ fontSize: 20, color: 'var(--ink-soft)' }}> / {maxScore}</span></p>
+      <p className="result-score">{score}<span style={{ fontSize: 22, color: 'var(--ink-soft)' }}> / {maxScore}</span></p>
       {sub && <p className="result-sub">{sub}</p>}
       {children}
     </div>
