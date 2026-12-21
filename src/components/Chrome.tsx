@@ -1,8 +1,32 @@
-import { useState, type ReactNode } from 'react';
+import { useState, type CSSProperties, type ReactNode } from 'react';
 import type { GameMeta } from '../types';
 import { HEADER_IMAGE, HEADER_EYES } from '../cats/catImages';
 import { QUOTES } from '../cats/quotes';
 import { Cat } from './Cats';
+
+// Cooper Black advance widths in em units, measured from Cooper-Black.otf
+// (scripts/quote-metrics.cjs). Used to size the phone callout font per quote:
+// the quote's longest word must fit the narrow callout, whatever it says.
+const CHAR_W: Record<string, number> = {"0":0.512,"1":0.3985,"2":0.512,"3":0.658,"4":0.597,"5":0.456,"6":0.513,"7":0.512,"8":0.6105,"9":0.513," ":0.228,"!":0.2845,"\"":0.399,"#":0.5815,"$":0.613,"%":0.79,"&":0.854,"'":0.2845,"(":0.35,")":0.35,"*":0.54,"+":0.611,",":0.2845,"-":0.2845,".":0.2845,"/":0.35,":":0.2845,";":0.2845,"<":0.5125,"=":0.562,">":0.5125,"?":0.3985,"@":0.759,"A":0.857,"B":0.7435,"C":0.738,"D":0.8455,"E":0.703,"F":0.6555,"G":0.821,"H":0.799,"I":0.418,"J":0.632,"K":0.86,"L":0.628,"M":0.9235,"N":0.85,"O":0.809,"P":0.705,"Q":0.809,"R":0.8075,"S":0.6365,"T":0.6925,"U":0.836,"V":0.813,"W":1.182,"X":0.798,"Y":0.7635,"Z":0.695,"[":0.37,"\\":0.35,"]":0.37,"^":0.4915,"_":0.512,"`":0.2235,"a":0.593,"b":0.667,"c":0.5435,"d":0.673,"e":0.545,"f":0.4265,"g":0.577,"h":0.686,"i":0.3635,"j":0.3935,"k":0.7775,"l":0.38,"m":1.021,"n":0.686,"o":0.6025,"p":0.678,"q":0.668,"r":0.5665,"s":0.482,"t":0.472,"u":0.666,"v":0.611,"w":0.9605,"x":0.6145,"y":0.6255,"z":0.533,"{":0.375,"|":0.214,"}":0.375,"~":0.501};
+
+function longestWordEm(quote: string): number {
+  let best = 0;
+  for (const w of quote.split(/\s+/)) {
+    let s = 0;
+    for (const ch of w) s += CHAR_W[ch] ?? 0.6;
+    if (s > best) best = s;
+  }
+  return best;
+}
+
+// Phone callout: 70px wide with 58px of text width; keep a 1px safety margin.
+const PHONE_TEXT_W = 57;
+const SIZE_LADDER = [9, 8.5, 8, 7.5, 7, 6.5];
+function phoneQuoteSize(quote: string): number {
+  const lenCap = quote.length > 60 ? 7.5 : quote.length > 40 ? 8 : quote.length > 24 ? 8.5 : 9;
+  const fit = SIZE_LADDER.find((s) => longestWordEm(quote) * s <= PHONE_TEXT_W) ?? 6.5;
+  return Math.min(lenCap, fit);
+}
 
 function shuffledIndices(n: number): number[] {
   const a = [...Array(n).keys()];
@@ -37,7 +61,10 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
         <div className="wordmark">
           <div className="logo-cat-wrap">
             <span className="logo-bubble-slot">
-              <span className={'meow-bubble' + lenClass}>{quote}</span>
+              <span
+                className={'meow-bubble' + lenClass}
+                style={{ '--qsize': `${phoneQuoteSize(quote)}px` } as CSSProperties}
+              >{quote}</span>
             </span>
             <span className="logo-img-box">
               <span className="logo-img-inner">

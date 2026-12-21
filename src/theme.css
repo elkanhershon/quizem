@@ -120,7 +120,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
   top: 36%; /* the cat's mouth line */
   transform: translateY(-50%); /* centre the callout on the mouth */
   right: -62px; /* right edge 2px left of the artwork, tail bridges to the mouth */
-  width: 112px;
+  width: 132px; /* wide enough that even the longest quote word fits at 13px */
   background: rgba(255, 255, 255, 0.97);
   border: 2px solid #000;
   border-radius: 8px;
@@ -159,13 +159,12 @@ button { font-family: var(--font-ui); cursor: pointer; }
   .masthead-row { position: relative; gap: 6px; }
   .masthead .masthead-spacer { width: 10px; }
   .masthead .back-link { position: absolute; right: 6px; bottom: 6px; font-size: 11px; }
-  /* Symmetric padding keeps the logo perfectly centred. At 196px content
-     width an 80px callout still fits on-screen to its left (360px geometry). */
-  .logo-img-box { width: min(360px, 100%); padding: 0 58px; }
-  .meow-bubble { top: 36%; transform: translateY(-50%); right: -56px; width: 80px; font-size: 9px; padding: 3px 5px 4px; border-radius: 7px; }
-  .meow-bubble.len-m { font-size: 8.5px; }
-  .meow-bubble.len-l { font-size: 8px; }
-  .meow-bubble.len-xl { font-size: 7.5px; }
+  /* Symmetric padding keeps the logo perfectly centred. At 216px content
+     width a 70px callout still fits on-screen to its left (360px geometry);
+     the callout font is sized per quote (--qsize) so long words always fit. */
+  .logo-img-box { width: min(360px, 100%); padding: 0 48px; }
+  .meow-bubble { top: 36%; transform: translateY(-50%); right: -46px; width: 70px; padding: 3px 4px 4px; border-radius: 7px; }
+  .meow-bubble, .meow-bubble.len-m, .meow-bubble.len-l, .meow-bubble.len-xl { font-size: var(--qsize, 9px); }
   .meow-bubble.meow-hidden { transform: translateY(-50%) scale(0.85); }
   .meow-bubble::after { right: -10px; margin-top: -5px; border-left-width: 10px; border-top-width: 5px; border-bottom-width: 5px; }
 }
@@ -398,8 +397,8 @@ button { font-family: var(--font-ui); cursor: pointer; }
   color: var(--burgundy);
 }
 
-
 /* ---- archive + stats ---- */
+
 .archive-list { display: grid; gap: 8px; }
 .archive-row {
   display: flex; justify-content: space-between; align-items: center;
