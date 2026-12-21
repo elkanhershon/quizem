@@ -423,6 +423,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
   font-family: var(--font-ui);
   font-size: 13px;
   font-weight: 700;
+  text-transform: uppercase; /* Connect'Em items always display fully capitalised */
   padding: 6px;
   line-height: 1.2;
   transition: background 0.12s ease, transform 0.1s ease;
@@ -433,7 +434,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .wall-tile.hint { animation: shakeX 0.35s ease; background: var(--bad-wash); }
 .wall-solved { grid-column: 1 / -1; border-radius: var(--radius-sm); padding: 13px 16px; text-align: center; animation: slideDown 0.3s ease both; color: #fff; }
 .wall-solved .ws-theme { font-family: var(--font-ui); font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; display: block; margin-bottom: 4px; }
-.wall-solved .ws-words { font-family: var(--font-ui); font-size: 14px; font-weight: 600; }
+.wall-solved .ws-words { font-family: var(--font-ui); font-size: 14px; font-weight: 600; text-transform: uppercase; }
 .mistakes-dots { display: flex; gap: 7px; justify-content: center; margin: 14px 0; }
 .mistakes-dots .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--ink); transition: background 0.2s ease; }
 .mistakes-dots .dot.used { background: var(--line-strong); }
