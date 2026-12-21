@@ -1,295 +1,2396 @@
 [
-  { "q": "Which Elvis Presley single became his first UK No.1 in 1957?", "choices": ["Heartbreak Hotel", "All Shook Up", "Hound Dog", "Jailhouse Rock"], "answerIndex": 1, "note": "'Heartbreak Hotel' was his first US No.1, but he didn't top the UK chart until 'All Shook Up'." },
-  { "q": "Which Beatles drummer was the last to join the band, in August 1962?", "answer": "Ringo Starr", "accept": ["ringo", "richard starkey"] },
-  { "q": "Bill Haley's 'Rock Around the Clock' found a second life after being featured in which 1955 film?", "choices": ["Blackboard Jungle", "The Wild One", "Rebel Without a Cause", "Jailhouse Rock"], "answerIndex": 0 },
-  { "q": "What was the name of Buddy Holly's backing band?", "choices": ["The Crickets", "The Shadows", "The Comets", "The Blue Caps"], "answerIndex": 0 },
-  { "q": "Which Memphis record label, founded by Sam Phillips in 1952, launched Elvis Presley?", "answer": "Sun Records", "accept": ["sun"] },
-  { "q": "Which of these Little Richard singles was released first, in late 1955?", "choices": ["Long Tall Sally", "Tutti Frutti", "Good Golly Miss Molly", "Lucille"], "answerIndex": 1 },
-  { "q": "Which Johnny Cash song, released in 1955, opens 'I hear the train a comin''?", "choices": ["I Walk the Line", "Ring of Fire", "Folsom Prison Blues", "Big River"], "answerIndex": 2 },
-  { "q": "Which 1958 Chuck Berry single tells the story of a country boy who 'could play a guitar just like ringing a bell'?", "answer": "Johnny B. Goode", "accept": ["johnny b goode", "johnny be good"] },
-  { "q": "Cliff Richard's backing group, originally called The Drifters, later became known as what?", "choices": ["The Shadows", "The Tornados", "The Dakotas", "The Outlaws"], "answerIndex": 0 },
-  { "q": "Which Glasgow-born skiffle star took 'Rock Island Line' into the UK Top 10 in 1956?", "answer": "Lonnie Donegan", "accept": ["donegan"] },
-  { "q": "In which year did Jerry Lee Lewis have a hit with 'Great Balls of Fire'?", "choices": ["1955", "1956", "1957", "1958"], "answerIndex": 2 },
-  { "q": "Buddy Holly and Ritchie Valens died in the 1959 plane crash known as 'The Day the Music Died' — which third star died with them?", "choices": ["The Big Bopper", "Eddie Cochran", "Gene Vincent", "Sam Cooke"], "answerIndex": 0 },
-  { "q": "What was The Beatles' first single, released in October 1962?", "choices": ["Please Please Me", "Love Me Do", "From Me to You", "She Loves You"], "answerIndex": 1 },
-  { "q": "In which year did The Beatles release 'Please Please Me', their first single to reach No.1?", "answer": "1963" },
-  { "q": "Which Beatles album was recorded largely in a single ten-hour session in February 1963?", "choices": ["Please Please Me", "With The Beatles", "A Hard Day's Night", "Beatles for Sale"], "answerIndex": 0 },
-  { "q": "The Rolling Stones took their name from a song by which bluesman?", "choices": ["Muddy Waters", "Howlin' Wolf", "B.B. King", "John Lee Hooker"], "answerIndex": 0, "note": "The Muddy Waters track was 'Rollin' Stone'." },
-  { "q": "In which year did Bob Dylan 'go electric' at the Newport Folk Festival?", "answer": "1965" },
-  { "q": "In which year did The Beach Boys release 'Pet Sounds'?", "choices": ["1964", "1965", "1966", "1967"], "answerIndex": 2 },
-  { "q": "Which Beach Boys song was their only UK No.1 single?", "choices": ["I Get Around", "God Only Knows", "Good Vibrations", "Help Me Rhonda"], "answerIndex": 2 },
-  { "q": "Which 1964 Kinks hit was built on Dave Davies's famous sliced-cone speaker riff?", "answer": "You Really Got Me", "accept": ["you really got me"] },
-  { "q": "Which founding member of The Hollies left the band in 1966 and later formed Crosby, Stills & Nash?", "choices": ["Graham Nash", "Allan Clarke", "Tony Hicks", "Bobby Elliott"], "answerIndex": 0 },
-  { "q": "Aretha Franklin's 1967 hit 'Respect' was originally recorded by which soul singer?", "choices": ["Sam Cooke", "Otis Redding", "Wilson Pickett", "James Brown"], "answerIndex": 1 },
-  { "q": "In which US city was Motown founded in 1959?", "answer": "Detroit" },
-  { "q": "Which 1964 Supremes single became the first Tamla Motown record to top the UK chart?", "choices": ["Where Did Our Love Go", "Baby Love", "Stop! In the Name of Love", "You Keep Me Hangin' On"], "answerIndex": 1 },
-  { "q": "Which lead singer left The Supremes in 1970 for a solo career?", "answer": "Diana Ross" },
-  { "q": "In which town did the 1969 Woodstock festival actually take place?", "choices": ["Woodstock, New York", "Bethel, New York", "Saugerties, New York", "Yasgur, Vermont"], "answerIndex": 1, "note": "It was held on Max Yasgur's dairy farm near Bethel — never in Woodstock itself." },
-  { "q": "Jimi Hendrix closed Woodstock with a feedback-drenched rendition of which song?", "choices": ["Hey Joe", "Purple Haze", "The Star-Spangled Banner", "Voodoo Child (Slight Return)"], "answerIndex": 2 },
-  { "q": "In which year was The Beatles' 'Sgt. Pepper's Lonely Hearts Club Band' released?", "choices": ["1966", "1967", "1968", "1969"], "answerIndex": 1 },
-  { "q": "Which Beach Boys song did Paul McCartney once call the greatest song ever written?", "answer": "God Only Knows", "accept": ["god only knows"] },
-  { "q": "Which Doors singer was threatened with legal action after singing the word 'higher' on live US television in 1967?", "choices": ["Jim Morrison", "Roger Daltrey", "Mick Jagger", "Janis Joplin"], "answerIndex": 0 },
-  { "q": "Whose famous banana cover art graced The Velvet Underground & Nico in 1967?", "choices": ["Andy Warhol", "Peter Blake", "Klaus Voormann", "Robert Fraser"], "answerIndex": 0 },
-  { "q": "Which 1967 album, by The Velvet Underground with Nico, was reportedly bought by very few people — most of whom formed bands?", "answer": "The Velvet Underground & Nico", "accept": ["velvet underground and nico", "the banana album"] },
-  { "q": "Which 1973 Elton John double album features 'Bennie and the Jets' and 'Saturday Night's Alright for Fighting'?", "choices": ["Goodbye Yellow Brick Road", "Honky Château", "Don't Shoot Me I'm Only the Piano Player", "Caribou"], "answerIndex": 0 },
-  { "q": "Who has written the lyrics for Elton John's songs, including 'Candle in the Wind', since 1967?", "answer": "Bernie Taupin", "accept": ["taupin"] },
-  { "q": "The 1974 Eurovision Song Contest, which ABBA won with 'Waterloo', was held in which English seaside town?", "choices": ["Blackpool", "Southport", "Brighton", "Bournemouth"], "answerIndex": 2 },
-  { "q": "In which year did ABBA release 'The Visitors', their final album before 2021's 'Voyage'?", "answer": "1981" },
-  { "q": "Which ABBA album, released in 1976, features 'Dancing Queen' and 'Money, Money, Money'?", "choices": ["Arrival", "Abba", "Voulez-Vous", "Super Trouper"], "answerIndex": 0 },
-  { "q": "How many consecutive weeks did Queen's 'Bohemian Rhapsody' spend at UK No.1 over Christmas 1975?", "choices": ["7", "8", "9", "10"], "answerIndex": 2 },
-  { "q": "Which Queen drummer wrote and sang 'I'm in Love with My Car', the B-side of 'Bohemian Rhapsody'?", "answer": "Roger Taylor" },
-  { "q": "Which American duo joined Fleetwood Mac in the mid-1970s, setting up 'Rumours'?", "choices": ["Stevie Nicks and Lindsey Buckingham", "Carole King and James Taylor", "Gram Parsons and Emmylou Harris", "Don and Phil Everly"], "answerIndex": 0 },
-  { "q": "In which year was Fleetwood Mac's 'Rumours' released?", "answer": "1977" },
-  { "q": "In which year was Led Zeppelin's untitled fourth album, featuring 'Stairway to Heaven', released?", "choices": ["1969", "1970", "1971", "1972"], "answerIndex": 2 },
-  { "q": "Which Led Zeppelin song was famously never released as a UK single during the band's lifetime?", "answer": "Stairway to Heaven", "accept": ["stairway"] },
-  { "q": "Which Pink Floyd album has spent over 900 weeks on the US Billboard 200?", "choices": ["The Dark Side of the Moon", "Wish You Were Here", "The Wall", "Animals"], "answerIndex": 0 },
-  { "q": "Which label released the Sex Pistols' debut single 'Anarchy in the UK' in 1976?", "choices": ["EMI", "Virgin", "A&M", "Decca"], "answerIndex": 0, "note": "They were dropped by EMI in early 1977; 'God Save the Queen' came out on Virgin." },
-  { "q": "In which year did the BBC ban the Sex Pistols' 'God Save the Queen' during Queen Elizabeth II's Silver Jubilee?", "answer": "1977" },
-  { "q": "Where did 'God Save the Queen' actually chart during Jubilee week 1977?", "choices": ["No.1", "No.2", "No.6", "It was barred from the chart entirely"], "answerIndex": 1, "note": "Many believe it was kept off the top by a fix in favour of Rod Stewart." },
-  { "q": "What was The Clash's debut single, released in 1977?", "choices": ["White Riot", "London's Burning", "Career Opportunities", "Janie Jones"], "answerIndex": 0 },
-  { "q": "Which New York band's 1976 debut album opens with 'Blitzkrieg Bop'?", "choices": ["Ramones", "Television", "Blondie", "Talking Heads"], "answerIndex": 0 },
-  { "q": "Which Bee Gees song opens the Saturday Night Fever soundtrack?", "answer": "Stayin' Alive", "accept": ["staying alive"] },
-  { "q": "Who produced Donna Summer's 1977 synthesiser milestone 'I Feel Love'?", "choices": ["Giorgio Moroder", "Quincy Jones", "Nile Rodgers", "Brian Eno"], "answerIndex": 0, "note": "Brian Eno famously burst in on Bowie in Berlin declaring 'I have heard the sound of the future'." },
-  { "q": "Which Scottish band had a UK No.1 in 1975 with 'Bye Bye Baby'?", "answer": "Bay City Rollers" },
-  { "q": "Which city were the Bay City Rollers famously from?", "choices": ["Glasgow", "Edinburgh", "Dundee", "Aberdeen"], "answerIndex": 1 },
-  { "q": "Which Scottish funk band topped the US Hot 100 in 1975 with 'Pick Up the Pieces'?", "answer": "Average White Band", "accept": ["awb"] },
-  { "q": "Which 1971 Rod Stewart hit began life as a B-side before radio flipped it?", "choices": ["Maggie May", "Sailing", "You Wear It Well", "Do Ya Think I'm Sexy?"], "answerIndex": 0 },
-  { "q": "Which Carole King album spent 15 weeks at No.1 in the US in 1971?", "answer": "Tapestry" },
-  { "q": "Which Joni Mitchell song warns 'they paved paradise and put up a parking lot'?", "choices": ["Big Yellow Taxi", "Both Sides Now", "Chelsea Morning", "Woodstock"], "answerIndex": 0 },
-  { "q": "Complete the lyric: 'They paved ______ and put up a parking lot.'", "answer": "paradise", "note": "Joni Mitchell, 'Big Yellow Taxi'." },
-  { "q": "In which year was Marvin Gaye's 'What's Going On' released?", "choices": ["1970", "1971", "1972", "1973"], "answerIndex": 1 },
-  { "q": "Which Stevie Wonder song warns that 'when you believe in things that you don't understand, then you suffer'?", "answer": "Superstition" },
-  { "q": "Bob Marley's famous live version of 'No Woman, No Cry' appeared on which album, recorded at the Lyceum in London?", "choices": ["Live!", "Catch a Fire", "Burnin'", "Natty Dread"], "answerIndex": 0 },
-  { "q": "Which Bob Marley and the Wailers album includes 'Jamming', 'One Love' and the title track?", "answer": "Exodus" },
-  { "q": "Which Blondie album features 'Heart of Glass' and 'Hanging on the Telephone'?", "choices": ["Parallel Lines", "Eat to the Beat", "Plastic Letters", "Autoamerican"], "answerIndex": 0 },
-  { "q": "Whose 1978 debut single 'Wuthering Heights', inspired by Emily Brontë's novel, made her the first woman to top the UK chart with a self-written song?", "answer": "Kate Bush" },
-  { "q": "What distinction did Kate Bush's 'Wuthering Heights' claim in March 1978?", "choices": ["First UK No.1 by a female artist with a self-written song", "First No.1 by a teenager", "First song about a novel to chart", "First UK No.1 by an Irish artist"], "answerIndex": 0 },
-  { "q": "Which comedian-turned-singer took 'Hit Me with Your Rhythm Stick' to No.1 in 1979?", "choices": ["Ian Dury and the Blockheads", "John Cooper Clarke", "Vivian Stanshall", "Neil Innes"], "answerIndex": 0 },
-  { "q": "Which German band pioneered electronic pop with 'Autobahn' and 'The Model'?", "answer": "Kraftwerk" },
-  { "q": "Which Chic hit began life as 'f*** off!', shouted after the band were turned away from Studio 54?", "choices": ["Le Freak", "Good Times", "I Want Your Love", "Everybody Dance"], "answerIndex": 0 },
-  { "q": "Nile Rodgers and Bernard Edwards were the founders of which New York band?", "answer": "Chic" },
-  { "q": "Which Irish band had a 1976 hit with 'The Boys Are Back in Town'?", "choices": ["Thin Lizzy", "The Boomtown Rats", "U2", "Horslips"], "answerIndex": 0 },
-  { "q": "Which ELO song, a No.6 hit in 1978, was later used to joyous effect in Guardians of the Galaxy Vol. 2?", "answer": "Mr. Blue Sky", "accept": ["mr blue sky"] },
-  { "q": "Which Bowie album, from 1971, features 'Life on Mars?' and 'Changes'?", "choices": ["Hunky Dory", "The Rise and Fall of Ziggy Stardust", "Aladdin Sane", "Diamond Dogs"], "answerIndex": 0 },
-  { "q": "Which Bowie alter ego did he abruptly retire on stage at the Hammersmith Odeon in July 1973?", "answer": "Ziggy Stardust", "accept": ["ziggy"] },
-  { "q": "Which Bowie single was released nine days before the Apollo 11 moon landing in July 1969?", "choices": ["Space Oddity", "Starman", "Life on Mars?", "Changes"], "answerIndex": 0, "note": "The BBC used it during its coverage of the landing." },
-  { "q": "Who duetted with Queen on 1981's 'Under Pressure'?", "answer": "David Bowie", "accept": ["bowie"] },
-  { "q": "Which Scottish singer released a Bowie-produced version of 'The Man Who Sold the World' in 1974?", "choices": ["Lulu", "Sheena Easton", "Maggie Bell", "Lena Zavaroni"], "answerIndex": 0 },
-  { "q": "Which Scottish singer won the 1969 Eurovision Song Contest with 'Boom Bang-a-Bang'?", "answer": "Lulu" },
-  { "q": "Paul McCartney and Wings' 'Band on the Run' was largely recorded in which unlikely city?", "choices": ["Lagos, Nigeria", "Kingston, Jamaica", "New Orleans", "Casablanca"], "answerIndex": 0 },
-  { "q": "What was the title of The Who's 1969 rock opera?", "answer": "Tommy" },
-  { "q": "Which Simon & Garfunkel song had electric instruments overdubbed by Columbia without the duo's knowledge?", "choices": ["The Sound of Silence", "The Boxer", "Homeward Bound", "I Am a Rock"], "answerIndex": 0 },
-  { "q": "Who sang lead vocal on Simon & Garfunkel's 'Bridge over Troubled Water'?", "answer": "Art Garfunkel", "accept": ["garfunkel", "art garfunkel"] },
-  { "q": "Otis Redding died in a plane crash just days after recording which song?", "choices": ["(Sittin' On) The Dock of the Bay", "Try a Little Tenderness", "I've Been Loving You Too Long", "Mr. Pitiful"], "answerIndex": 0 },
-  { "q": "In which year did Otis Redding die?", "answer": "1967" },
-  { "q": "Which British singer had hits with 'I Only Want to Be with You' and 'Son of a Preacher Man'?", "choices": ["Dusty Springfield", "Cilla Black", "Sandie Shaw", "Petula Clark"], "answerIndex": 0 },
-  { "q": "Shirley Bassey sang which Bond theme in 1964?", "choices": ["Goldfinger", "Thunderball", "Diamonds Are Forever", "Moonraker"], "answerIndex": 0 },
-  { "q": "The Propellerheads' 1997 big-beat hit remixed Shirley Bassey on which Bond-adjacent track?", "answer": "History Repeating", "accept": ["history repeating"] },
-  { "q": "Which artist first recorded 'Feeling Good', written for the musical The Roar of the Greasepaint — The Smell of the Crowd?", "choices": ["Nina Simone", "Aretha Franklin", "Etta James", "Shirley Horn"], "answerIndex": 0 },
-  { "q": "Which Canadian poet-singer, inducted into the Rock and Roll Hall of Fame in 2008, wrote 'Hallelujah'?", "answer": "Leonard Cohen" },
-  { "q": "Which Motown girl group began life as The Primettes?", "choices": ["The Supremes", "The Marvelettes", "Martha and the Vandellas", "The Velvelettes"], "answerIndex": 0 },
-  { "q": "Which Beach Boys single reportedly took six months and 90 hours of tape to complete in 1966?", "choices": ["Good Vibrations", "God Only Knows", "Heroes and Villains", "Caroline, No"], "answerIndex": 0 },
-  { "q": "Which band recorded 'For Your Love', prompting Eric Clapton to quit over his blues purism?", "answer": "The Yardbirds", "accept": ["yardbirds"] },
-  { "q": "Who replaced Eric Clapton in The Yardbirds in 1965?", "choices": ["Jeff Beck", "Jimmy Page", "Keith Relf", "Steve Marriott"], "answerIndex": 0 },
-  { "q": "Which Yardbirds guitarist went on to found Led Zeppelin?", "answer": "Jimmy Page" },
-  { "q": "Clapton formed which 1966 supergroup with Ginger Baker and Jack Bruce?", "choices": ["Cream", "Blind Faith", "Derek and the Dominos", "The Dirty Mac"], "answerIndex": 0 },
-  { "q": "Which Derek and the Dominos song, written for Pattie Boyd, features Duane Allman on slide guitar?", "answer": "Layla", "accept": ["layla"] },
-  { "q": "Which Allman brother played slide guitar on 'Layla'?", "choices": ["Duane Allman", "Gregg Allman", "Dickey Betts", "Warren Haynes"], "answerIndex": 0 },
-  { "q": "Which band did Duane Allman found in Florida with his brother Gregg?", "answer": "The Allman Brothers Band", "accept": ["allman brothers"] },
-  { "q": "Which Glasgow-born folk singer reached No.1 in the US in 1966 with 'Sunshine Superman'?", "choices": ["Donovan", "Cat Stevens", "Don McLean", "John Martyn"], "answerIndex": 0 },
-  { "q": "Which Scottish singer took '9 to 5' into the US No.1 spot in 1981 (retitled 'Morning Train' there)?", "choices": ["Sheena Easton", "Lulu", "Annie Lennox", "KT Tunstall"], "answerIndex": 0 },
-  { "q": "Which Bond theme did Sheena Easton sing — appearing in its title sequence — in 1981?", "answer": "For Your Eyes Only" },
-  { "q": "Band Aid's 'Do They Know It's Christmas?' (1984) was written by Bob Geldof and which Ultravox frontman?", "choices": ["Midge Ure", "Gary Numan", "John Foxx", "Howard Jones"], "answerIndex": 0 },
-  { "q": "Which London venue hosted the UK leg of Live Aid on 13 July 1985?", "choices": ["Wembley Stadium", "Hammersmith Odeon", "Milton Keynes Bowl", "Hyde Park"], "answerIndex": 0 },
-  { "q": "Which 1982 Michael Jackson album remains the best-selling album of all time?", "choices": ["Off the Wall", "Thriller", "Bad", "Dangerous"], "answerIndex": 1 },
-  { "q": "At which 1983 TV event did Michael Jackson unveil the moonwalk during 'Billie Jean'?", "choices": ["Motown 25", "The Grammy Awards", "American Bandstand", "Soul Train"], "answerIndex": 0 },
-  { "q": "In which year did Madonna release 'Like a Virgin'?", "choices": ["1982", "1983", "1984", "1985"], "answerIndex": 2 },
-  { "q": "Prince's 1984 masterpiece 'Purple Rain' was recorded with which backing band?", "choices": ["The Revolution", "The Time", "The New Power Generation", "3rdeyegirl"], "answerIndex": 0 },
-  { "q": "In which year did U2 release 'The Joshua Tree'?", "choices": ["1985", "1986", "1987", "1988"], "answerIndex": 2 },
-  { "q": "Which 1986 Smiths album takes its title from a Hubert Selby Jr. headline?", "choices": ["The Queen Is Dead", "Meat Is Murder", "Strangeways, Here We Come", "Hatful of Hollow"], "answerIndex": 0 },
-  { "q": "New Order's 'Blue Monday', released in 1983, is famously the best-selling what?", "choices": ["12-inch single of all time", "cassette single of all time", "import single in UK history", "remix of the 1980s"], "answerIndex": 0 },
-  { "q": "In which year did Joy Division's Ian Curtis die?", "answer": "1980" },
-  { "q": "In 1984, the BBC banned which Frankie Goes to Hollywood single, which then topped the chart anyway?", "choices": ["Relax", "Two Tribes", "The Power of Love", "Welcome to the Pleasuredome"], "answerIndex": 0 },
-  { "q": "'Fairytale of New York' reached which position in the UK chart at Christmas 1987?", "choices": ["No.1", "No.2", "No.4", "No.8"], "answerIndex": 1, "note": "It was kept off the top by the Pet Shop Boys' 'Always on My Mind'." },
-  { "q": "In which year did Wham!'s 'Last Christmas' finally reach UK No.1, 39 years after release?", "answer": "2023", "note": "It then returned to No.1 for Christmas 2024 too." },
-  { "q": "Run-DMC's 1986 crossover hit 'Walk This Way' was a cover of which band's song?", "choices": ["Aerosmith", "Led Zeppelin", "KISS", "Van Halen"], "answerIndex": 0 },
-  { "q": "Which Grandmaster Flash song, describing life in the South Bronx, brought social realism to hip-hop in 1982?", "choices": ["The Message", "White Lines", "Flash to the Beat", "Scorpio"], "answerIndex": 0 },
-  { "q": "Which group released 'Fight the Power' in 1989 for Spike Lee's Do the Right Thing?", "choices": ["Public Enemy", "N.W.A", "Boogie Down Productions", "Run-DMC"], "answerIndex": 0 },
-  { "q": "Soft Cell's 'Tainted Love' was a cover of a 1964 song first recorded by which singer?", "choices": ["Gloria Jones", "Aretha Franklin", "Dionne Warwick", "Darlene Love"], "answerIndex": 0 },
-  { "q": "Which Human League single spent five weeks at No.1 over Christmas 1981?", "choices": ["Don't You Want Me", "Love Action", "Open Your Heart", "Mirror Man"], "answerIndex": 0 },
-  { "q": "Which Aberdeen-born singer formed Eurythmics with Dave Stewart?", "answer": "Annie Lennox" },
-  { "q": "a-ha's rotoscoped video for which 1985 single was among MTV's most-played ever?", "choices": ["Take On Me", "The Sun Always Shines on TV", "Cry Wolf", "Hunting High and Low"], "answerIndex": 0 },
-  { "q": "'Don't You (Forget About Me)' was written for the ending of which 1985 film?", "choices": ["The Breakfast Club", "Ferris Bueller's Day Off", "Sixteen Candles", "Pretty in Pink"], "answerIndex": 0, "note": "Simple Minds initially hesitated to record it." },
-  { "q": "Duran Duran took their name from a character in which 1968 sci-fi film?", "choices": ["Barbarella", "2001: A Space Odyssey", "Planet of the Apes", "A Clockwork Orange"], "answerIndex": 0 },
-  { "q": "Which Stock Aitken Waterman song gave Kylie Minogue her first UK No.1 in 1988?", "choices": ["I Should Be So Lucky", "Got to Be Certain", "The Loco-Motion", "Especially for You"], "answerIndex": 0 },
-  { "q": "Rick Astley's 'Never Gonna Give You Up' reached UK No.1 in which year?", "choices": ["1986", "1987", "1988", "1989"], "answerIndex": 2 },
-  { "q": "Which Whitney Houston song was her first UK No.1, in 1985?", "choices": ["Saving All My Love for You", "I Wanna Dance with Somebody", "Greatest Love of All", "One Moment in Time"], "answerIndex": 0 },
-  { "q": "In which year did Guns N' Roses release 'Appetite for Destruction'?", "choices": ["1986", "1987", "1988", "1989"], "answerIndex": 1 },
-  { "q": "In which year did Bon Jovi release 'Livin' on a Prayer'?", "choices": ["1984", "1985", "1986", "1987"], "answerIndex": 2 },
-  { "q": "Which Pet Shop Boys single topped the UK chart in 1985?", "choices": ["West End Girls", "Opportunities", "Suburbia", "It's a Sin"], "answerIndex": 0 },
-  { "q": "The Buggles' 'Video Killed the Radio Star' has which distinction?", "choices": ["First video played on MTV", "First UK No.1 video", "First video made for £100", "First video directed by Russell Mulcahy"], "answerIndex": 0 },
-  { "q": "In which year was Nirvana's 'Nevermind' released?", "answer": "1991" },
-  { "q": "Which September 1991 Nirvana single became the band's signature song?", "choices": ["Smells Like Teen Spirit", "Come as You Are", "Lithium", "In Bloom"], "answerIndex": 0 },
-  { "q": "In the famous 1995 chart battle, which Blur single beat Oasis's 'Roll With It' to No.1?", "choices": ["Country House", "Parklife", "Song 2", "Charmless Man"], "answerIndex": 0 },
-  { "q": "Which band had a 1995 hit with 'Common People'?", "choices": ["Pulp", "Suede", "Elastica", "Supergrass"], "answerIndex": 0 },
-  { "q": "In which year did the Spice Girls release their debut single 'Wannabe'?", "answer": "1996" },
-  { "q": "In which year did Geri Halliwell leave the Spice Girls?", "choices": ["1996", "1997", "1998", "1999"], "answerIndex": 2 },
-  { "q": "Robbie Williams left Take That in which year, during the recording of 'Nobody Else'?", "choices": ["1994", "1995", "1996", "1997"], "answerIndex": 1 },
-  { "q": "Celine Dion's 'My Heart Will Go On' was the theme to which 1997 film?", "choices": ["Titanic", "The Bodyguard", "Ghost", "Sleepless in Seattle"], "answerIndex": 0 },
-  { "q": "Which 1998 album became the first hip-hop album to win the Grammy for Album of the Year?", "choices": ["The Miseducation of Lauryn Hill", "Aquemini", "Life After Death", "Vol. 2... Hard Knock Life"], "answerIndex": 0 },
-  { "q": "About how many fans saw Oasis across their two 1996 Knebworth nights?", "choices": ["250,000", "100,000", "500,000", "75,000"], "answerIndex": 0, "note": "Over 2.5 million people applied for tickets." },
-  { "q": "Which band, led by Richard Ashcroft, had a 1997 hit with 'Bitter Sweet Symphony'?", "answer": "The Verve", "accept": ["verve"] },
-  { "q": "Which 1997 Robbie Williams single famously peaked at No.4 despite being one of the decade's most beloved songs?", "choices": ["Angels", "Let Me Entertain You", "Millennium", "Old Before I Die"], "answerIndex": 0 },
-  { "q": "In which year was Alanis Morissette's 'Jagged Little Pill' released?", "choices": ["1994", "1995", "1996", "1997"], "answerIndex": 1 },
-  { "q": "Which 1997 Aqua single provoked a lawsuit from toy company Mattel?", "choices": ["Barbie Girl", "Doctor Jones", "Turn Back Time", "Cartoon Heroes"], "answerIndex": 0 },
-  { "q": "Which site hosted the Stone Roses' famous 1990 gig, sometimes called the 'Woodstock of the North'?", "choices": ["Spike Island", "Wigan Pier", "G-Mex, Manchester", "Sefton Park"], "answerIndex": 0 },
-  { "q": "Which Prodigy single, featuring Keith Flint's vocals, gave them their first UK No.1 in 1996?", "choices": ["Firestarter", "Breathe", "No Good (Start the Dance)", "Poison"], "answerIndex": 0 },
-  { "q": "Fatboy Slim, aka Norman Cook, was originally the bassist in which Hull band?", "choices": ["The Housemartins", "The Beautiful South", "The Bridewell Taxis", "The Wonder Stuff"], "answerIndex": 0 },
-  { "q": "Underworld's 'Born Slippy .NUXX' became a phenomenon through which 1996 film?", "choices": ["Trainspotting", "The Beach", "Human Traffic", "Snatch"], "answerIndex": 0 },
-  { "q": "Which Bristol collective released 'Unfinished Sympathy' in 1991?", "choices": ["Massive Attack", "Portishead", "Smith & Mighty", "Roni Size / Reprazent"], "answerIndex": 0 },
-  { "q": "Which 1994 Portishead album helped define trip-hop?", "choices": ["Dummy", "Portishead", "Third", "Sour Times EP"], "answerIndex": 0 },
-  { "q": "Everything But the Girl's 'Missing' became a global club hit thanks to a remix by whom?", "choices": ["Todd Terry", "Armand Van Helden", "Junior Vasquez", "Roger Sanchez"], "answerIndex": 0 },
-  { "q": "Elizabeth Fraser, guest vocalist on Massive Attack's 'Teardrop', fronted which Scottish band?", "choices": ["Cocteau Twins", "Lowlife", "Bluebell", "Meadowhouse"], "answerIndex": 0 },
-  { "q": "In which year was The Strokes' 'Is This It' released?", "choices": ["2000", "2001", "2002", "2003"], "answerIndex": 1 },
-  { "q": "The Libertines' 'Up the Bracket' (2002) was produced by which Clash guitarist?", "choices": ["Mick Jones", "Joe Strummer", "Paul Simonon", "Nicky 'Topper' Headon"], "answerIndex": 0 },
-  { "q": "Which Glasgow band won the 2004 Mercury Prize for their self-titled debut?", "choices": ["Franz Ferdinand", "Belle and Sebastian", "Travis", "The Fratellis"], "answerIndex": 0 },
-  { "q": "Which Sophie Ellis-Bextor single from 2001 enjoyed a huge revival in the 2023 film Saltburn?", "choices": ["Murder on the Dancefloor", "Groovejet (If This Ain't Love)", "Take Me Home", "Catch You"], "answerIndex": 0 },
-  { "q": "Which band, formed in Dundee, had a 2006 hit with 'Chasing Cars'?", "answer": "Snow Patrol" },
-  { "q": "In 2011, 'Chasing Cars' was named the most-played song of the 21st century on what?", "choices": ["UK radio", "Spotify", "US television", "UK film soundtracks"], "answerIndex": 0 },
-  { "q": "Which Scottish singer-songwriter had 2005 hits with 'Black Horse and the Cherry Tree' and 'Suddenly I See'?", "choices": ["KT Tunstall", "Amy Macdonald", "Sandi Thom", "Emeli Sandé"], "answerIndex": 0 },
-  { "q": "Which Scottish DJ was born Adam Wiles in Dumfries in 1984?", "answer": "Calvin Harris" },
-  { "q": "Amy Winehouse won how many Grammy Awards in a single night in 2008?", "choices": ["3", "4", "5", "6"], "answerIndex": 2 },
-  { "q": "Adele's '21' won how many Grammys in 2012?", "choices": ["4", "5", "6", "7"], "answerIndex": 2 },
-  { "q": "Which Adele song won the Oscar for Best Original Song in 2013?", "answer": "Skyfall" },
-  { "q": "Which Welsh singer had a 2008 No.1 with 'Mercy'?", "choices": ["Duffy", "Marina Diamandis", "Adele", "Paloma Faith"], "answerIndex": 0 },
-  { "q": "Which former X Factor winner had a 2007 global hit with 'Bleeding Love'?", "choices": ["Leona Lewis", "Alexandra Burke", "Shayne Ward", "Little Mix"], "answerIndex": 0 },
-  { "q": "Gnarls Barkley's 'Crazy' (2006) was the first UK No.1 based on what alone?", "choices": ["Download sales", "Vinyl sales", "Streaming", "Radio airplay"], "answerIndex": 0 },
-  { "q": "In which year did Beyoncé release 'Single Ladies (Put a Ring on It)'?", "choices": ["2007", "2008", "2009", "2010"], "answerIndex": 1 },
-  { "q": "Which Lady Gaga single, from 2008, launched her career?", "choices": ["Just Dance", "Poker Face", "Paparazzi", "Bad Romance"], "answerIndex": 0 },
-  { "q": "In which year was Taylor Swift's self-titled debut album released, when she was 16?", "answer": "2006" },
-  { "q": "Taylor Swift became the artist with the most Album of the Year Grammy wins — how many had she won after 'Midnights'?", "choices": ["2", "3", "4", "5"], "answerIndex": 2, "note": "Fearless, 1989, Folklore and Midnights." },
-  { "q": "In September 2007, which Kanye West album outsold 50 Cent's 'Curtis' in their famous chart battle?", "choices": ["Graduation", "Late Registration", "808s & Heartbreak", "The College Dropout"], "answerIndex": 0 },
-  { "q": "M.I.A.'s 'Paper Planes' (2008) was co-produced by which Brit Award-winning producer, her frequent collaborator Diplo aside?", "choices": ["Switch", "Mark Ronson", "Timbaland", "Skrillex"], "answerIndex": 0 },
-  { "q": "Which OutKast hit asked 'Shake it like a Polaroid picture'?", "choices": ["Hey Ya!", "Ms. Jackson", "The Way You Move", "Rosa Parks"], "answerIndex": 0 },
-  { "q": "Which Eminem song became the first rap track to win the Oscar for Best Original Song?", "answer": "Lose Yourself", "accept": ["lose yourself"] },
-  { "q": "Which White Stripes single's riff was adopted by football fans, starting with Inter Milan supporters in 2006?", "choices": ["Seven Nation Army", "Icky Thump", "Blue Orchid", "Fell in Love with a Girl"], "answerIndex": 0 },
-  { "q": "Which Kings of Leon single reached No.1 in the UK in 2008?", "choices": ["Sex on Fire", "Use Somebody", " Molly's Chambers", "Notion"], "answerIndex": 0 },
-  { "q": "Which Coldplay single, named after a colour, was their first big UK hit in 2000?", "choices": ["Yellow", "Trouble", "Shiver", "Clocks"], "answerIndex": 0 },
-  { "q": "Daft Punk's 'One More Time' opened which 2001 album?", "choices": ["Discovery", "Homework", "Random Access Memories", "Human After All"], "answerIndex": 0, "note": "'Random Access Memories' later won the Album of the Year Grammy in 2014." },
-  { "q": "How many weeks did Rihanna's 'Umbrella' spend at UK No.1 in 2007?", "choices": ["7", "8", "10", "12"], "answerIndex": 2 },
-  { "q": "Which American band's self-titled debut was the biggest-selling album in the UK in 2004?", "choices": ["Scissor Sisters", "Maroon 5", "The Killers", "Keane"], "answerIndex": 0 },
-  { "q": "Which Girls Aloud single was the Christmas No.1 in 2002, the year they formed on Popstars: The Rivals?", "choices": ["Sound of the Underground", "No Good Advice", "Jump", "Life Got Cold"], "answerIndex": 0 },
-  { "q": "The Killers' 'Mr Brightside' holds a UK chart record for what?", "choices": ["Most weeks in the Top 100", "Longest climb to No.1", "Most re-entries in one year", "Longest run at No.2"], "answerIndex": 0 },
-  { "q": "Which Kaiser Chiefs single warned 'I predict a riot'?", "choices": ["I Predict a Riot", "Oh My God", "Everyday I Love You Less and Less", "Ruby"], "answerIndex": 0 },
-  { "q": "Which 2009 Florence and the Machine album includes 'Dog Days Are Over'?", "choices": ["Lungs", "Ceremonials", "How Big, How Blue, How Beautiful", "High as Hope"], "answerIndex": 0 },
-  { "q": "Which Scottish singer's 2008 single 'This Is the Life' was a huge hit across Europe?", "answer": "Amy Macdonald" },
-  { "q": "Which Scottish singer performed at both the opening and closing ceremonies of the 2012 London Olympics?", "choices": ["Emeli Sandé", "Annie Lennox", "Amy Macdonald", "Lulu"], "answerIndex": 0 },
-  { "q": "Susan Boyle shot to fame in 2009 on which TV show?", "choices": ["Britain's Got Talent", "The X Factor", "The Voice UK", "Pop Idol"], "answerIndex": 0 },
-  { "q": "Which Ed Sheeran song overtook everything to become one of Spotify's most-streamed ever, before 'Blinding Lights' passed it in 2023?", "choices": ["Shape of You", "Perfect", "Thinking Out Loud", "Photograph"], "answerIndex": 0 },
-  { "q": "One Direction formed on The X Factor in 2010 — where did they finish?", "choices": ["First", "Second", "Third", "Fourth"], "answerIndex": 2 },
-  { "q": "Which group became the first ever band to win The X Factor, in 2011?", "choices": ["Little Mix", "One Direction", "JLS", "Fifth Harmony"], "answerIndex": 0 },
-  { "q": "Which Canadian rapper holds the record for the most charted songs in Billboard Hot 100 history?", "answer": "Drake" },
-  { "q": "Which Billie Eilish song, uploaded to SoundCloud in 2015 when she was 13, started her career?", "answer": "Ocean Eyes" },
-  { "q": "At 18, Billie Eilish became the youngest winner of which Grammy in 2020?", "choices": ["Album of the Year", "Record of the Year", "Song of the Year", "Best New Artist"], "answerIndex": 0 },
-  { "q": "Which Billie Eilish single gave her a first Billboard Hot 100 No.1 in 2019?", "choices": ["Bad Guy", "Bury a Friend", "When the Party's Over", "Everything I Wanted"], "answerIndex": 0 },
-  { "q": "Which Olivia Rodrigo single broke Spotify's single-day streaming record in January 2021?", "answer": "Drivers License", "accept": ["drivers license", "drivers licence"] },
-  { "q": "Which 2020 Dua Lipa album gave her a Brit for British Album of the Year?", "choices": ["Future Nostalgia", "Dua Lipa", "Radical Optimism", "Club Future Nostalgia"], "answerIndex": 0 },
-  { "q": "Which Weeknd single overtook 'Shape of You' as Spotify's most-streamed song in 2023?", "choices": ["Blinding Lights", "Save Your Tears", "Starboy", "The Hills"], "answerIndex": 0 },
-  { "q": "Which Harry Styles single won the Grammy for Best Pop Solo Performance in 2023?", "choices": ["Watermelon Sugar", "As It Was", "Adore You", "Golden"], "answerIndex": 0, "note": "His album 'Harry's House' won Album of the Year that year too." },
-  { "q": "'Despacito' (2017) was the first YouTube video to reach which milestone?", "choices": ["1 billion views", "3 billion views", "5 billion views", "10 billion views"], "answerIndex": 1 },
-  { "q": "PSY's 'Gangnam Style' was the first YouTube video to hit which number of views?", "choices": ["500 million", "1 billion", "2 billion", "3 billion"], "answerIndex": 1 },
-  { "q": "Which BTS single, their first sung entirely in English, gave K-pop its first Billboard Hot 100 No.1 in 2020?", "answer": "Dynamite" },
-  { "q": "In 2023, which K-pop group became the first to headline Coachella?", "choices": ["BLACKPINK", "BTS", "Stray Kids", "TWICE"], "answerIndex": 0 },
-  { "q": "Lil Nas X's 'Old Town Road' spent a record 19 weeks at No.1 in which year?", "choices": ["2017", "2018", "2019", "2020"], "answerIndex": 2 },
-  { "q": "Cardi B's 'Bodak Yellow' (2017) made her the first solo female rapper to top the Hot 100 since which artist in 1998?", "choices": ["Lauryn Hill", "Missy Elliott", "Queen Latifah", "Da Brat"], "answerIndex": 0 },
-  { "q": "At Glastonbury 2019, Stormzy wore a stab-proof vest designed by which artist?", "choices": ["Banksy", "Damien Hirst", "Tracey Emin", "Antony Gormley"], "answerIndex": 0 },
-  { "q": "Which grime artist won the Mercury Prize in 2016 for 'Konnichiwa'?", "choices": ["Skepta", "Stormzy", "Wiley", "Dizzee Rascal"], "answerIndex": 0 },
-  { "q": "Which London rapper won the 2019 Mercury Prize for 'Psychodrama'?", "choices": ["Dave", "Loyle Carner", "Dave and Kano", "Slowthai"], "answerIndex": 0 },
-  { "q": "Which Scottish singer topped the US Hot 100 in 2019 with 'Someone You Loved'?", "answer": "Lewis Capaldi" },
-  { "q": "Which Glasgow singer-songwriter became one of the first Scottish artists to headline Hampden Park off the back of grassroots word-of-mouth?", "choices": ["Gerry Cinnamon", "Paolo Nutini", "Lewis Capaldi", "Nathan Evans"], "answerIndex": 0 },
-  { "q": "Which Paisley singer had a 2006 hit with 'Last Request'?", "answer": "Paolo Nutini" },
-  { "q": "Which Ayrshire band's 'Many of Horror' became the Christmas No.1 in 2010 via Matt Cardle's X Factor cover, 'When We Collide'?", "answer": "Biffy Clyro" },
-  { "q": "Tones and I's 'Dance Monkey' (2019) holds the record for what?", "choices": ["Most Shazamed song of all time", "Longest Australian chart run", "Fastest to 1bn streams", "Most weeks at UK No.1"], "answerIndex": 0 },
-  { "q": "Lorde's 'Royals' made her the first artist from which country to top the US Hot 100?", "choices": ["New Zealand", "Australia", "Canada", "Ireland"], "answerIndex": 0 },
-  { "q": "Miley Cyrus's 'Flowers' won which Grammy in 2024?", "choices": ["Record of the Year", "Album of the Year", "Song of the Year", "Best Pop Vocal Album"], "answerIndex": 0 },
-  { "q": "Which British artist won a record six Brit Awards in a single night in 2024?", "answer": "RAYE", "accept": ["raye", "racheal keoben"] },
-  { "q": "Which Taylor Swift album won her a record fourth Grammy for Album of the Year?", "answer": "Midnights" },
-  { "q": "On the Eras Tour in 2024, how many nights did Taylor Swift play at Wembley Stadium?", "choices": ["4", "6", "8", "10"], "answerIndex": 2 },
-  { "q": "Which 2024 Hozier single gave him his first US No.1, 11 years after 'Take Me to Church'?", "choices": ["Too Sweet", "Eat Your Young", "Francesca", "Who We Are"], "answerIndex": 0 },
-  { "q": "Which June 2024 Charli XCX album defined 'brat summer'?", "answer": "Brat" },
-  { "q": "At the 2025 Grammys, 'Brat' won Charli XCX which award?", "choices": ["Best Dance/Electronic Album", "Album of the Year", "Best Pop Vocal Album", "Best New Artist"], "answerIndex": 0 },
-  { "q": "Which April 2024 Sabrina Carpenter single became one of the year's defining hits?", "choices": ["Espresso", "Please Please Please", "Feather", "Nonsense"], "answerIndex": 0 },
-  { "q": "Which Chappell Roan single, released in April 2024, became her breakout hit?", "choices": ["Good Luck, Babe!", "Pink Pony Club", "HOT TO GO!", "Casual"], "answerIndex": 0 },
-  { "q": "Which Noah Kahan song, a slow-burn hit over 2022-23, gave the Vermont singer his breakthrough?", "choices": ["Stick Season", "Northern Attitude", "Orange Juice", "You're Gonna Go Far"], "answerIndex": 0 },
-  { "q": "Which PinkPantheress single, a 2023 collaboration with Ice Spice, became her biggest hit?", "choices": ["Boy's a Liar Pt. 2", "Just for Me", "Pain", "Where You Are"], "answerIndex": 0 },
-  { "q": "Which rapper became the third woman ever to win the Best Rap Album Grammy, in 2025?", "choices": ["Doechii", "Cardi B", "Megan Thee Stallion", "Latto"], "answerIndex": 0, "note": "After Lauryn Hill and Cardi B." },
-  { "q": "How many Grammys did Kendrick Lamar's 'Not Like Us' win in February 2025?", "choices": ["3", "4", "5", "6"], "answerIndex": 2, "note": "Including Record of the Year and Song of the Year." },
-  { "q": "Beyoncé's 'Cowboy Carter' made her the first Black woman to win which Grammy category?", "choices": ["Best Country Album", "Album of the Year", "Best Country Song", "Best Americana Album"], "answerIndex": 0 },
-  { "q": "In which city did Oasis's 2025 reunion tour open, 16 years after their last concert?", "choices": ["Manchester", "Cardiff", "London", "Dublin"], "answerIndex": 1 },
-  { "q": "The Cure's 'Songs of a Lost World' (2024) was their first UK No.1 album since which 1992 release?", "choices": ["Wish", "Disintegration", "Bloodflowers", "Pornography"], "answerIndex": 0 },
-  { "q": "Which Dublin band released the album 'Romance' in 2024?", "choices": ["Fontaines D.C.", "U2", "Kneecap", "The Script"], "answerIndex": 0 },
-  { "q": "Which K-pop star teamed up with Bruno Mars on the 2024 global hit 'APT.'?", "answer": "ROSÉ", "accept": ["rose", "rosie"] },
-  { "q": "Which 2024 Lady Gaga and Bruno Mars duet became a worldwide smash?", "choices": ["Die With a Smile", "Shallow", "Apt.", "Uptown Funk"], "answerIndex": 0 },
-  { "q": "Which song from Netflix's KPop: Demon Hunters enjoyed a long run at UK No.1 in 2025?", "answer": "Golden" },
-  { "q": "Cynthia Erivo and Ariana Grande starred in which 2024 film musical?", "choices": ["Wicked", "Mamma Mia!", "The Greatest Showman", "Les Misérables"], "answerIndex": 0 },
-  { "q": "Which London singer's candid single 'Messy' topped the UK chart in early 2025?", "answer": "Lola Young" },
-  { "q": "Which band's debut single 'Nothing Matters' became a hit in early 2024?", "choices": ["The Last Dinner Party", "Wet Leg", "English Teacher", "Bastille"], "answerIndex": 0 },
-  { "q": "Which Glasgow synth-pop band is fronted by Lauren Mayberry?", "answer": "CHVRCHES", "accept": ["chvrches"] },
-  { "q": "Taylor Swift's Eras Tour became, in 2023, the first ever tour to do what?", "choices": ["Gross over $1 billion", "Play 100 stadium shows", "Sell 5 million tickets", "Tour all seven continents"], "answerIndex": 0 },
-  { "q": "Which Scottish band, formed at Dundee University, are named after a US state?", "answer": "Snow Patrol", "accept": ["snow patrol"] },
-  { "q": "Which Glasgow post-rock band released 'A Walk Across the Rooftops' in 1984?", "answer": "The Blue Nile", "accept": ["blue nile"] },
-  { "q": "'Dignity' and 'Real Gone Kid' are hits by which Glasgow band?", "choices": ["Deacon Blue", "Wet Wet Wet", "Del Amitri", "The Blue Nile"], "answerIndex": 0 },
-  { "q": "How many weeks did Wet Wet Wet's 'Love Is All Around' spend at UK No.1 in 1994?", "choices": ["9", "13", "15", "18"], "answerIndex": 2 },
-  { "q": "Which Scottish band, fronted by Sharleen Spiteri, had a 1997 hit with 'Say What You Want'?", "answer": "Texas" },
-  { "q": "Which Scottish band's 'Why Does It Always Rain on Me?' was performed at Glastonbury just as the heavens opened?", "choices": ["Travis", "Franz Ferdinand", "Biffy Clyro", "The Fratellis"], "answerIndex": 0 },
-  { "q": "Which Glasgow band's 'Screamadelica' won the first-ever Mercury Prize in 1992?", "answer": "Primal Scream" },
-  { "q": "Primal Scream frontman Bobby Gillespie was the original drummer of which Scottish noise-rock band?", "choices": ["The Jesus and Mary Chain", "Teenage Fanclub", "Mogwai", "The Pastels"], "answerIndex": 0 },
-  { "q": "Which Simple Minds singer, from Glasgow, married Patsy Kensit in the 1990s?", "choices": ["Jim Kerr", "Charlie Burchill", "Derek Forbes", "Mick MacNeil"], "answerIndex": 0 },
-  { "q": "Complete the lyric: 'Is this the real life? Is this just ______?'", "answer": "fantasy", "note": "Queen, 'Bohemian Rhapsody'." },
-  { "q": "Complete the lyric: 'Somebody once told me the world is gonna ______ me.'", "answer": "roll", "note": "Smash Mouth, 'All Star'." },
-  { "q": "Complete the lyric: 'Is it too late now to say ______?'", "answer": "sorry", "note": "Justin Bieber, 'Sorry'." },
-  { "q": "Complete the lyric: 'We found love in a ______ place.'", "answer": "hopeless", "note": "Rihanna, 'We Found Love'." },
-  { "q": "Complete the lyric: 'I'm blinded by the ______.'", "answer": "lights", "note": "The Weeknd, 'Blinding Lights'." },
-  { "q": "Complete the lyric: 'I got a feelin' that tonight's gonna be a good ______.'", "answer": "night", "note": "The Black Eyed Peas, 'I Gotta Feeling'." },
-  { "q": "Whose real name is Stefani Germanotta?", "answer": "Lady Gaga", "accept": ["gaga"] },
-  { "q": "Whose real name is Abel Tesfaye?", "answer": "The Weeknd", "accept": ["weeknd", "abel tesfaye"] },
-  { "q": "Whose real name is Marshall Mathers?", "answer": "Eminem", "accept": ["eminen", "slim shady"] },
-  { "q": "Whose real name is Aubrey Drake Graham?", "answer": "Drake", "accept": ["aubrey graham", "drake"] },
-  { "q": "Whose real name is Robyn Fenty?", "answer": "Rihanna" },
-  { "q": "Whose real name is Charlotte Emma Aitchison?", "answer": "Charli XCX", "accept": ["charli xcx", "charlotte aitchison"] },
-  { "q": "In which year was Pink Floyd's 'The Dark Side of the Moon' released?", "answer": "1973" },
-  { "q": "In which year was Michael Jackson's 'Thriller' released?", "answer": "1982" },
-  { "q": "In which year was Arctic Monkeys' 'AM' released?", "answer": "2013" },
-  { "q": "In which year did Kurt Cobain die?", "answer": "1994" },
-  { "q": "In which year did Amy Winehouse die?", "answer": "2011" },
-  { "q": "In which year was ABBA's 'Voyage', their first album in 40 years, released?", "answer": "2021" },
-  { "q": "Which Oasis single reached No.2 behind Blur's 'Country House' in the great chart battle of August 1995?", "answer": "Roll With It" },
-  { "q": "Which Gallagher brother is the elder of the two?", "answer": "Noel", "accept": ["noel gallagher"] },
-  { "q": "What was the Spice Girls' debut single?", "answer": "Wannabe" },
-  { "q": "Which Spice Girl was known as 'Ginger Spice'?", "answer": "Geri Halliwell", "accept": ["geri", "ginger spice"] },
-  { "q": "Which Beatles record label, launched in 1968, gave us Badfinger and Billy Preston?", "answer": "Apple", "accept": ["apple records"] },
-  { "q": "Which US city is widely credited as the birthplace of house music?", "answer": "Chicago" },
-  { "q": "Which Chicago club, where Frankie Knuckles was resident DJ, gave house music its name?", "answer": "The Warehouse", "accept": ["warehouse"] },
-  { "q": "Which Arctic Monkeys album, released in January 2006, was then the fastest-selling debut in UK chart history?", "answer": "Whatever People Say I Am, That's What I'm Not", "accept": ["whatever people say i am"] },
-  { "q": "Which Arctic Monkeys single, released in October 2005, was their debut on Domino?", "answer": "I Bet You Look Good on the Dancefloor", "accept": ["i bet you look good on the dancefloor", "i bet you look good"] },
-  { "q": "Which Glasgow band are named after the Archduke whose assassination sparked the First World War?", "answer": "Franz Ferdinand" },
-  { "q": "Which American rock band, formed in Detroit, recorded 'Seven Nation Army'?", "answer": "The White Stripes", "accept": ["white stripes"] },
-  { "q": "Which band were Pete Doherty and Carl Barât in?", "answer": "The Libertines", "accept": ["libertines"] },
-  { "q": "Which reggae legend was born Robert Nesta Marley?", "answer": "Bob Marley" },
-  { "q": "Whose real name is Shawn Carter?", "answer": "Jay-Z", "accept": ["jay z", "jz", "jayz"] },
-  { "q": "Which Swedish supergroup of the 1970s took their name from the first names of its members?", "answer": "ABBA" },
-  { "q": "Which American soul singer was known as 'The Godfather of Soul'?", "answer": "James Brown" },
-  { "q": "Which 1992 Dr Dre album launched West Coast G-funk and Snoop Dogg's career?", "answer": "The Chronic" },
-  { "q": "Which Wu-Tang Clan album, from 1993, gets its title from a martial arts film?", "answer": "Enter the Wu-Tang (36 Chambers)", "accept": ["36 chambers", "enter the wu-tang"] },
-  { "q": "Which Radiohead album, released in 1997, is regularly voted among the greatest British albums?", "answer": "OK Computer" },
-  { "q": "Which Coldplay album, from 2005, includes 'Fix You'?", "answer": "X&Y", "accept": ["x and y", "xy"] },
-  { "q": "Which 2016 Beyoncé visual album, released alongside a film on HBO, was nominated for the Album of the Year Grammy?", "answer": "Lemonade" },
-  { "q": "Which American singer-songwriter released the albums 'Midnights' and '1989'?", "answer": "Taylor Swift", "accept": ["swift"] },
-  { "q": "Which London-born singer is known for 'Chandelier' and 'Elastic Heart'?", "answer": "Sia" },
-  { "q": "Which American rapper, born Belcalis Almanzar, had a 2017 hit with 'Bodak Yellow'?", "answer": "Cardi B" },
-  { "q": "Which Glasgow-born singer, real name Marie McDonald McLaughlin Lawrie, is better known as Lulu?", "answer": "Lulu" },
-  { "q": "Which American band, fronted by Billie Joe Armstrong, released 'American Idiot' in 2004?", "answer": "Green Day" },
-  { "q": "Which Manchester band released 'Definitely Maybe' in 1994?", "answer": "Oasis" },
-  { "q": "Which band did Damon Albarn front?", "answer": "Blur" },
-  { "q": "Which virtual band, created in 1998, is Damon Albarn's other project?", "answer": "Gorillaz" }
+ {
+  "q": "Which Elvis Presley single became his first UK No.1 in 1957?",
+  "choices": [
+   "Heartbreak Hotel",
+   "All Shook Up",
+   "Hound Dog",
+   "Jailhouse Rock"
+  ],
+  "answerIndex": 1,
+  "note": "'Heartbreak Hotel' was his first US No.1, but he didn't top the UK chart until 'All Shook Up'."
+ },
+ {
+  "q": "Which Beatles drummer was the last to join the band, in August 1962?",
+  "answer": "Ringo Starr",
+  "accept": [
+   "ringo",
+   "richard starkey"
+  ]
+ },
+ {
+  "q": "Bill Haley's 'Rock Around the Clock' found a second life after being featured in which 1955 film?",
+  "choices": [
+   "Blackboard Jungle",
+   "The Wild One",
+   "Rebel Without a Cause",
+   "Jailhouse Rock"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "What was the name of Buddy Holly's backing band?",
+  "choices": [
+   "The Crickets",
+   "The Shadows",
+   "The Comets",
+   "The Blue Caps"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Memphis record label, founded by Sam Phillips in 1952, launched Elvis Presley?",
+  "answer": "Sun Records",
+  "accept": [
+   "sun"
+  ]
+ },
+ {
+  "q": "Which of these Little Richard singles was released first, in late 1955?",
+  "choices": [
+   "Long Tall Sally",
+   "Tutti Frutti",
+   "Good Golly Miss Molly",
+   "Lucille"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which Johnny Cash song, released in 1955, opens 'I hear the train a comin''?",
+  "choices": [
+   "I Walk the Line",
+   "Ring of Fire",
+   "Folsom Prison Blues",
+   "Big River"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which 1958 Chuck Berry single tells the story of a country boy who 'could play a guitar just like ringing a bell'?",
+  "answer": "Johnny B. Goode",
+  "accept": [
+   "johnny b goode",
+   "johnny be good"
+  ]
+ },
+ {
+  "q": "Cliff Richard's backing group, originally called The Drifters, later became known as what?",
+  "choices": [
+   "The Shadows",
+   "The Tornados",
+   "The Dakotas",
+   "The Outlaws"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Glasgow-born skiffle star took 'Rock Island Line' into the UK Top 10 in 1956?",
+  "answer": "Lonnie Donegan",
+  "accept": [
+   "donegan"
+  ]
+ },
+ {
+  "q": "In which year did Jerry Lee Lewis have a hit with 'Great Balls of Fire'?",
+  "choices": [
+   "1955",
+   "1956",
+   "1957",
+   "1958"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Buddy Holly and Ritchie Valens died in the 1959 plane crash known as 'The Day the Music Died' — which third star died with them?",
+  "choices": [
+   "The Big Bopper",
+   "Eddie Cochran",
+   "Gene Vincent",
+   "Sam Cooke"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "What was The Beatles' first single, released in October 1962?",
+  "choices": [
+   "Please Please Me",
+   "Love Me Do",
+   "From Me to You",
+   "She Loves You"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "In which year did The Beatles release 'Please Please Me', their first single to reach No.1?",
+  "answer": "1963"
+ },
+ {
+  "q": "Which Beatles album was recorded largely in a single ten-hour session in February 1963?",
+  "choices": [
+   "Please Please Me",
+   "With The Beatles",
+   "A Hard Day's Night",
+   "Beatles for Sale"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The Rolling Stones took their name from a song by which bluesman?",
+  "choices": [
+   "Muddy Waters",
+   "Howlin' Wolf",
+   "B.B. King",
+   "John Lee Hooker"
+  ],
+  "answerIndex": 0,
+  "note": "The Muddy Waters track was 'Rollin' Stone'."
+ },
+ {
+  "q": "In which year did Bob Dylan 'go electric' at the Newport Folk Festival?",
+  "answer": "1965"
+ },
+ {
+  "q": "In which year did The Beach Boys release 'Pet Sounds'?",
+  "choices": [
+   "1964",
+   "1965",
+   "1966",
+   "1967"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which Beach Boys song was their only UK No.1 single?",
+  "choices": [
+   "I Get Around",
+   "God Only Knows",
+   "Good Vibrations",
+   "Help Me Rhonda"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which 1964 Kinks hit was built on Dave Davies's famous sliced-cone speaker riff?",
+  "answer": "You Really Got Me",
+  "accept": [
+   "you really got me"
+  ]
+ },
+ {
+  "q": "Which founding member of The Hollies left the band in 1966 and later formed Crosby, Stills & Nash?",
+  "choices": [
+   "Graham Nash",
+   "Allan Clarke",
+   "Tony Hicks",
+   "Bobby Elliott"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Aretha Franklin's 1967 hit 'Respect' was originally recorded by which soul singer?",
+  "choices": [
+   "Sam Cooke",
+   "Otis Redding",
+   "Wilson Pickett",
+   "James Brown"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "In which US city was Motown founded in 1959?",
+  "answer": "Detroit"
+ },
+ {
+  "q": "Which 1964 Supremes single became the first Tamla Motown record to top the UK chart?",
+  "choices": [
+   "Where Did Our Love Go",
+   "Baby Love",
+   "Stop! In the Name of Love",
+   "You Keep Me Hangin' On"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which lead singer left The Supremes in 1970 for a solo career?",
+  "answer": "Diana Ross"
+ },
+ {
+  "q": "In which town did the 1969 Woodstock festival actually take place?",
+  "choices": [
+   "Woodstock, New York",
+   "Bethel, New York",
+   "Saugerties, New York",
+   "Yasgur, Vermont"
+  ],
+  "answerIndex": 1,
+  "note": "It was held on Max Yasgur's dairy farm near Bethel — never in Woodstock itself."
+ },
+ {
+  "q": "Jimi Hendrix closed Woodstock with a feedback-drenched rendition of which song?",
+  "choices": [
+   "Hey Joe",
+   "Purple Haze",
+   "The Star-Spangled Banner",
+   "Voodoo Child (Slight Return)"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "In which year was The Beatles' 'Sgt. Pepper's Lonely Hearts Club Band' released?",
+  "choices": [
+   "1966",
+   "1967",
+   "1968",
+   "1969"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which Beach Boys song did Paul McCartney once call the greatest song ever written?",
+  "answer": "God Only Knows",
+  "accept": [
+   "god only knows"
+  ]
+ },
+ {
+  "q": "Which Doors singer was threatened with legal action after singing the word 'higher' on live US television in 1967?",
+  "choices": [
+   "Jim Morrison",
+   "Roger Daltrey",
+   "Mick Jagger",
+   "Janis Joplin"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Whose famous banana cover art graced The Velvet Underground & Nico in 1967?",
+  "choices": [
+   "Andy Warhol",
+   "Peter Blake",
+   "Klaus Voormann",
+   "Robert Fraser"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which 1967 album, by The Velvet Underground with Nico, was reportedly bought by very few people — most of whom formed bands?",
+  "answer": "The Velvet Underground & Nico",
+  "accept": [
+   "velvet underground and nico",
+   "the banana album"
+  ]
+ },
+ {
+  "q": "Which 1973 Elton John double album features 'Bennie and the Jets' and 'Saturday Night's Alright for Fighting'?",
+  "choices": [
+   "Goodbye Yellow Brick Road",
+   "Honky Château",
+   "Don't Shoot Me I'm Only the Piano Player",
+   "Caribou"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Who has written the lyrics for Elton John's songs, including 'Candle in the Wind', since 1967?",
+  "answer": "Bernie Taupin",
+  "accept": [
+   "taupin"
+  ]
+ },
+ {
+  "q": "The 1974 Eurovision Song Contest, which ABBA won with 'Waterloo', was held in which English seaside town?",
+  "choices": [
+   "Blackpool",
+   "Southport",
+   "Brighton",
+   "Bournemouth"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "In which year did ABBA release 'The Visitors', their final album before 2021's 'Voyage'?",
+  "answer": "1981"
+ },
+ {
+  "q": "Which ABBA album, released in 1976, features 'Dancing Queen' and 'Money, Money, Money'?",
+  "choices": [
+   "Arrival",
+   "Abba",
+   "Voulez-Vous",
+   "Super Trouper"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "How many consecutive weeks did Queen's 'Bohemian Rhapsody' spend at UK No.1 over Christmas 1975?",
+  "choices": [
+   "7",
+   "8",
+   "9",
+   "10"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which Queen drummer wrote and sang 'I'm in Love with My Car', the B-side of 'Bohemian Rhapsody'?",
+  "answer": "Roger Taylor"
+ },
+ {
+  "q": "Which American duo joined Fleetwood Mac in the mid-1970s, setting up 'Rumours'?",
+  "choices": [
+   "Stevie Nicks and Lindsey Buckingham",
+   "Carole King and James Taylor",
+   "Gram Parsons and Emmylou Harris",
+   "Don and Phil Everly"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year was Fleetwood Mac's 'Rumours' released?",
+  "answer": "1977"
+ },
+ {
+  "q": "In which year was Led Zeppelin's untitled fourth album, featuring 'Stairway to Heaven', released?",
+  "choices": [
+   "1969",
+   "1970",
+   "1971",
+   "1972"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which Led Zeppelin song was famously never released as a UK single during the band's lifetime?",
+  "answer": "Stairway to Heaven",
+  "accept": [
+   "stairway"
+  ]
+ },
+ {
+  "q": "Which Pink Floyd album has spent over 900 weeks on the US Billboard 200?",
+  "choices": [
+   "The Dark Side of the Moon",
+   "Wish You Were Here",
+   "The Wall",
+   "Animals"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which label released the Sex Pistols' debut single 'Anarchy in the UK' in 1976?",
+  "choices": [
+   "EMI",
+   "Virgin",
+   "A&M",
+   "Decca"
+  ],
+  "answerIndex": 0,
+  "note": "They were dropped by EMI in early 1977; 'God Save the Queen' came out on Virgin."
+ },
+ {
+  "q": "In which year did the BBC ban the Sex Pistols' 'God Save the Queen' during Queen Elizabeth II's Silver Jubilee?",
+  "answer": "1977"
+ },
+ {
+  "q": "Where did 'God Save the Queen' actually chart during Jubilee week 1977?",
+  "choices": [
+   "No.1",
+   "No.2",
+   "No.6",
+   "It was barred from the chart entirely"
+  ],
+  "answerIndex": 1,
+  "note": "Many believe it was kept off the top by a fix in favour of Rod Stewart."
+ },
+ {
+  "q": "What was The Clash's debut single, released in 1977?",
+  "choices": [
+   "White Riot",
+   "London's Burning",
+   "Career Opportunities",
+   "Janie Jones"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which New York band's 1976 debut album opens with 'Blitzkrieg Bop'?",
+  "choices": [
+   "Ramones",
+   "Television",
+   "Blondie",
+   "Talking Heads"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Bee Gees song opens the Saturday Night Fever soundtrack?",
+  "answer": "Stayin' Alive",
+  "accept": [
+   "staying alive"
+  ]
+ },
+ {
+  "q": "Who produced Donna Summer's 1977 synthesiser milestone 'I Feel Love'?",
+  "choices": [
+   "Giorgio Moroder",
+   "Quincy Jones",
+   "Nile Rodgers",
+   "Brian Eno"
+  ],
+  "answerIndex": 0,
+  "note": "Brian Eno famously burst in on Bowie in Berlin declaring 'I have heard the sound of the future'."
+ },
+ {
+  "q": "Which Scottish band had a UK No.1 in 1975 with 'Bye Bye Baby'?",
+  "answer": "Bay City Rollers"
+ },
+ {
+  "q": "Which city were the Bay City Rollers famously from?",
+  "choices": [
+   "Glasgow",
+   "Edinburgh",
+   "Dundee",
+   "Aberdeen"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which Scottish funk band topped the US Hot 100 in 1975 with 'Pick Up the Pieces'?",
+  "answer": "Average White Band",
+  "accept": [
+   "awb"
+  ]
+ },
+ {
+  "q": "Which 1971 Rod Stewart hit began life as a B-side before radio flipped it?",
+  "choices": [
+   "Maggie May",
+   "Sailing",
+   "You Wear It Well",
+   "Do Ya Think I'm Sexy?"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Carole King album spent 15 weeks at No.1 in the US in 1971?",
+  "answer": "Tapestry"
+ },
+ {
+  "q": "Which Joni Mitchell song warns 'they paved paradise and put up a parking lot'?",
+  "choices": [
+   "Big Yellow Taxi",
+   "Both Sides Now",
+   "Chelsea Morning",
+   "Woodstock"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Complete the lyric: 'They paved ______ and put up a parking lot.'",
+  "answer": "paradise",
+  "note": "Joni Mitchell, 'Big Yellow Taxi'."
+ },
+ {
+  "q": "In which year was Marvin Gaye's 'What's Going On' released?",
+  "choices": [
+   "1970",
+   "1971",
+   "1972",
+   "1973"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which Stevie Wonder song warns that 'when you believe in things that you don't understand, then you suffer'?",
+  "answer": "Superstition"
+ },
+ {
+  "q": "Bob Marley's famous live version of 'No Woman, No Cry' appeared on which album, recorded at the Lyceum in London?",
+  "choices": [
+   "Live!",
+   "Catch a Fire",
+   "Burnin'",
+   "Natty Dread"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Bob Marley and the Wailers album includes 'Jamming', 'One Love' and the title track?",
+  "answer": "Exodus"
+ },
+ {
+  "q": "Which Blondie album features 'Heart of Glass' and 'Hanging on the Telephone'?",
+  "choices": [
+   "Parallel Lines",
+   "Eat to the Beat",
+   "Plastic Letters",
+   "Autoamerican"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Whose 1978 debut single 'Wuthering Heights', inspired by Emily Brontë's novel, made her the first woman to top the UK chart with a self-written song?",
+  "answer": "Kate Bush"
+ },
+ {
+  "q": "What distinction did Kate Bush's 'Wuthering Heights' claim in March 1978?",
+  "choices": [
+   "First UK No.1 by a female artist with a self-written song",
+   "First No.1 by a teenager",
+   "First song about a novel to chart",
+   "First UK No.1 by an Irish artist"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which comedian-turned-singer took 'Hit Me with Your Rhythm Stick' to No.1 in 1979?",
+  "choices": [
+   "Ian Dury and the Blockheads",
+   "John Cooper Clarke",
+   "Vivian Stanshall",
+   "Neil Innes"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which German band pioneered electronic pop with 'Autobahn' and 'The Model'?",
+  "answer": "Kraftwerk"
+ },
+ {
+  "q": "Which Chic hit began life as 'f*** off!', shouted after the band were turned away from Studio 54?",
+  "choices": [
+   "Le Freak",
+   "Good Times",
+   "I Want Your Love",
+   "Everybody Dance"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Nile Rodgers and Bernard Edwards were the founders of which New York band?",
+  "answer": "Chic"
+ },
+ {
+  "q": "Which Irish band had a 1976 hit with 'The Boys Are Back in Town'?",
+  "choices": [
+   "Thin Lizzy",
+   "The Boomtown Rats",
+   "U2",
+   "Horslips"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which ELO song, a No.6 hit in 1978, was later used to joyous effect in Guardians of the Galaxy Vol. 2?",
+  "answer": "Mr. Blue Sky",
+  "accept": [
+   "mr blue sky"
+  ]
+ },
+ {
+  "q": "Which Bowie album, from 1971, features 'Life on Mars?' and 'Changes'?",
+  "choices": [
+   "Hunky Dory",
+   "The Rise and Fall of Ziggy Stardust",
+   "Aladdin Sane",
+   "Diamond Dogs"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Bowie alter ego did he abruptly retire on stage at the Hammersmith Odeon in July 1973?",
+  "answer": "Ziggy Stardust",
+  "accept": [
+   "ziggy"
+  ]
+ },
+ {
+  "q": "Which Bowie single was released nine days before the Apollo 11 moon landing in July 1969?",
+  "choices": [
+   "Space Oddity",
+   "Starman",
+   "Life on Mars?",
+   "Changes"
+  ],
+  "answerIndex": 0,
+  "note": "The BBC used it during its coverage of the landing."
+ },
+ {
+  "q": "Who duetted with Queen on 1981's 'Under Pressure'?",
+  "answer": "David Bowie",
+  "accept": [
+   "bowie"
+  ]
+ },
+ {
+  "q": "Which Scottish singer released a Bowie-produced version of 'The Man Who Sold the World' in 1974?",
+  "choices": [
+   "Lulu",
+   "Sheena Easton",
+   "Maggie Bell",
+   "Lena Zavaroni"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Scottish singer won the 1969 Eurovision Song Contest with 'Boom Bang-a-Bang'?",
+  "answer": "Lulu"
+ },
+ {
+  "q": "Paul McCartney and Wings' 'Band on the Run' was largely recorded in which unlikely city?",
+  "choices": [
+   "Lagos, Nigeria",
+   "Kingston, Jamaica",
+   "New Orleans",
+   "Casablanca"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "What was the title of The Who's 1969 rock opera?",
+  "answer": "Tommy"
+ },
+ {
+  "q": "Which Simon & Garfunkel song had electric instruments overdubbed by Columbia without the duo's knowledge?",
+  "choices": [
+   "The Sound of Silence",
+   "The Boxer",
+   "Homeward Bound",
+   "I Am a Rock"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Who sang lead vocal on Simon & Garfunkel's 'Bridge over Troubled Water'?",
+  "answer": "Art Garfunkel",
+  "accept": [
+   "garfunkel",
+   "art garfunkel"
+  ]
+ },
+ {
+  "q": "Otis Redding died in a plane crash just days after recording which song?",
+  "choices": [
+   "(Sittin' On) The Dock of the Bay",
+   "Try a Little Tenderness",
+   "I've Been Loving You Too Long",
+   "Mr. Pitiful"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year did Otis Redding die?",
+  "answer": "1967"
+ },
+ {
+  "q": "Which British singer had hits with 'I Only Want to Be with You' and 'Son of a Preacher Man'?",
+  "choices": [
+   "Dusty Springfield",
+   "Cilla Black",
+   "Sandie Shaw",
+   "Petula Clark"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Shirley Bassey sang which Bond theme in 1964?",
+  "choices": [
+   "Goldfinger",
+   "Thunderball",
+   "Diamonds Are Forever",
+   "Moonraker"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The Propellerheads' 1997 big-beat hit remixed Shirley Bassey on which Bond-adjacent track?",
+  "answer": "History Repeating",
+  "accept": [
+   "history repeating"
+  ]
+ },
+ {
+  "q": "Which artist first recorded 'Feeling Good', written for the musical The Roar of the Greasepaint — The Smell of the Crowd?",
+  "choices": [
+   "Nina Simone",
+   "Aretha Franklin",
+   "Etta James",
+   "Shirley Horn"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Canadian poet-singer, inducted into the Rock and Roll Hall of Fame in 2008, wrote 'Hallelujah'?",
+  "answer": "Leonard Cohen"
+ },
+ {
+  "q": "Which Motown girl group began life as The Primettes?",
+  "choices": [
+   "The Supremes",
+   "The Marvelettes",
+   "Martha and the Vandellas",
+   "The Velvelettes"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Beach Boys single reportedly took six months and 90 hours of tape to complete in 1966?",
+  "choices": [
+   "Good Vibrations",
+   "God Only Knows",
+   "Heroes and Villains",
+   "Caroline, No"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which band recorded 'For Your Love', prompting Eric Clapton to quit over his blues purism?",
+  "answer": "The Yardbirds",
+  "accept": [
+   "yardbirds"
+  ]
+ },
+ {
+  "q": "Who replaced Eric Clapton in The Yardbirds in 1965?",
+  "choices": [
+   "Jeff Beck",
+   "Jimmy Page",
+   "Keith Relf",
+   "Steve Marriott"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Yardbirds guitarist went on to found Led Zeppelin?",
+  "answer": "Jimmy Page"
+ },
+ {
+  "q": "Clapton formed which 1966 supergroup with Ginger Baker and Jack Bruce?",
+  "choices": [
+   "Cream",
+   "Blind Faith",
+   "Derek and the Dominos",
+   "The Dirty Mac"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Derek and the Dominos song, written for Pattie Boyd, features Duane Allman on slide guitar?",
+  "answer": "Layla",
+  "accept": [
+   "layla"
+  ]
+ },
+ {
+  "q": "Which Allman brother played slide guitar on 'Layla'?",
+  "choices": [
+   "Duane Allman",
+   "Gregg Allman",
+   "Dickey Betts",
+   "Warren Haynes"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which band did Duane Allman found in Florida with his brother Gregg?",
+  "answer": "The Allman Brothers Band",
+  "accept": [
+   "allman brothers"
+  ]
+ },
+ {
+  "q": "Which Glasgow-born folk singer reached No.1 in the US in 1966 with 'Sunshine Superman'?",
+  "choices": [
+   "Donovan",
+   "Cat Stevens",
+   "Don McLean",
+   "John Martyn"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Scottish singer took '9 to 5' into the US No.1 spot in 1981 (retitled 'Morning Train' there)?",
+  "choices": [
+   "Sheena Easton",
+   "Lulu",
+   "Annie Lennox",
+   "KT Tunstall"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Bond theme did Sheena Easton sing — appearing in its title sequence — in 1981?",
+  "answer": "For Your Eyes Only"
+ },
+ {
+  "q": "Band Aid's 'Do They Know It's Christmas?' (1984) was written by Bob Geldof and which Ultravox frontman?",
+  "choices": [
+   "Midge Ure",
+   "Gary Numan",
+   "John Foxx",
+   "Howard Jones"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which London venue hosted the UK leg of Live Aid on 13 July 1985?",
+  "choices": [
+   "Wembley Stadium",
+   "Hammersmith Odeon",
+   "Milton Keynes Bowl",
+   "Hyde Park"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which 1982 Michael Jackson album remains the best-selling album of all time?",
+  "choices": [
+   "Off the Wall",
+   "Thriller",
+   "Bad",
+   "Dangerous"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "At which 1983 TV event did Michael Jackson unveil the moonwalk during 'Billie Jean'?",
+  "choices": [
+   "Motown 25",
+   "The Grammy Awards",
+   "American Bandstand",
+   "Soul Train"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year did Madonna release 'Like a Virgin'?",
+  "choices": [
+   "1982",
+   "1983",
+   "1984",
+   "1985"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Prince's 1984 masterpiece 'Purple Rain' was recorded with which backing band?",
+  "choices": [
+   "The Revolution",
+   "The Time",
+   "The New Power Generation",
+   "3rdeyegirl"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year did U2 release 'The Joshua Tree'?",
+  "choices": [
+   "1985",
+   "1986",
+   "1987",
+   "1988"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which 1986 Smiths album takes its title from a Hubert Selby Jr. headline?",
+  "choices": [
+   "The Queen Is Dead",
+   "Meat Is Murder",
+   "Strangeways, Here We Come",
+   "Hatful of Hollow"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "New Order's 'Blue Monday', released in 1983, is famously the best-selling what?",
+  "choices": [
+   "12-inch single of all time",
+   "cassette single of all time",
+   "import single in UK history",
+   "remix of the 1980s"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year did Joy Division's Ian Curtis die?",
+  "answer": "1980"
+ },
+ {
+  "q": "In 1984, the BBC banned which Frankie Goes to Hollywood single, which then topped the chart anyway?",
+  "choices": [
+   "Relax",
+   "Two Tribes",
+   "The Power of Love",
+   "Welcome to the Pleasuredome"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "'Fairytale of New York' reached which position in the UK chart at Christmas 1987?",
+  "choices": [
+   "No.1",
+   "No.2",
+   "No.4",
+   "No.8"
+  ],
+  "answerIndex": 1,
+  "note": "It was kept off the top by the Pet Shop Boys' 'Always on My Mind'."
+ },
+ {
+  "q": "In which year did Wham!'s 'Last Christmas' finally reach UK No.1, 39 years after release?",
+  "answer": "2023",
+  "note": "It then returned to No.1 for Christmas 2024 too."
+ },
+ {
+  "q": "Run-DMC's 1986 crossover hit 'Walk This Way' was a cover of which band's song?",
+  "choices": [
+   "Aerosmith",
+   "Led Zeppelin",
+   "KISS",
+   "Van Halen"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Grandmaster Flash song, describing life in the South Bronx, brought social realism to hip-hop in 1982?",
+  "choices": [
+   "The Message",
+   "White Lines",
+   "Flash to the Beat",
+   "Scorpio"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which group released 'Fight the Power' in 1989 for Spike Lee's Do the Right Thing?",
+  "choices": [
+   "Public Enemy",
+   "N.W.A",
+   "Boogie Down Productions",
+   "Run-DMC"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Soft Cell's 'Tainted Love' was a cover of a 1964 song first recorded by which singer?",
+  "choices": [
+   "Gloria Jones",
+   "Aretha Franklin",
+   "Dionne Warwick",
+   "Darlene Love"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Human League single spent five weeks at No.1 over Christmas 1981?",
+  "choices": [
+   "Don't You Want Me",
+   "Love Action",
+   "Open Your Heart",
+   "Mirror Man"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Aberdeen-born singer formed Eurythmics with Dave Stewart?",
+  "answer": "Annie Lennox"
+ },
+ {
+  "q": "a-ha's rotoscoped video for which 1985 single was among MTV's most-played ever?",
+  "choices": [
+   "Take On Me",
+   "The Sun Always Shines on TV",
+   "Cry Wolf",
+   "Hunting High and Low"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "'Don't You (Forget About Me)' was written for the ending of which 1985 film?",
+  "choices": [
+   "The Breakfast Club",
+   "Ferris Bueller's Day Off",
+   "Sixteen Candles",
+   "Pretty in Pink"
+  ],
+  "answerIndex": 0,
+  "note": "Simple Minds initially hesitated to record it."
+ },
+ {
+  "q": "Duran Duran took their name from a character in which 1968 sci-fi film?",
+  "choices": [
+   "Barbarella",
+   "2001: A Space Odyssey",
+   "Planet of the Apes",
+   "A Clockwork Orange"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Stock Aitken Waterman song gave Kylie Minogue her first UK No.1 in 1988?",
+  "choices": [
+   "I Should Be So Lucky",
+   "Got to Be Certain",
+   "The Loco-Motion",
+   "Especially for You"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Rick Astley's 'Never Gonna Give You Up' reached UK No.1 in which year?",
+  "choices": [
+   "1986",
+   "1987",
+   "1988",
+   "1989"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which Whitney Houston song was her first UK No.1, in 1985?",
+  "choices": [
+   "Saving All My Love for You",
+   "I Wanna Dance with Somebody",
+   "Greatest Love of All",
+   "One Moment in Time"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year did Guns N' Roses release 'Appetite for Destruction'?",
+  "choices": [
+   "1986",
+   "1987",
+   "1988",
+   "1989"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "In which year did Bon Jovi release 'Livin' on a Prayer'?",
+  "choices": [
+   "1984",
+   "1985",
+   "1986",
+   "1987"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which Pet Shop Boys single topped the UK chart in 1985?",
+  "choices": [
+   "West End Girls",
+   "Opportunities",
+   "Suburbia",
+   "It's a Sin"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The Buggles' 'Video Killed the Radio Star' has which distinction?",
+  "choices": [
+   "First video played on MTV",
+   "First UK No.1 video",
+   "First video made for £100",
+   "First video directed by Russell Mulcahy"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year was Nirvana's 'Nevermind' released?",
+  "answer": "1991"
+ },
+ {
+  "q": "Which September 1991 Nirvana single became the band's signature song?",
+  "choices": [
+   "Smells Like Teen Spirit",
+   "Come as You Are",
+   "Lithium",
+   "In Bloom"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In the famous 1995 chart battle, which Blur single beat Oasis's 'Roll With It' to No.1?",
+  "choices": [
+   "Country House",
+   "Parklife",
+   "Song 2",
+   "Charmless Man"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which band had a 1995 hit with 'Common People'?",
+  "choices": [
+   "Pulp",
+   "Suede",
+   "Elastica",
+   "Supergrass"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year did the Spice Girls release their debut single 'Wannabe'?",
+  "answer": "1996"
+ },
+ {
+  "q": "In which year did Geri Halliwell leave the Spice Girls?",
+  "choices": [
+   "1996",
+   "1997",
+   "1998",
+   "1999"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Robbie Williams left Take That in which year, during the recording of 'Nobody Else'?",
+  "choices": [
+   "1994",
+   "1995",
+   "1996",
+   "1997"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Celine Dion's 'My Heart Will Go On' was the theme to which 1997 film?",
+  "choices": [
+   "Titanic",
+   "The Bodyguard",
+   "Ghost",
+   "Sleepless in Seattle"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which 1998 album became the first hip-hop album to win the Grammy for Album of the Year?",
+  "choices": [
+   "The Miseducation of Lauryn Hill",
+   "Aquemini",
+   "Life After Death",
+   "Vol. 2... Hard Knock Life"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "About how many fans saw Oasis across their two 1996 Knebworth nights?",
+  "choices": [
+   "250,000",
+   "100,000",
+   "500,000",
+   "75,000"
+  ],
+  "answerIndex": 0,
+  "note": "Over 2.5 million people applied for tickets."
+ },
+ {
+  "q": "Which band, led by Richard Ashcroft, had a 1997 hit with 'Bitter Sweet Symphony'?",
+  "answer": "The Verve",
+  "accept": [
+   "verve"
+  ]
+ },
+ {
+  "q": "Which 1997 Robbie Williams single famously peaked at No.4 despite being one of the decade's most beloved songs?",
+  "choices": [
+   "Angels",
+   "Let Me Entertain You",
+   "Millennium",
+   "Old Before I Die"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year was Alanis Morissette's 'Jagged Little Pill' released?",
+  "choices": [
+   "1994",
+   "1995",
+   "1996",
+   "1997"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which 1997 Aqua single provoked a lawsuit from toy company Mattel?",
+  "choices": [
+   "Barbie Girl",
+   "Doctor Jones",
+   "Turn Back Time",
+   "Cartoon Heroes"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which site hosted the Stone Roses' famous 1990 gig, sometimes called the 'Woodstock of the North'?",
+  "choices": [
+   "Spike Island",
+   "Wigan Pier",
+   "G-Mex, Manchester",
+   "Sefton Park"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Prodigy single, featuring Keith Flint's vocals, gave them their first UK No.1 in 1996?",
+  "choices": [
+   "Firestarter",
+   "Breathe",
+   "No Good (Start the Dance)",
+   "Poison"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Fatboy Slim, aka Norman Cook, was originally the bassist in which Hull band?",
+  "choices": [
+   "The Housemartins",
+   "The Beautiful South",
+   "The Bridewell Taxis",
+   "The Wonder Stuff"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Underworld's 'Born Slippy .NUXX' became a phenomenon through which 1996 film?",
+  "choices": [
+   "Trainspotting",
+   "The Beach",
+   "Human Traffic",
+   "Snatch"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Bristol collective released 'Unfinished Sympathy' in 1991?",
+  "choices": [
+   "Massive Attack",
+   "Portishead",
+   "Smith & Mighty",
+   "Roni Size / Reprazent"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which 1994 Portishead album helped define trip-hop?",
+  "choices": [
+   "Dummy",
+   "Portishead",
+   "Third",
+   "Sour Times EP"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Everything But the Girl's 'Missing' became a global club hit thanks to a remix by whom?",
+  "choices": [
+   "Todd Terry",
+   "Armand Van Helden",
+   "Junior Vasquez",
+   "Roger Sanchez"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Elizabeth Fraser, guest vocalist on Massive Attack's 'Teardrop', fronted which Scottish band?",
+  "choices": [
+   "Cocteau Twins",
+   "Lowlife",
+   "Bluebell",
+   "Meadowhouse"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year was The Strokes' 'Is This It' released?",
+  "choices": [
+   "2000",
+   "2001",
+   "2002",
+   "2003"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "The Libertines' 'Up the Bracket' (2002) was produced by which Clash guitarist?",
+  "choices": [
+   "Mick Jones",
+   "Joe Strummer",
+   "Paul Simonon",
+   "Nicky 'Topper' Headon"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Glasgow band won the 2004 Mercury Prize for their self-titled debut?",
+  "choices": [
+   "Franz Ferdinand",
+   "Belle and Sebastian",
+   "Travis",
+   "The Fratellis"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Sophie Ellis-Bextor single from 2001 enjoyed a huge revival in the 2023 film Saltburn?",
+  "choices": [
+   "Murder on the Dancefloor",
+   "Groovejet (If This Ain't Love)",
+   "Take Me Home",
+   "Catch You"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which band, formed in Dundee, had a 2006 hit with 'Chasing Cars'?",
+  "answer": "Snow Patrol"
+ },
+ {
+  "q": "In 2011, 'Chasing Cars' was named the most-played song of the 21st century on what?",
+  "choices": [
+   "UK radio",
+   "Spotify",
+   "US television",
+   "UK film soundtracks"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Scottish singer-songwriter had 2005 hits with 'Black Horse and the Cherry Tree' and 'Suddenly I See'?",
+  "choices": [
+   "KT Tunstall",
+   "Amy Macdonald",
+   "Sandi Thom",
+   "Emeli Sandé"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Scottish DJ was born Adam Wiles in Dumfries in 1984?",
+  "answer": "Calvin Harris"
+ },
+ {
+  "q": "Amy Winehouse won how many Grammy Awards in a single night in 2008?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Adele's '21' won how many Grammys in 2012?",
+  "choices": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which Adele song won the Oscar for Best Original Song in 2013?",
+  "answer": "Skyfall"
+ },
+ {
+  "q": "Which Welsh singer had a 2008 No.1 with 'Mercy'?",
+  "choices": [
+   "Duffy",
+   "Marina Diamandis",
+   "Adele",
+   "Paloma Faith"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which former X Factor winner had a 2007 global hit with 'Bleeding Love'?",
+  "choices": [
+   "Leona Lewis",
+   "Alexandra Burke",
+   "Shayne Ward",
+   "Little Mix"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Gnarls Barkley's 'Crazy' (2006) was the first UK No.1 based on what alone?",
+  "choices": [
+   "Download sales",
+   "Vinyl sales",
+   "Streaming",
+   "Radio airplay"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year did Beyoncé release 'Single Ladies (Put a Ring on It)'?",
+  "choices": [
+   "2007",
+   "2008",
+   "2009",
+   "2010"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which Lady Gaga single, from 2008, launched her career?",
+  "choices": [
+   "Just Dance",
+   "Poker Face",
+   "Paparazzi",
+   "Bad Romance"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year was Taylor Swift's self-titled debut album released, when she was 16?",
+  "answer": "2006"
+ },
+ {
+  "q": "Taylor Swift became the artist with the most Album of the Year Grammy wins — how many had she won after 'Midnights'?",
+  "choices": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "answerIndex": 2,
+  "note": "Fearless, 1989, Folklore and Midnights."
+ },
+ {
+  "q": "In September 2007, which Kanye West album outsold 50 Cent's 'Curtis' in their famous chart battle?",
+  "choices": [
+   "Graduation",
+   "Late Registration",
+   "808s & Heartbreak",
+   "The College Dropout"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "M.I.A.'s 'Paper Planes' (2008) was co-produced by which Brit Award-winning producer, her frequent collaborator Diplo aside?",
+  "choices": [
+   "Switch",
+   "Mark Ronson",
+   "Timbaland",
+   "Skrillex"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which OutKast hit asked 'Shake it like a Polaroid picture'?",
+  "choices": [
+   "Hey Ya!",
+   "Ms. Jackson",
+   "The Way You Move",
+   "Rosa Parks"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Eminem song became the first rap track to win the Oscar for Best Original Song?",
+  "answer": "Lose Yourself",
+  "accept": [
+   "lose yourself"
+  ]
+ },
+ {
+  "q": "Which White Stripes single's riff was adopted by football fans, starting with Inter Milan supporters in 2006?",
+  "choices": [
+   "Seven Nation Army",
+   "Icky Thump",
+   "Blue Orchid",
+   "Fell in Love with a Girl"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Kings of Leon single reached No.1 in the UK in 2008?",
+  "choices": [
+   "Sex on Fire",
+   "Use Somebody",
+   " Molly's Chambers",
+   "Notion"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Coldplay single, named after a colour, was their first big UK hit in 2000?",
+  "choices": [
+   "Yellow",
+   "Trouble",
+   "Shiver",
+   "Clocks"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Daft Punk's 'One More Time' opened which 2001 album?",
+  "choices": [
+   "Discovery",
+   "Homework",
+   "Random Access Memories",
+   "Human After All"
+  ],
+  "answerIndex": 0,
+  "note": "'Random Access Memories' later won the Album of the Year Grammy in 2014."
+ },
+ {
+  "q": "How many weeks did Rihanna's 'Umbrella' spend at UK No.1 in 2007?",
+  "choices": [
+   "7",
+   "8",
+   "10",
+   "12"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which American band's self-titled debut was the biggest-selling album in the UK in 2004?",
+  "choices": [
+   "Scissor Sisters",
+   "Maroon 5",
+   "The Killers",
+   "Keane"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Girls Aloud single was the Christmas No.1 in 2002, the year they formed on Popstars: The Rivals?",
+  "choices": [
+   "Sound of the Underground",
+   "No Good Advice",
+   "Jump",
+   "Life Got Cold"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The Killers' 'Mr Brightside' holds a UK chart record for what?",
+  "choices": [
+   "Most weeks in the Top 100",
+   "Longest climb to No.1",
+   "Most re-entries in one year",
+   "Longest run at No.2"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Kaiser Chiefs single warned 'I predict a riot'?",
+  "choices": [
+   "I Predict a Riot",
+   "Oh My God",
+   "Everyday I Love You Less and Less",
+   "Ruby"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which 2009 Florence and the Machine album includes 'Dog Days Are Over'?",
+  "choices": [
+   "Lungs",
+   "Ceremonials",
+   "How Big, How Blue, How Beautiful",
+   "High as Hope"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Scottish singer's 2008 single 'This Is the Life' was a huge hit across Europe?",
+  "answer": "Amy Macdonald"
+ },
+ {
+  "q": "Which Scottish singer performed at both the opening and closing ceremonies of the 2012 London Olympics?",
+  "choices": [
+   "Emeli Sandé",
+   "Annie Lennox",
+   "Amy Macdonald",
+   "Lulu"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Susan Boyle shot to fame in 2009 on which TV show?",
+  "choices": [
+   "Britain's Got Talent",
+   "The X Factor",
+   "The Voice UK",
+   "Pop Idol"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Ed Sheeran song overtook everything to become one of Spotify's most-streamed ever, before 'Blinding Lights' passed it in 2023?",
+  "choices": [
+   "Shape of You",
+   "Perfect",
+   "Thinking Out Loud",
+   "Photograph"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "One Direction formed on The X Factor in 2010 — where did they finish?",
+  "choices": [
+   "First",
+   "Second",
+   "Third",
+   "Fourth"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which group became the first ever band to win The X Factor, in 2011?",
+  "choices": [
+   "Little Mix",
+   "One Direction",
+   "JLS",
+   "Fifth Harmony"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Canadian rapper holds the record for the most charted songs in Billboard Hot 100 history?",
+  "answer": "Drake"
+ },
+ {
+  "q": "Which Billie Eilish song, uploaded to SoundCloud in 2015 when she was 13, started her career?",
+  "answer": "Ocean Eyes"
+ },
+ {
+  "q": "At 18, Billie Eilish became the youngest winner of which Grammy in 2020?",
+  "choices": [
+   "Album of the Year",
+   "Record of the Year",
+   "Song of the Year",
+   "Best New Artist"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Billie Eilish single gave her a first Billboard Hot 100 No.1 in 2019?",
+  "choices": [
+   "Bad Guy",
+   "Bury a Friend",
+   "When the Party's Over",
+   "Everything I Wanted"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Olivia Rodrigo single broke Spotify's single-day streaming record in January 2021?",
+  "answer": "Drivers License",
+  "accept": [
+   "drivers license",
+   "drivers licence"
+  ]
+ },
+ {
+  "q": "Which 2020 Dua Lipa album gave her a Brit for British Album of the Year?",
+  "choices": [
+   "Future Nostalgia",
+   "Dua Lipa",
+   "Radical Optimism",
+   "Club Future Nostalgia"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Weeknd single overtook 'Shape of You' as Spotify's most-streamed song in 2023?",
+  "choices": [
+   "Blinding Lights",
+   "Save Your Tears",
+   "Starboy",
+   "The Hills"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Harry Styles single won the Grammy for Best Pop Solo Performance in 2023?",
+  "choices": [
+   "Watermelon Sugar",
+   "As It Was",
+   "Adore You",
+   "Golden"
+  ],
+  "answerIndex": 0,
+  "note": "His album 'Harry's House' won Album of the Year that year too."
+ },
+ {
+  "q": "'Despacito' (2017) was the first YouTube video to reach which milestone?",
+  "choices": [
+   "1 billion views",
+   "3 billion views",
+   "5 billion views",
+   "10 billion views"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "PSY's 'Gangnam Style' was the first YouTube video to hit which number of views?",
+  "choices": [
+   "500 million",
+   "1 billion",
+   "2 billion",
+   "3 billion"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which BTS single, their first sung entirely in English, gave K-pop its first Billboard Hot 100 No.1 in 2020?",
+  "answer": "Dynamite"
+ },
+ {
+  "q": "In 2023, which K-pop group became the first to headline Coachella?",
+  "choices": [
+   "BLACKPINK",
+   "BTS",
+   "Stray Kids",
+   "TWICE"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Lil Nas X's 'Old Town Road' spent a record 19 weeks at No.1 in which year?",
+  "choices": [
+   "2017",
+   "2018",
+   "2019",
+   "2020"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Cardi B's 'Bodak Yellow' (2017) made her the first solo female rapper to top the Hot 100 since which artist in 1998?",
+  "choices": [
+   "Lauryn Hill",
+   "Missy Elliott",
+   "Queen Latifah",
+   "Da Brat"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "At Glastonbury 2019, Stormzy wore a stab-proof vest designed by which artist?",
+  "choices": [
+   "Banksy",
+   "Damien Hirst",
+   "Tracey Emin",
+   "Antony Gormley"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which grime artist won the Mercury Prize in 2016 for 'Konnichiwa'?",
+  "choices": [
+   "Skepta",
+   "Stormzy",
+   "Wiley",
+   "Dizzee Rascal"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which London rapper won the 2019 Mercury Prize for 'Psychodrama'?",
+  "choices": [
+   "Dave",
+   "Loyle Carner",
+   "Dave and Kano",
+   "Slowthai"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Scottish singer topped the US Hot 100 in 2019 with 'Someone You Loved'?",
+  "answer": "Lewis Capaldi"
+ },
+ {
+  "q": "Which Glasgow singer-songwriter became one of the first Scottish artists to headline Hampden Park off the back of grassroots word-of-mouth?",
+  "choices": [
+   "Gerry Cinnamon",
+   "Paolo Nutini",
+   "Lewis Capaldi",
+   "Nathan Evans"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Paisley singer had a 2006 hit with 'Last Request'?",
+  "answer": "Paolo Nutini"
+ },
+ {
+  "q": "Which Ayrshire band's 'Many of Horror' became the Christmas No.1 in 2010 via Matt Cardle's X Factor cover, 'When We Collide'?",
+  "answer": "Biffy Clyro"
+ },
+ {
+  "q": "Tones and I's 'Dance Monkey' (2019) holds the record for what?",
+  "choices": [
+   "Most Shazamed song of all time",
+   "Longest Australian chart run",
+   "Fastest to 1bn streams",
+   "Most weeks at UK No.1"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Lorde's 'Royals' made her the first artist from which country to top the US Hot 100?",
+  "choices": [
+   "New Zealand",
+   "Australia",
+   "Canada",
+   "Ireland"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Miley Cyrus's 'Flowers' won which Grammy in 2024?",
+  "choices": [
+   "Record of the Year",
+   "Album of the Year",
+   "Song of the Year",
+   "Best Pop Vocal Album"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which British artist won a record six Brit Awards in a single night in 2024?",
+  "answer": "RAYE",
+  "accept": [
+   "raye",
+   "racheal keoben"
+  ]
+ },
+ {
+  "q": "Which Taylor Swift album won her a record fourth Grammy for Album of the Year?",
+  "answer": "Midnights"
+ },
+ {
+  "q": "On the Eras Tour in 2024, how many nights did Taylor Swift play at Wembley Stadium?",
+  "choices": [
+   "4",
+   "6",
+   "8",
+   "10"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which 2024 Hozier single gave him his first US No.1, 11 years after 'Take Me to Church'?",
+  "choices": [
+   "Too Sweet",
+   "Eat Your Young",
+   "Francesca",
+   "Who We Are"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which June 2024 Charli XCX album defined 'brat summer'?",
+  "answer": "Brat"
+ },
+ {
+  "q": "At the 2025 Grammys, 'Brat' won Charli XCX which award?",
+  "choices": [
+   "Best Dance/Electronic Album",
+   "Album of the Year",
+   "Best Pop Vocal Album",
+   "Best New Artist"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which April 2024 Sabrina Carpenter single became one of the year's defining hits?",
+  "choices": [
+   "Espresso",
+   "Please Please Please",
+   "Feather",
+   "Nonsense"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Chappell Roan single, released in April 2024, became her breakout hit?",
+  "choices": [
+   "Good Luck, Babe!",
+   "Pink Pony Club",
+   "HOT TO GO!",
+   "Casual"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Noah Kahan song, a slow-burn hit over 2022-23, gave the Vermont singer his breakthrough?",
+  "choices": [
+   "Stick Season",
+   "Northern Attitude",
+   "Orange Juice",
+   "You're Gonna Go Far"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which PinkPantheress single, a 2023 collaboration with Ice Spice, became her biggest hit?",
+  "choices": [
+   "Boy's a Liar Pt. 2",
+   "Just for Me",
+   "Pain",
+   "Where You Are"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which rapper became the third woman ever to win the Best Rap Album Grammy, in 2025?",
+  "choices": [
+   "Doechii",
+   "Cardi B",
+   "Megan Thee Stallion",
+   "Latto"
+  ],
+  "answerIndex": 0,
+  "note": "After Lauryn Hill and Cardi B."
+ },
+ {
+  "q": "How many Grammys did Kendrick Lamar's 'Not Like Us' win in February 2025?",
+  "choices": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "answerIndex": 2,
+  "note": "Including Record of the Year and Song of the Year."
+ },
+ {
+  "q": "Beyoncé's 'Cowboy Carter' made her the first Black woman to win which Grammy category?",
+  "choices": [
+   "Best Country Album",
+   "Album of the Year",
+   "Best Country Song",
+   "Best Americana Album"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which city did Oasis's 2025 reunion tour open, 16 years after their last concert?",
+  "choices": [
+   "Manchester",
+   "Cardiff",
+   "London",
+   "Dublin"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "The Cure's 'Songs of a Lost World' (2024) was their first UK No.1 album since which 1992 release?",
+  "choices": [
+   "Wish",
+   "Disintegration",
+   "Bloodflowers",
+   "Pornography"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Dublin band released the album 'Romance' in 2024?",
+  "choices": [
+   "Fontaines D.C.",
+   "U2",
+   "Kneecap",
+   "The Script"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which K-pop star teamed up with Bruno Mars on the 2024 global hit 'APT.'?",
+  "answer": "ROSÉ",
+  "accept": [
+   "rose",
+   "rosie"
+  ]
+ },
+ {
+  "q": "Which 2024 Lady Gaga and Bruno Mars duet became a worldwide smash?",
+  "choices": [
+   "Die With a Smile",
+   "Shallow",
+   "Apt.",
+   "Uptown Funk"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which song from Netflix's KPop: Demon Hunters enjoyed a long run at UK No.1 in 2025?",
+  "answer": "Golden"
+ },
+ {
+  "q": "Cynthia Erivo and Ariana Grande starred in which 2024 film musical?",
+  "choices": [
+   "Wicked",
+   "Mamma Mia!",
+   "The Greatest Showman",
+   "Les Misérables"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which London singer's candid single 'Messy' topped the UK chart in early 2025?",
+  "answer": "Lola Young"
+ },
+ {
+  "q": "Which band's debut single 'Nothing Matters' became a hit in early 2024?",
+  "choices": [
+   "The Last Dinner Party",
+   "Wet Leg",
+   "English Teacher",
+   "Bastille"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Glasgow synth-pop band is fronted by Lauren Mayberry?",
+  "answer": "CHVRCHES",
+  "accept": [
+   "chvrches"
+  ]
+ },
+ {
+  "q": "Taylor Swift's Eras Tour became, in 2023, the first ever tour to do what?",
+  "choices": [
+   "Gross over $1 billion",
+   "Play 100 stadium shows",
+   "Sell 5 million tickets",
+   "Tour all seven continents"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Scottish band, formed at Dundee University, are named after a US state?",
+  "answer": "Snow Patrol",
+  "accept": [
+   "snow patrol"
+  ]
+ },
+ {
+  "q": "Which Glasgow post-rock band released 'A Walk Across the Rooftops' in 1984?",
+  "answer": "The Blue Nile",
+  "accept": [
+   "blue nile"
+  ]
+ },
+ {
+  "q": "'Dignity' and 'Real Gone Kid' are hits by which Glasgow band?",
+  "choices": [
+   "Deacon Blue",
+   "Wet Wet Wet",
+   "Del Amitri",
+   "The Blue Nile"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "How many weeks did Wet Wet Wet's 'Love Is All Around' spend at UK No.1 in 1994?",
+  "choices": [
+   "9",
+   "13",
+   "15",
+   "18"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which Scottish band, fronted by Sharleen Spiteri, had a 1997 hit with 'Say What You Want'?",
+  "answer": "Texas"
+ },
+ {
+  "q": "Which Scottish band's 'Why Does It Always Rain on Me?' was performed at Glastonbury just as the heavens opened?",
+  "choices": [
+   "Travis",
+   "Franz Ferdinand",
+   "Biffy Clyro",
+   "The Fratellis"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Glasgow band's 'Screamadelica' won the first-ever Mercury Prize in 1992?",
+  "answer": "Primal Scream"
+ },
+ {
+  "q": "Primal Scream frontman Bobby Gillespie was the original drummer of which Scottish noise-rock band?",
+  "choices": [
+   "The Jesus and Mary Chain",
+   "Teenage Fanclub",
+   "Mogwai",
+   "The Pastels"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Simple Minds singer, from Glasgow, married Patsy Kensit in the 1990s?",
+  "choices": [
+   "Jim Kerr",
+   "Charlie Burchill",
+   "Derek Forbes",
+   "Mick MacNeil"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Complete the lyric: 'Is this the real life? Is this just ______?'",
+  "answer": "fantasy",
+  "note": "Queen, 'Bohemian Rhapsody'."
+ },
+ {
+  "q": "Complete the lyric: 'Somebody once told me the world is gonna ______ me.'",
+  "answer": "roll",
+  "note": "Smash Mouth, 'All Star'."
+ },
+ {
+  "q": "Complete the lyric: 'Is it too late now to say ______?'",
+  "answer": "sorry",
+  "note": "Justin Bieber, 'Sorry'."
+ },
+ {
+  "q": "Complete the lyric: 'We found love in a ______ place.'",
+  "answer": "hopeless",
+  "note": "Rihanna, 'We Found Love'."
+ },
+ {
+  "q": "Complete the lyric: 'I'm blinded by the ______.'",
+  "answer": "lights",
+  "note": "The Weeknd, 'Blinding Lights'."
+ },
+ {
+  "q": "Complete the lyric: 'I got a feelin' that tonight's gonna be a good ______.'",
+  "answer": "night",
+  "note": "The Black Eyed Peas, 'I Gotta Feeling'."
+ },
+ {
+  "q": "Whose real name is Stefani Germanotta?",
+  "answer": "Lady Gaga",
+  "accept": [
+   "gaga"
+  ]
+ },
+ {
+  "q": "Whose real name is Abel Tesfaye?",
+  "answer": "The Weeknd",
+  "accept": [
+   "weeknd",
+   "abel tesfaye"
+  ]
+ },
+ {
+  "q": "Whose real name is Marshall Mathers?",
+  "answer": "Eminem",
+  "accept": [
+   "eminen",
+   "slim shady"
+  ]
+ },
+ {
+  "q": "Whose real name is Aubrey Drake Graham?",
+  "answer": "Drake",
+  "accept": [
+   "aubrey graham",
+   "drake"
+  ]
+ },
+ {
+  "q": "Whose real name is Robyn Fenty?",
+  "answer": "Rihanna"
+ },
+ {
+  "q": "Whose real name is Charlotte Emma Aitchison?",
+  "answer": "Charli XCX",
+  "accept": [
+   "charli xcx",
+   "charlotte aitchison"
+  ]
+ },
+ {
+  "q": "In which year was Pink Floyd's 'The Dark Side of the Moon' released?",
+  "answer": "1973"
+ },
+ {
+  "q": "In which year was Michael Jackson's 'Thriller' released?",
+  "answer": "1982"
+ },
+ {
+  "q": "In which year was Arctic Monkeys' 'AM' released?",
+  "answer": "2013"
+ },
+ {
+  "q": "In which year did Kurt Cobain die?",
+  "answer": "1994"
+ },
+ {
+  "q": "In which year did Amy Winehouse die?",
+  "answer": "2011"
+ },
+ {
+  "q": "In which year was ABBA's 'Voyage', their first album in 40 years, released?",
+  "answer": "2021"
+ },
+ {
+  "q": "Which Oasis single reached No.2 behind Blur's 'Country House' in the great chart battle of August 1995?",
+  "answer": "Roll With It"
+ },
+ {
+  "q": "Which Gallagher brother is the elder of the two?",
+  "answer": "Noel",
+  "accept": [
+   "noel gallagher"
+  ]
+ },
+ {
+  "q": "What was the Spice Girls' debut single?",
+  "answer": "Wannabe"
+ },
+ {
+  "q": "Which Spice Girl was known as 'Ginger Spice'?",
+  "answer": "Geri Halliwell",
+  "accept": [
+   "geri",
+   "ginger spice"
+  ]
+ },
+ {
+  "q": "Which Beatles record label, launched in 1968, gave us Badfinger and Billy Preston?",
+  "answer": "Apple",
+  "accept": [
+   "apple records"
+  ]
+ },
+ {
+  "q": "Which US city is widely credited as the birthplace of house music?",
+  "answer": "Chicago"
+ },
+ {
+  "q": "Which Chicago club, where Frankie Knuckles was resident DJ, gave house music its name?",
+  "answer": "The Warehouse",
+  "accept": [
+   "warehouse"
+  ]
+ },
+ {
+  "q": "Which Arctic Monkeys album, released in January 2006, was then the fastest-selling debut in UK chart history?",
+  "answer": "Whatever People Say I Am, That's What I'm Not",
+  "accept": [
+   "whatever people say i am"
+  ]
+ },
+ {
+  "q": "Which Arctic Monkeys single, released in October 2005, was their debut on Domino?",
+  "answer": "I Bet You Look Good on the Dancefloor",
+  "accept": [
+   "i bet you look good on the dancefloor",
+   "i bet you look good"
+  ]
+ },
+ {
+  "q": "Which Glasgow band are named after the Archduke whose assassination sparked the First World War?",
+  "answer": "Franz Ferdinand"
+ },
+ {
+  "q": "Which American rock band, formed in Detroit, recorded 'Seven Nation Army'?",
+  "answer": "The White Stripes",
+  "accept": [
+   "white stripes"
+  ]
+ },
+ {
+  "q": "Which band were Pete Doherty and Carl Barât in?",
+  "answer": "The Libertines",
+  "accept": [
+   "libertines"
+  ]
+ },
+ {
+  "q": "Which reggae legend was born Robert Nesta Marley?",
+  "answer": "Bob Marley"
+ },
+ {
+  "q": "Whose real name is Shawn Carter?",
+  "answer": "Jay-Z",
+  "accept": [
+   "jay z",
+   "jz",
+   "jayz"
+  ]
+ },
+ {
+  "q": "Which Swedish supergroup of the 1970s took their name from the first names of its members?",
+  "answer": "ABBA"
+ },
+ {
+  "q": "Which American soul singer was known as 'The Godfather of Soul'?",
+  "answer": "James Brown"
+ },
+ {
+  "q": "Which 1992 Dr Dre album launched West Coast G-funk and Snoop Dogg's career?",
+  "answer": "The Chronic"
+ },
+ {
+  "q": "Which Wu-Tang Clan album, from 1993, gets its title from a martial arts film?",
+  "answer": "Enter the Wu-Tang (36 Chambers)",
+  "accept": [
+   "36 chambers",
+   "enter the wu-tang"
+  ]
+ },
+ {
+  "q": "Which Radiohead album, released in 1997, is regularly voted among the greatest British albums?",
+  "answer": "OK Computer"
+ },
+ {
+  "q": "Which Coldplay album, from 2005, includes 'Fix You'?",
+  "answer": "X&Y",
+  "accept": [
+   "x and y",
+   "xy"
+  ]
+ },
+ {
+  "q": "Which 2016 Beyoncé visual album, released alongside a film on HBO, was nominated for the Album of the Year Grammy?",
+  "answer": "Lemonade"
+ },
+ {
+  "q": "Which American singer-songwriter released the albums 'Midnights' and '1989'?",
+  "answer": "Taylor Swift",
+  "accept": [
+   "swift"
+  ]
+ },
+ {
+  "q": "Which London-born singer is known for 'Chandelier' and 'Elastic Heart'?",
+  "answer": "Sia"
+ },
+ {
+  "q": "Which American rapper, born Belcalis Almanzar, had a 2017 hit with 'Bodak Yellow'?",
+  "answer": "Cardi B"
+ },
+ {
+  "q": "Which Glasgow-born singer, real name Marie McDonald McLaughlin Lawrie, is better known as Lulu?",
+  "answer": "Lulu"
+ },
+ {
+  "q": "Which American band, fronted by Billie Joe Armstrong, released 'American Idiot' in 2004?",
+  "answer": "Green Day"
+ },
+ {
+  "q": "Which Manchester band released 'Definitely Maybe' in 1994?",
+  "answer": "Oasis"
+ },
+ {
+  "q": "Which band did Damon Albarn front?",
+  "answer": "Blur"
+ },
+ {
+  "q": "Which virtual band, created in 1998, is Damon Albarn's other project?",
+  "answer": "Gorillaz"
+ }
 ]
