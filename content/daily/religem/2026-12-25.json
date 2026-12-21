@@ -1,0 +1,49 @@
+{
+  "questions": [
+    {
+      "q": "Who appeared to the Prophet Mohammed in the cave?",
+      "answer": "The Angel Gabriel/Gibreel",
+      "accept": [
+        "Gibreel",
+        "Gabriel",
+        "Angel Gabriel",
+        "Angel Gibreel",
+        "The Angel Gabriel",
+        "The Angel Gibreel"
+      ]
+    },
+    {
+      "q": "What canopy-like structure do Jews build on Sukkot",
+      "answer": "A sukkah",
+      "accept": [
+        "Sukkah",
+        "Sukkoh",
+        "Sukkuh",
+        "Sukah",
+        "Sukoh"
+      ]
+    },
+    {
+      "q": "Who is the Greek god of the underworld?",
+      "answer": "Hades",
+      "accept": []
+    },
+    {
+      "q": "Which branch of Christianity does Max Weber provide a detailed analysis of in 'Protestant Ethic and the Spirit of Capitalism'?",
+      "answer": "Calvinism",
+      "accept": [
+        "Calvinists",
+        "Calvinist"
+      ]
+    },
+    {
+      "q": "What was the symbol of ancient Norse religion?",
+      "answer": "Thor's axe",
+      "accept": [
+        "Axe",
+        "axe thor",
+        "axe of Thor"
+      ]
+    }
+  ]
+}
