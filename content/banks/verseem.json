@@ -539,7 +539,7 @@
   "work": "To Autumn"
  },
  {
-  "passage": "Beauty is truth, truth beauty,—that is all / Ye know on earth, and all ye need to ____",
+  "passage": "Beauty is truth, truth beauty,–that is all / Ye know on earth, and all ye need to ____",
   "answer": "know",
   "accept": [],
   "poet": "John Keats",
@@ -754,7 +754,7 @@
   "poetAccept": [
    "shelley"
   ],
-  "work": "To — (Music, When Soft Voices Die)"
+  "work": "To – (Music, When Soft Voices Die)"
  },
  {
   "passage": "Tyger Tyger, burning bright, / In the forests of the ____",
@@ -1001,7 +1001,7 @@
   "work": "Song of Myself"
  },
  {
-  "passage": "Two roads diverged in a wood, and I— / I took the one less traveled by, / And that has made all the ____",
+  "passage": "Two roads diverged in a wood, and I– / I took the one less traveled by, / And that has made all the ____",
   "answer": "difference",
   "accept": [],
   "poet": "Robert Frost",
@@ -1417,7 +1417,7 @@
   "work": "Lady Lazarus"
  },
  {
-  "passage": "I have done it again. / One year in every ____ / I manage it—",
+  "passage": "I have done it again. / One year in every ____ / I manage it–",
   "answer": "ten",
   "accept": [],
   "poet": "Sylvia Plath",
@@ -1653,7 +1653,7 @@
   "work": "No Coward Soul Is Mine"
  },
  {
-  "passage": "Cold in the earth—and the deep snow piled above ____",
+  "passage": "Cold in the earth–and the deep snow piled above ____",
   "answer": "thee",
   "accept": [],
   "poet": "Emily Brontë",
@@ -1703,17 +1703,17 @@
   "poetAccept": [
    "kipling"
   ],
-  "work": "If—"
+  "work": "If–"
  },
  {
-  "passage": "Yours is the Earth and everything that's in it, / And—which is more—you'll be a Man, my ____",
+  "passage": "Yours is the Earth and everything that's in it, / And–which is more–you'll be a Man, my ____",
   "answer": "son",
   "accept": [],
   "poet": "Rudyard Kipling",
   "poetAccept": [
    "kipling"
   ],
-  "work": "If—"
+  "work": "If–"
  },
  {
   "passage": "Oh, East is East, and West is West, and never the twain shall ____",
