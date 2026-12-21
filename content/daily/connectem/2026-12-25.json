@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "theme": "Things you can see in the night sky",
+      "words": [
+        "Sirius",
+        "Jupiter",
+        "Venus",
+        "Clouds"
+      ]
+    },
+    {
+      "theme": "Fictional French characters",
+      "words": [
+        "Lupin",
+        "Marius",
+        "Babar",
+        "Gaston"
+      ]
+    },
+    {
+      "theme": "Things used as reference in their fields",
+      "words": [
+        "Almanac",
+        "Atlas",
+        "Journal",
+        "Qur'an"
+      ]
+    },
+    {
+      "theme": "Popular Jewish foods minus two letters (CHALLAH, BAGEL, MATZO, BRISKET)",
+      "words": [
+        "Allah",
+        "Gel",
+        "Mat",
+        "Brisk"
+      ]
+    }
+  ]
+}
