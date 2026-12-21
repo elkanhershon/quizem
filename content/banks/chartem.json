@@ -101,7 +101,7 @@
   "answerIndex": 2
  },
  {
-  "q": "Buddy Holly and Ritchie Valens died in the 1959 plane crash known as 'The Day the Music Died' — which third star died with them?",
+  "q": "Buddy Holly and Ritchie Valens died in the 1959 plane crash known as 'The Day the Music Died' – which third star died with them?",
   "choices": [
    "The Big Bopper",
    "Eddie Cochran",
@@ -223,7 +223,7 @@
    "Yasgur, Vermont"
   ],
   "answerIndex": 1,
-  "note": "It was held on Max Yasgur's dairy farm near Bethel — never in Woodstock itself."
+  "note": "It was held on Max Yasgur's dairy farm near Bethel – never in Woodstock itself."
  },
  {
   "q": "Jimi Hendrix closed Woodstock with a feedback-drenched rendition of which song?",
@@ -273,7 +273,7 @@
   "answerIndex": 0
  },
  {
-  "q": "Which 1967 album, by The Velvet Underground with Nico, was reportedly bought by very few people — most of whom formed bands?",
+  "q": "Which 1967 album, by The Velvet Underground with Nico, was reportedly bought by very few people – most of whom formed bands?",
   "answer": "The Velvet Underground & Nico",
   "accept": [
    "velvet underground and nico",
@@ -710,7 +710,7 @@
   ]
  },
  {
-  "q": "Which artist first recorded 'Feeling Good', written for the musical The Roar of the Greasepaint — The Smell of the Crowd?",
+  "q": "Which artist first recorded 'Feeling Good', written for the musical The Roar of the Greasepaint – The Smell of the Crowd?",
   "choices": [
    "Nina Simone",
    "Aretha Franklin",
@@ -819,7 +819,7 @@
   "answerIndex": 0
  },
  {
-  "q": "Which Bond theme did Sheena Easton sing — appearing in its title sequence — in 1981?",
+  "q": "Which Bond theme did Sheena Easton sing – appearing in its title sequence – in 1981?",
   "answer": "For Your Eyes Only"
  },
  {
@@ -1450,7 +1450,7 @@
   "answer": "2006"
  },
  {
-  "q": "Taylor Swift became the artist with the most Album of the Year Grammy wins — how many had she won after 'Midnights'?",
+  "q": "Taylor Swift became the artist with the most Album of the Year Grammy wins – how many had she won after 'Midnights'?",
   "choices": [
    "2",
    "3",
@@ -1633,7 +1633,7 @@
   "answerIndex": 0
  },
  {
-  "q": "One Direction formed on The X Factor in 2010 — where did they finish?",
+  "q": "One Direction formed on The X Factor in 2010 – where did they finish?",
   "choices": [
    "First",
    "Second",
