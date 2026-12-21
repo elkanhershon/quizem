@@ -115,6 +115,33 @@ for (const [key, src] of Object.entries(SOURCES)) {
   console.log(`${key}: ${meta.width}x${meta.height} ${png.length}b`);
 }
 
+// --- stretch cat: restore white eyes ---
+// The background knockout turned the artwork's white eye pixels transparent,
+// which made them show the gold Statistics card through them. Fill the large
+// enclosed holes in the head (the eyes) with opaque white; the black pupils
+// and all other gaps (under the chin, near the tail) stay untouched.
+{
+  const holes = await findHoles(processed.stretch);
+  const eyes = holes.filter((h) => h.area >= 500);
+  if (eyes.length > 0) {
+    const { data, info } = await sharp(processed.stretch).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+    const px = Buffer.from(data);
+    const W = info.width;
+    for (const h of eyes) {
+      for (let y = h.minY; y <= h.maxY; y++) {
+        for (let x = h.minX; x <= h.maxX; x++) {
+          const i = (y * W + x) * 4;
+          if (px[i + 3] < 16) { px[i] = 255; px[i + 1] = 255; px[i + 2] = 255; px[i + 3] = 255; }
+        }
+      }
+    }
+    processed.stretch = await sharp(px, { raw: { width: info.width, height: info.height, channels: 4 } })
+      .png({ compressionLevel: 9, palette: true, quality: 95 }).toBuffer();
+    writeFileSync(join(outDir, 'stretch.png'), processed.stretch);
+    console.log(`stretch: filled ${eyes.length} eye holes with opaque white`);
+  }
+}
+
 // --- header holes (eyes + letter counters) ---
 const holes = await findHoles(processed.header);
 console.log('--- header enclosed holes ---');

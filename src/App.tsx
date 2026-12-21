@@ -92,7 +92,7 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
     <>
       <Masthead dateLine={formatDate(today)} />
       <div className="home">
-        <p className="section-label">Today’s Puzzles <Cat pose="strut" size={40} anim="strut" /></p>
+        <p className="section-label">Today’s Puzzles <Cat pose="strut" size={20} anim="strut" /></p>
         <div className="tile-grid">{dailies.map(tile)}</div>
         <div className="home-cat-row"><Cat pose="loaf" size={120} anim="bob" /></div>
         <p className="section-label">More</p>
