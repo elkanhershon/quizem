@@ -39,7 +39,7 @@ export const GAMES: GameMeta[] = [
     instructions: 'Name any actor from a film. You get ten seconds to maximise your points. Otherwise, try to think for your guess!'
   },
   {
-    id: 'chartem', name: "Chart'Em", tagline: 'A daily music quiz.', color: '#d63d8f', schedule: 'daily', maxScore: 10,
+    id: 'chartem', name: "Chart'Em", tagline: 'Daily questions about music.', color: '#d63d8f', schedule: 'daily', maxScore: 10,
     byline: 'Popmaster energy, from the Sixties to this month’s releases.',
     instructions: 'Ten questions on music trivia for you – how many can you get?'
   },

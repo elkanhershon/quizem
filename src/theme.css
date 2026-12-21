@@ -138,15 +138,14 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .meow-bubble::after {
   content: '';
   position: absolute;
-  right: -10px;
+  right: -7px;
   top: 50%;
-  margin-top: -7px;
-  width: 14px;
-  height: 14px;
-  background: #fff;
-  border-right: 2px solid #000;
-  border-bottom: 2px solid #000;
-  transform: rotate(-45deg);
+  margin-top: -4.5px;
+  width: 0;
+  height: 0;
+  border-left: 7px solid #000;
+  border-top: 4.5px solid transparent;
+  border-bottom: 4.5px solid transparent;
 }
 /* Phones + tablets: tighter chrome (back-link floats so the wordmark stays
    centred), smaller callout, same perch in the banner's left padding. */
@@ -161,7 +160,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
   .meow-bubble.len-l { font-size: 9px; }
   .meow-bubble.len-xl { font-size: 8px; }
   .meow-bubble.meow-hidden { transform: translateY(-50%) scale(0.85); }
-  .meow-bubble::after { width: 14px; height: 14px; right: -9px; margin-top: -7px; top: 50%; }
+  .meow-bubble::after { right: -6px; margin-top: -4px; border-left-width: 6px; border-top-width: 4px; border-bottom-width: 4px; }
 }
 .masthead .dateline {
   font-family: var(--font-reading);
@@ -398,8 +397,8 @@ button { font-family: var(--font-ui); cursor: pointer; }
   display: flex; justify-content: space-between; align-items: center;
   background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm);
   padding: 13px 16px; font-family: var(--font-ui); font-size: 14.5px;
-
 }
+
 .archive-row .score { font-family: var(--font-display); font-weight: 800; font-size: 17px; color: var(--ink); }
 .stat-chips { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
 .stat-chip { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 12px 16px; text-align: center; flex: 1; min-width: 90px; box-shadow: var(--shadow); }
