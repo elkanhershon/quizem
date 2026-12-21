@@ -34,12 +34,16 @@ export function saveResult(game: GameId, result: GameResult) {
   writeResults(all);
 }
 
-/** Consecutive-day streak counting back from the most recent play. */
+/** Consecutive-day streak counting back from the most recent play.
+ *  Returns 0 if the most recent play is older than yesterday (streak gone stale). */
 export function getStreak(game: GameId): number {
   const results = getResults(game);
   const keys = Object.keys(results).sort().reverse();
   if (keys.length === 0) return 0;
   const toDay = (k: string) => Math.floor(new Date(k + 'T00:00:00Z').getTime() / 86400000);
+  const today = toDay(new Date().toISOString().slice(0, 10));
+  const latest = toDay(keys[0]);
+  if (today - latest > 1) return 0; // streak broken by inactivity
   let streak = 1;
   for (let i = 1; i < keys.length; i++) {
     if (toDay(keys[i - 1]) - toDay(keys[i]) === 1) streak++;
