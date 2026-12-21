@@ -77,8 +77,8 @@ button { font-family: var(--font-ui); cursor: pointer; }
   position: relative;
 }
 .masthead .back-link {
-  position: absolute; /* floats over the left spacer so every page's banner lays out identically */
-  left: 16px;
+  position: absolute; /* floats over the spacer so every page's banner lays out identically */
+  right: 16px;
   bottom: 10px;
   font-family: var(--font-ui);
   font-size: 12px;
@@ -130,6 +130,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
   font-size: 13px;
   line-height: 1.2;
   text-align: center;
+  overflow-wrap: break-word; /* safety net: long words break instead of clipping */
   color: #000;
   transition: opacity 0.25s ease, transform 0.25s ease;
   pointer-events: none;
@@ -142,14 +143,14 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .meow-bubble::after {
   content: '';
   position: absolute;
-  right: -7px;
+  right: -12px;
   top: 50%;
-  margin-top: -4.5px;
+  margin-top: -6px;
   width: 0;
   height: 0;
-  border-left: 7px solid #000;
-  border-top: 4.5px solid transparent;
-  border-bottom: 4.5px solid transparent;
+  border-left: 12px solid #000;
+  border-top: 6px solid transparent;
+  border-bottom: 6px solid transparent;
 }
 /* Phones + tablets: tighter chrome (back-link floats so the wordmark stays
    centred), smaller callout, same perch in the banner's left padding. */
@@ -157,14 +158,17 @@ button { font-family: var(--font-ui); cursor: pointer; }
   .masthead { padding: 22px 8px 0; } /* top room so tall callouts grow upward, never over the date */
   .masthead-row { position: relative; gap: 6px; }
   .masthead .masthead-spacer { width: 10px; }
-  .masthead .back-link { position: absolute; left: 8px; bottom: 8px; }
-  .logo-img-box { width: min(360px, 100%); padding: 0 30px; }
-  .meow-bubble { top: 36%; transform: translateY(-50%); right: -28px; width: 52px; font-size: 9.5px; padding: 3px 5px 4px; border-radius: 7px; }
-  .meow-bubble.len-m { font-size: 9px; }
-  .meow-bubble.len-l { font-size: 8.5px; }
+  .masthead .back-link { position: absolute; right: 6px; bottom: 6px; font-size: 11px; }
+  /* Asymmetric padding nudges the logo right, freeing left room so callout
+     text fits; the date shifts with it to stay centred under the logo. */
+  .logo-img-box { width: min(360px, 100%); padding: 0 2px 0 58px; }
+  .masthead .dateline { margin-left: 56px; }
+  .meow-bubble { top: 36%; transform: translateY(-50%); right: -56px; width: 80px; font-size: 9px; padding: 3px 5px 4px; border-radius: 7px; }
+  .meow-bubble.len-m { font-size: 8.5px; }
+  .meow-bubble.len-l { font-size: 8px; }
   .meow-bubble.len-xl { font-size: 7.5px; }
   .meow-bubble.meow-hidden { transform: translateY(-50%) scale(0.85); }
-  .meow-bubble::after { right: -6px; margin-top: -4px; border-left-width: 6px; border-top-width: 4px; border-bottom-width: 4px; }
+  .meow-bubble::after { right: -10px; margin-top: -5px; border-left-width: 10px; border-top-width: 5px; border-bottom-width: 5px; }
 }
 .masthead .dateline {
   font-family: var(--font-reading);
@@ -395,10 +399,10 @@ button { font-family: var(--font-ui); cursor: pointer; }
   color: var(--burgundy);
 }
 
+
 /* ---- archive + stats ---- */
 .archive-list { display: grid; gap: 8px; }
 .archive-row {
-
   display: flex; justify-content: space-between; align-items: center;
   background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm);
   padding: 13px 16px; font-family: var(--font-ui); font-size: 14.5px;
