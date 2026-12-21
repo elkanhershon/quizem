@@ -1,2000 +1,2253 @@
 [
-  {
-    "q": "Which Scottish city is known as the Granite City?",
-    "choices": [
-      "Aberdeen",
-      "Dundee",
-      "Inverness",
-      "Perth"
-    ],
-    "answerIndex": 0,
-    "note": "Famed for its silver-grey granite buildings, especially Union Street and Marischal College."
-  },
-  {
-    "q": "The River Clyde flows through which Scottish city?",
-    "choices": [
-      "Glasgow",
-      "Edinburgh",
-      "Dundee",
-      "Stirling"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Who wrote the novel Trainspotting?",
-    "choices": [
-      "Iain Banks",
-      "Alasdair Gray",
-      "James Kelman",
-      "Irvine Welsh"
-    ],
-    "answerIndex": 3,
-    "note": "Published in 1993 and filmed by Danny Boyle in 1996."
-  },
-  {
-    "q": "Ben Nevis, the highest mountain in the British Isles, stands in which mountain range?",
-    "choices": [
-      "The Cairngorms",
-      "The Northwest Highlands",
-      "The Southern Uplands",
-      "The Grampian Mountains"
-    ],
-    "answerIndex": 3,
-    "note": "It rises to 1,345 metres above Lochaber."
-  },
-  {
-    "q": "Which queen of Scotland was executed at Fotheringhay Castle in 1587?",
-    "choices": [
-      "Mary, Queen of Scots",
-      "Margaret Tudor",
-      "Anne of Denmark",
-      "Mary of Guise"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "The Stone of Destiny, used in coronations for centuries at Westminster Abbey, was returned to Scotland in which year?",
-    "choices": [
-      "1976",
-      "1985",
-      "1992",
-      "1996"
-    ],
-    "answerIndex": 3,
-    "note": "It was taken from Scone Abbey by Edward I in 1296."
-  },
-  {
-    "q": "Who is the patron saint of Scotland?",
-    "choices": [
-      "St Columba",
-      "St Ninian",
-      "St Andrew",
-      "St Mungo"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Haggis is traditionally made from a sheep's heart, liver and which other organ?",
-    "choices": [
-      "Kidneys",
-      "Lungs",
-      "Tongue",
-      "Brain"
-    ],
-    "answerIndex": 1,
-    "note": "Mixed with oatmeal, suet and onion, and boiled in a stomach casing."
-  },
-  {
-    "q": "Which Glasgow football club is nicknamed 'the Hoops'?",
-    "choices": [
-      "Celtic",
-      "Rangers",
-      "Partick Thistle",
-      "Clyde"
-    ],
-    "answerIndex": 0,
-    "note": "After the green-and-white hooped shirts adopted in 1903."
-  },
-  {
-    "q": "The Old Firm derby is contested between Celtic and which other club?",
-    "choices": [
-      "Aberdeen",
-      "Hearts",
-      "Rangers",
-      "Hibernian"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Which loch is said to contain more water than all the lakes of England and Wales combined?",
-    "choices": [
-      "Loch Ness",
-      "Loch Lomond",
-      "Loch Awe",
-      "Loch Morar"
-    ],
-    "answerIndex": 0,
-    "note": "Its great depth — up to 230 metres — makes it the largest loch by volume."
-  },
-  {
-    "q": "What is the national animal of Scotland?",
-    "choices": [
-      "The lion",
-      "The unicorn",
-      "The stag",
-      "The eagle"
-    ],
-    "answerIndex": 1,
-    "note": "The unicorn has appeared in the Scottish royal arms since the 12th century."
-  },
-  {
-    "q": "Which Scottish inventor gave the first public demonstration of working television in 1926?",
-    "choices": [
-      "Alexander Graham Bell",
-      "Kirkpatrick Macmillan",
-      "John Logie Baird",
-      "James Watt"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Penicillin was discovered by which Scottish scientist?",
-    "choices": [
-      "Joseph Lister",
-      "James Simpson",
-      "Robert Knox",
-      "Alexander Fleming"
-    ],
-    "answerIndex": 3,
-    "note": "Fleming noticed the mould killing bacteria in his London laboratory in 1928."
-  },
-  {
-    "q": "Opened in 1890, which bridge was the first major all-steel bridge in Britain?",
-    "choices": [
-      "The Forth Bridge",
-      "Tay Bridge",
-      "Menai Suspension Bridge",
-      "Tower Bridge"
-    ],
-    "answerIndex": 0,
-    "note": "Its cantilever span was the longest in the world when built."
-  },
-  {
-    "q": "The Edinburgh Festival Fringe is the largest arts festival in the world. In which month is it held?",
-    "choices": [
-      "May",
-      "June",
-      "August",
-      "October"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "The Battle of Culloden in 1746 ended which rising?",
-    "choices": [
-      "The Wars of Independence",
-      "The Killing Time",
-      "The Bishops' Wars",
-      "The Jacobite rising of 1745"
-    ],
-    "answerIndex": 3,
-    "note": "The last pitched battle fought on British soil."
-  },
-  {
-    "q": "The devolved Scottish Parliament reconvened in which year?",
-    "choices": [
-      "1979",
-      "1992",
-      "1997",
-      "1999"
-    ],
-    "answerIndex": 3,
-    "note": "After the 1997 devolution referendum; it adjourned in 1707."
-  },
-  {
-    "q": "Skara Brae, a remarkably preserved Neolithic village, stands on which archipelago?",
-    "choices": [
-      "Orkney",
-      "Shetland",
-      "The Outer Hebrides",
-      "The Inner Hebrides"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "The smoky, heavily peated whiskies of Laphroaig and Ardbeg come from which island?",
-    "choices": [
-      "Jura",
-      "Arran",
-      "Mull",
-      "Islay"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Who wrote the poem Auld Lang Syne, sung at Hogmanay?",
-    "choices": [
-      "Walter Scott",
-      "Robert Burns",
-      "Hugh MacDiarmid",
-      "Robert Fergusson"
-    ],
-    "answerIndex": 1,
-    "note": "Burns wrote it down in 1788, partly based on older verses."
-  },
-  {
-    "q": "Which Scottish footballer won the Ballon d'Or in 1964?",
-    "choices": [
-      "Kenny Dalglish",
-      "Graeme Souness",
-      "Denis Law",
-      "Billy Bremner"
-    ],
-    "answerIndex": 2,
-    "note": "Still the only Scot to win it."
-  },
-  {
-    "q": "The Glasgow School of Art building is the masterwork of which architect?",
-    "choices": [
-      "Charles Rennie Mackintosh",
-      "Alexander 'Greek' Thomson",
-      "Robert Adam",
-      "James Gibbs"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Which sea lies between Scotland and Norway?",
-    "choices": [
-      "The Irish Sea",
-      "The North Sea",
-      "The Norwegian Sea",
-      "The Celtic Sea"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Robert the Bruce defeated the English army at which battle in 1314?",
-    "choices": [
-      "Falkirk",
-      "Dunbar",
-      "Bannockburn",
-      "Homildon Hill"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Which Scottish city hosted the 2014 Commonwealth Games?",
-    "choices": [
-      "Edinburgh",
-      "Dundee",
-      "Aberdeen",
-      "Glasgow"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Which duo from Edinburgh are famous for the song I'm Gonna Be (500 Miles)?",
-    "choices": [
-      "The Proclaimers",
-      "Deacon Blue",
-      "Simple Minds",
-      "Wet Wet Wet"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Edinburgh Castle is built atop the remains of what?",
-    "choices": [
-      "A Roman fort",
-      "A whale fossil",
-      "An extinct volcano",
-      "A medieval cathedral"
-    ],
-    "answerIndex": 2,
-    "note": "Castle Rock is a volcanic plug from around 350 million years ago."
-  },
-  {
-    "q": "Scotland's oldest university, founded in 1413, is in which town?",
-    "choices": [
-      "St Andrews",
-      "Aberdeen",
-      "Glasgow",
-      "Dunfermline"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "The patterned woollen cloth traditionally worn as a kilt is called what?",
-    "choices": [
-      "Tweed",
-      "Tartan",
-      "Harris plaid",
-      "Serge"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Which country has the longest coastline in the world?",
-    "choices": [
-      "Canada",
-      "Russia",
-      "Australia",
-      "Indonesia"
-    ],
-    "answerIndex": 0,
-    "note": "Over 200,000 kilometres, thanks to its Arctic islands and fjords."
-  },
-  {
-    "q": "Mount Kilimanjaro stands in which country?",
-    "choices": [
-      "Kenya",
-      "Uganda",
-      "Tanzania",
-      "Ethiopia"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Which is the largest desert in the world?",
-    "choices": [
-      "The Sahara",
-      "The Gobi",
-      "The Arabian Desert",
-      "The Antarctic Desert"
-    ],
-    "answerIndex": 3,
-    "note": "Deserts are defined by low precipitation, so the icy Antarctic qualifies."
-  },
-  {
-    "q": "The Danube flows through which capital city?",
-    "choices": [
-      "Prague",
-      "Vienna",
-      "Budapest or Vienna",
-      "Warsaw"
-    ],
-    "answerIndex": 2,
-    "note": "It passes through four capitals: Vienna, Bratislava, Budapest and Belgrade."
-  },
-  {
-    "q": "Angkor Wat, the largest religious monument on Earth, is in which country?",
-    "choices": [
-      "Thailand",
-      "Vietnam",
-      "Laos",
-      "Cambodia"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Which country was known as Persia until 1935?",
-    "choices": [
-      "Iran",
-      "Iraq",
-      "Turkey",
-      "Afghanistan"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "The majority of the Amazon rainforest lies within which country?",
-    "choices": [
-      "Peru",
-      "Brazil",
-      "Colombia",
-      "Bolivia"
-    ],
-    "answerIndex": 1,
-    "note": "Roughly 60 per cent of it."
-  },
-  {
-    "q": "Which strait separates Europe from Africa at its narrowest point?",
-    "choices": [
-      "The Bosphorus",
-      "The Strait of Hormuz",
-      "The Strait of Gibraltar",
-      "The Strait of Malacca"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Lake Baikal, the deepest lake on Earth, is in which country?",
-    "choices": [
-      "Mongolia",
-      "Kazakhstan",
-      "Canada",
-      "Russia"
-    ],
-    "answerIndex": 3,
-    "note": "Over 1,600 metres deep and around 25 million years old."
-  },
-  {
-    "q": "Which US state is the largest by area?",
-    "choices": [
-      "Alaska",
-      "Texas",
-      "California",
-      "Montana"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "The Statue of Liberty was a gift to the United States from which country?",
-    "choices": [
-      "France",
-      "Britain",
-      "Spain",
-      "Italy"
-    ],
-    "answerIndex": 0,
-    "note": "Dedicated in 1886 and designed by Frédéric Auguste Bartholdi."
-  },
-  {
-    "q": "Which US city is nicknamed the Windy City?",
-    "choices": [
-      "Boston",
-      "New York",
-      "Chicago",
-      "Seattle"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Mount Rushmore is located in which state?",
-    "choices": [
-      "Wyoming",
-      "Montana",
-      "Colorado",
-      "South Dakota"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Which US president resigned from office in 1974?",
-    "choices": [
-      "Richard Nixon",
-      "Gerald Ford",
-      "Lyndon Johnson",
-      "Jimmy Carter"
-    ],
-    "answerIndex": 0,
-    "note": "Over the Watergate scandal — the only president ever to resign."
-  },
-  {
-    "q": "The Grand Canyon was carved by which river?",
-    "choices": [
-      "The Missouri",
-      "The Rio Grande",
-      "The Snake",
-      "The Colorado"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Which country donates the giant Christmas tree that stands in Trafalgar Square each year?",
-    "choices": [
-      "Denmark",
-      "Sweden",
-      "Norway",
-      "Finland"
-    ],
-    "answerIndex": 2,
-    "note": "A thank-you for British support during the Second World War, given since 1947."
-  },
-  {
-    "q": "The Acropolis overlooks which city?",
-    "choices": [
-      "Athens",
-      "Rome",
-      "Istanbul",
-      "Cairo"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Machu Picchu, the 15th-century citadel in the clouds, is in which country?",
-    "choices": [
-      "Bolivia",
-      "Peru",
-      "Chile",
-      "Ecuador"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Which African country famously resisted colonisation apart from a brief Italian occupation?",
-    "choices": [
-      "Ghana",
-      "Kenya",
-      "Senegal",
-      "Ethiopia"
-    ],
-    "answerIndex": 3,
-    "note": "It defeated Italy at the Battle of Adwa in 1896."
-  },
-  {
-    "q": "The Great Barrier Reef lies off the coast of which country?",
-    "choices": [
-      "New Zealand",
-      "South Africa",
-      "Indonesia",
-      "Australia"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "In which ocean is the Mariana Trench, the deepest known point on Earth?",
-    "choices": [
-      "The Pacific",
-      "The Atlantic",
-      "The Indian",
-      "The Arctic"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "What is the capital of Iceland?",
-    "choices": [
-      "Bergen",
-      "Reykjavik",
-      "Tórshavn",
-      "Akureyri"
-    ],
-    "answerIndex": 1,
-    "note": "The world's northernmost capital of a sovereign state."
-  },
-  {
-    "q": "Which country spans the most time zones?",
-    "choices": [
-      "Russia",
-      "The United States",
-      "France",
-      "China"
-    ],
-    "answerIndex": 2,
-    "note": "Thanks to its overseas territories, France covers 12."
-  },
-  {
-    "q": "Mount Everest sits on the border of Nepal and which country?",
-    "choices": [
-      "India",
-      "Bhutan",
-      "China",
-      "Pakistan"
-    ],
-    "answerIndex": 2,
-    "note": "The northern side lies in Tibet."
-  },
-  {
-    "q": "Which canal links the Mediterranean Sea to the Red Sea?",
-    "choices": [
-      "The Suez Canal",
-      "The Panama Canal",
-      "The Kiel Canal",
-      "The Corinth Canal"
-    ],
-    "answerIndex": 0,
-    "note": "Opened in 1869."
-  },
-  {
-    "q": "The Po, the longest river entirely within its country, flows through which country?",
-    "choices": [
-      "Spain",
-      "Greece",
-      "France",
-      "Italy"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Which is the smallest country in the world by area?",
-    "choices": [
-      "Monaco",
-      "Nauru",
-      "Vatican City",
-      "San Marino"
-    ],
-    "answerIndex": 2,
-    "note": "About 0.44 square kilometres."
-  },
-  {
-    "q": "Cape Town is the legislative capital of which country?",
-    "choices": [
-      "Kenya",
-      "Nigeria",
-      "Australia",
-      "South Africa"
-    ],
-    "answerIndex": 3,
-    "note": "South Africa has three capitals: Cape Town, Pretoria and Bloemfontein."
-  },
-  {
-    "q": "Which country's flag features a green cedar tree?",
-    "choices": [
-      "Lebanon",
-      "Cyprus",
-      "Jordan",
-      "Morocco"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "In which year was the Great Fire of London?",
-    "choices": [
-      "1649",
-      "1666",
-      "1688",
-      "1712"
-    ],
-    "answerIndex": 1,
-    "note": "It followed hard on the heels of the Great Plague of 1665."
-  },
-  {
-    "q": "Who was the first woman to win a Nobel Prize?",
-    "choices": [
-      "Rosalind Franklin",
-      "Ada Lovelace",
-      "Marie Curie",
-      "Lise Meitner"
-    ],
-    "answerIndex": 2,
-    "note": "Physics in 1903, and Chemistry in 1911."
-  },
-  {
-    "q": "The Berlin Wall fell in which year?",
-    "choices": [
-      "1987",
-      "1989",
-      "1990",
-      "1991"
-    ],
-    "answerIndex": 1,
-    "note": "On 9 November 1989, amid the revolutions of that autumn."
-  },
-  {
-    "q": "Which civilisation built Machu Picchu?",
-    "choices": [
-      "The Inca",
-      "The Maya",
-      "The Aztec",
-      "The Olmec"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "In which year did the Battle of Hastings take place?",
-    "choices": [
-      "1042",
-      "1101",
-      "1087",
-      "1066"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Who was British prime minister for most of the Second World War?",
-    "choices": [
-      "Neville Chamberlain",
-      "David Lloyd George",
-      "Stanley Baldwin",
-      "Winston Churchill"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "In which year did the Titanic sink on her maiden voyage?",
-    "choices": [
-      "1907",
-      "1910",
-      "1912",
-      "1915"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Which of the Seven Wonders of the Ancient World stood in the harbour of Alexandria?",
-    "choices": [
-      "The Lighthouse of Alexandria",
-      "The Colossus of Rhodes",
-      "The Hanging Gardens",
-      "The Mausoleum at Halicarnassus"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "The Rosetta Stone was the key to deciphering which writing system?",
-    "choices": [
-      "Linear B",
-      "Egyptian hieroglyphs",
-      "Cuneiform",
-      "Mayan glyphs"
-    ],
-    "answerIndex": 1,
-    "note": "Champollion cracked it in 1822 using the stone's Greek text."
-  },
-  {
-    "q": "Who was the last emperor of Russia?",
-    "choices": [
-      "Peter III",
-      "Paul I",
-      "Nicholas II",
-      "Alexander III"
-    ],
-    "answerIndex": 2,
-    "note": "Abdicated in 1917; the family was killed at Yekaterinburg the next year."
-  },
-  {
-    "q": "In which year was Magna Carta sealed?",
-    "choices": [
-      "1154",
-      "1199",
-      "1215",
-      "1265"
-    ],
-    "answerIndex": 2,
-    "note": "By King John at Runnymede."
-  },
-  {
-    "q": "The Romans built which wall across northern England?",
-    "choices": [
-      "The Antonine Wall",
-      "Hadrian's Wall",
-      "Offa's Dyke",
-      "The Gask Ridge"
-    ],
-    "answerIndex": 1,
-    "note": "Begun in AD 122; the Antonine Wall was its shorter Scottish counterpart."
-  },
-  {
-    "q": "The French Revolution began in which year?",
-    "choices": [
-      "1789",
-      "1776",
-      "1793",
-      "1799"
-    ],
-    "answerIndex": 0,
-    "note": "With the storming of the Bastille on 14 July."
-  },
-  {
-    "q": "Who was the first person to walk on the Moon?",
-    "choices": [
-      "Buzz Aldrin",
-      "Yuri Gagarin",
-      "Neil Armstrong",
-      "Michael Collins"
-    ],
-    "answerIndex": 2,
-    "note": "On 20 July 1969, during Apollo 11."
-  },
-  {
-    "q": "In which year was the Spanish Armada defeated?",
-    "choices": [
-      "1568",
-      "1642",
-      "1601",
-      "1588"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "In which city did Anne Frank and her family hide during the Second World War?",
-    "choices": [
-      "Rotterdam",
-      "Berlin",
-      "Antwerp",
-      "Amsterdam"
-    ],
-    "answerIndex": 3,
-    "note": "In the Secret Annex above her father's office, from 1942 to 1944."
-  },
-  {
-    "q": "The Bayeux Tapestry depicts which event?",
-    "choices": [
-      "The Crusades",
-      "The Norman conquest of England",
-      "The signing of Magna Carta",
-      "The Peasants' Revolt"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Charles Darwin developed his theory of evolution aboard which ship?",
-    "choices": [
-      "HMS Resolution",
-      "HMS Beagle",
-      "HMS Endeavour",
-      "HMS Bounty"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "The Wars of the Roses were fought between the houses of York and which other house?",
-    "choices": [
-      "Tudor",
-      "Plantagenet",
-      "Lancaster",
-      "Percy"
-    ],
-    "answerIndex": 2,
-    "note": "Ended by Henry VII's victory at Bosworth in 1485."
-  },
-  {
-    "q": "Who was the first President of the United States?",
-    "choices": [
-      "Thomas Jefferson",
-      "Benjamin Franklin",
-      "John Adams",
-      "George Washington"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "The Berlin Conference of 1884–85 regulated the European partition of which continent?",
-    "choices": [
-      "Asia",
-      "Africa",
-      "South America",
-      "Oceania"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "What is the chemical symbol for gold?",
-    "choices": [
-      "Ag",
-      "Go",
-      "Au",
-      "Gd"
-    ],
-    "answerIndex": 2,
-    "note": "From the Latin aurum."
-  },
-  {
-    "q": "How many bones are there in the adult human body?",
-    "choices": [
-      "186",
-      "206",
-      "226",
-      "246"
-    ],
-    "answerIndex": 1,
-    "note": "Babies start with around 270; many fuse as we grow."
-  },
-  {
-    "q": "Which planet is closest to the Sun?",
-    "choices": [
-      "Mercury",
-      "Venus",
-      "Mars",
-      "Earth"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Which gas do plants absorb from the atmosphere for photosynthesis?",
-    "choices": [
-      "Oxygen",
-      "Nitrogen",
-      "Hydrogen",
-      "Carbon dioxide"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "In which year did Watson and Crick publish the double-helix structure of DNA?",
-    "choices": [
-      "1938",
-      "1968",
-      "1962",
-      "1953"
-    ],
-    "answerIndex": 3,
-    "note": "Drawing crucially on Rosalind Franklin's X-ray images."
-  },
-  {
-    "q": "Which blood type is known as the universal donor?",
-    "choices": [
-      "AB positive",
-      "A negative",
-      "O negative",
-      "B positive"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "The speed of light is approximately how fast?",
-    "choices": [
-      "300,000 km per second",
-      "300,000 km per hour",
-      "30,000 km per second",
-      "3,000 km per second"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "What is the hardest naturally occurring substance?",
-    "choices": [
-      "Quartz",
-      "Diamond",
-      "Titanium",
-      "Obsidian"
-    ],
-    "answerIndex": 1,
-    "note": "Carbon atoms packed in a tetrahedral lattice."
-  },
-  {
-    "q": "Which element has the atomic number 1?",
-    "choices": [
-      "Helium",
-      "Carbon",
-      "Hydrogen",
-      "Lithium"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Isaac Newton is famed for formulating the law of what?",
-    "choices": [
-      "Electromagnetism",
-      "Relativity",
-      "Thermodynamics",
-      "Universal gravitation"
-    ],
-    "answerIndex": 3,
-    "note": "Published in the Principia of 1687."
-  },
-  {
-    "q": "Which organ produces insulin?",
-    "choices": [
-      "The pancreas",
-      "The liver",
-      "The spleen",
-      "The thyroid"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "What is the most abundant gas in Earth's atmosphere?",
-    "choices": [
-      "Oxygen",
-      "Nitrogen",
-      "Argon",
-      "Carbon dioxide"
-    ],
-    "answerIndex": 1,
-    "note": "About 78 per cent; oxygen is around 21 per cent."
-  },
-  {
-    "q": "What is a group of lions called?",
-    "choices": [
-      "A pride",
-      "A pack",
-      "A herd",
-      "A troop"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Which is the fastest land animal over short distances?",
-    "choices": [
-      "The pronghorn",
-      "The lion",
-      "The greyhound",
-      "The cheetah"
-    ],
-    "answerIndex": 3,
-    "note": "Sprint speeds over 100 km/h."
-  },
-  {
-    "q": "In which organelle does photosynthesis take place?",
-    "choices": [
-      "The chloroplast",
-      "The mitochondrion",
-      "The nucleus",
-      "The ribosome"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Which scientist developed the theory of general relativity?",
-    "choices": [
-      "Niels Bohr",
-      "Erwin Schrödinger",
-      "Max Planck",
-      "Albert Einstein"
-    ],
-    "answerIndex": 3,
-    "note": "Published in 1915."
-  },
-  {
-    "q": "Who devised the periodic table in its recognisable modern form?",
-    "choices": [
-      "Antoine Lavoisier",
-      "Dmitri Mendeleev",
-      "John Dalton",
-      "Ernest Rutherford"
-    ],
-    "answerIndex": 1,
-    "note": "In 1869 — and he left gaps for elements not yet discovered."
-  },
-  {
-    "q": "What does the pH scale measure?",
-    "choices": [
-      "Temperature",
-      "Density",
-      "Radioactivity",
-      "Acidity and alkalinity"
-    ],
-    "answerIndex": 3,
-    "note": "It runs from 0 to 14, with 7 neutral."
-  },
-  {
-    "q": "Which is the only mammal capable of true flight?",
-    "choices": [
-      "The flying squirrel",
-      "The colugo",
-      "The sugar glider",
-      "The bat"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Which is the largest planet in the Solar System?",
-    "choices": [
-      "Saturn",
-      "Jupiter",
-      "Neptune",
-      "Uranus"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Marie Curie won Nobel Prizes in physics and which other subject?",
-    "choices": [
-      "Chemistry",
-      "Medicine",
-      "Literature",
-      "Peace"
-    ],
-    "answerIndex": 0,
-    "note": "Chemistry in 1911 for the discovery of polonium and radium."
-  },
-  {
-    "q": "Which blood cells fight infection?",
-    "choices": [
-      "Red blood cells",
-      "Platelets",
-      "Plasma cells of the bone marrow",
-      "White blood cells"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "What is the chemical formula for water?",
-    "choices": [
-      "H2O",
-      "HO2",
-      "H2O2",
-      "OH"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "The study of fossils is called what?",
-    "choices": [
-      "Archaeology",
-      "Anthropology",
-      "Geology",
-      "Palaeontology"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Which planet is famed for its prominent ring system?",
-    "choices": [
-      "Mars",
-      "Venus",
-      "Saturn",
-      "Mercury"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Who painted the Mona Lisa?",
-    "choices": [
-      "Raphael",
-      "Titian",
-      "Michelangelo",
-      "Leonardo da Vinci"
-    ],
-    "answerIndex": 3,
-    "note": "Painted in the early 1500s and now behind glass in the Louvre."
-  },
-  {
-    "q": "Who wrote the dystopian novel Nineteen Eighty-Four?",
-    "choices": [
-      "George Orwell",
-      "Aldous Huxley",
-      "H. G. Wells",
-      "Ray Bradbury"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Which artist painted The Starry Night while staying in an asylum in Saint-Rémy?",
-    "choices": [
-      "Claude Monet",
-      "Vincent van Gogh",
-      "Paul Cézanne",
-      "Edvard Munch"
-    ],
-    "answerIndex": 1,
-    "note": "In 1889, from the view of his window."
-  },
-  {
-    "q": "Who wrote Pride and Prejudice?",
-    "choices": [
-      "Charlotte Brontë",
-      "Elizabeth Gaskell",
-      "Jane Austen",
-      "George Eliot"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Who painted the ceiling of the Sistine Chapel?",
-    "choices": [
-      "Leonardo da Vinci",
-      "Raphael",
-      "Michelangelo",
-      "Botticelli"
-    ],
-    "answerIndex": 2,
-    "note": "Between 1508 and 1512, mostly standing rather than lying down."
-  },
-  {
-    "q": "Who wrote One Hundred Years of Solitude?",
-    "choices": [
-      "Pablo Neruda",
-      "Jorge Luis Borges",
-      "Gabriel García Márquez",
-      "Isabel Allende"
-    ],
-    "answerIndex": 2,
-    "note": "The defining novel of magical realism, published in 1967."
-  },
-  {
-    "q": "In which museum does the Mona Lisa hang?",
-    "choices": [
-      "The Uffizi",
-      "The Louvre",
-      "The Prado",
-      "The Vatican Museums"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "How many sonnets did Shakespeare publish?",
-    "choices": [
-      "112",
-      "126",
-      "180",
-      "154"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Who wrote To Kill a Mockingbird?",
-    "choices": [
-      "Harper Lee",
-      "Toni Morrison",
-      "John Steinbeck",
-      "Truman Capote"
-    ],
-    "answerIndex": 0,
-    "note": "Published in 1960; it won the Pulitzer Prize."
-  },
-  {
-    "q": "Which sculptor created The Thinker?",
-    "choices": [
-      "Auguste Rodin",
-      "Camille Claudel",
-      "Henry Moore",
-      "Alberto Giacometti"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Who wrote the Harry Potter series?",
-    "choices": [
-      "Philip Pullman",
-      "J. R. R. Tolkien",
-      "C. S. Lewis",
-      "J. K. Rowling"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Who wrote Crime and Punishment?",
-    "choices": [
-      "Leo Tolstoy",
-      "Anton Chekhov",
-      "Fyodor Dostoevsky",
-      "Ivan Turgenev"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Who painted Guernica, depicting the bombing of a Basque town?",
-    "choices": [
-      "Salvador Dalí",
-      "Joan Miró",
-      "Pablo Picasso",
-      "Diego Rivera"
-    ],
-    "answerIndex": 2,
-    "note": "In 1937, now in Madrid."
-  },
-  {
-    "q": "Which poet wrote The Waste Land?",
-    "choices": [
-      "W. B. Yeats",
-      "Ezra Pound",
-      "T. S. Eliot",
-      "Wallace Stevens"
-    ],
-    "answerIndex": 2,
-    "note": "Published in 1922."
-  },
-  {
-    "q": "Which artist created The Scream?",
-    "choices": [
-      "Edvard Munch",
-      "Gustav Klimt",
-      "Egon Schiele",
-      "Marc Chagall"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Who wrote Don Quixote?",
-    "choices": [
-      "Lope de Vega",
-      "Miguel de Cervantes",
-      "Federico García Lorca",
-      "Molière"
-    ],
-    "answerIndex": 1,
-    "note": "Published in two parts, 1605 and 1615; often called the first modern novel."
-  },
-  {
-    "q": "Who wrote Wuthering Heights?",
-    "choices": [
-      "Charlotte Brontë",
-      "Anne Brontë",
-      "Emily Brontë",
-      "Elizabeth Gaskell"
-    ],
-    "answerIndex": 2,
-    "note": "Published in 1847 under the name Ellis Bell."
-  },
-  {
-    "q": "Frida Kahlo, famed for her self-portraits, came from which country?",
-    "choices": [
-      "Mexico",
-      "Spain",
-      "Argentina",
-      "Brazil"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Who wrote Great Expectations?",
-    "choices": [
-      "Thomas Hardy",
-      "Charles Dickens",
-      "Anthony Trollope",
-      "Wilkie Collins"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "The Uffizi Gallery stands in which city?",
-    "choices": [
-      "Rome",
-      "Venice",
-      "Milan",
-      "Florence"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "How many players make up a rugby union team on the pitch?",
-    "choices": [
-      "15",
-      "13",
-      "17",
-      "11"
-    ],
-    "answerIndex": 0,
-    "note": "Rugby league fields 13."
-  },
-  {
-    "q": "The Ashes is a famous series in which sport?",
-    "choices": [
-      "Rugby",
-      "Rowing",
-      "Golf",
-      "Cricket"
-    ],
-    "answerIndex": 3,
-    "note": "Contested between England and Australia since 1882."
-  },
-  {
-    "q": "Which country hosted the 2016 Summer Olympic Games?",
-    "choices": [
-      "China",
-      "Brazil",
-      "Japan",
-      "Greece"
-    ],
-    "answerIndex": 1,
-    "note": "Rio de Janeiro, the first Games in South America."
-  },
-  {
-    "q": "In golf, what is a score of one stroke under par on a hole called?",
-    "choices": [
-      "An eagle",
-      "An albatross",
-      "A birdie",
-      "A bogey"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Wimbledon, the oldest tennis tournament in the world, is played on which surface?",
-    "choices": [
-      "Grass",
-      "Clay",
-      "Hard court",
-      "Carpet"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "What is the distance of a marathon, to the nearest kilometre?",
-    "choices": [
-      "32 km",
-      "42 km",
-      "50 km",
-      "60 km"
-    ],
-    "answerIndex": 1,
-    "note": "Exactly 42.195 kilometres, or 26 miles 385 yards."
-  },
-  {
-    "q": "Which footballer has won the most Ballon d'Or awards?",
-    "choices": [
-      "Cristiano Ronaldo",
-      "Johan Cruyff",
-      "Michel Platini",
-      "Lionel Messi"
-    ],
-    "answerIndex": 3,
-    "note": "Messi has won it eight times."
-  },
-  {
-    "q": "The Summer Olympic Games are held how often?",
-    "choices": [
-      "Every two years",
-      "Every three years",
-      "Every four years",
-      "Every five years"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Which stadium hosts the FA Cup final?",
-    "choices": [
-      "Wembley",
-      "Old Trafford",
-      "The Etihad",
-      "Twickenham"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "In tennis, what word describes a score of zero?",
-    "choices": [
-      "Nil",
-      "Love",
-      "Duck",
-      "Blank"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Which country won the first football World Cup in 1930?",
-    "choices": [
-      "Brazil",
-      "Italy",
-      "Uruguay",
-      "Argentina"
-    ],
-    "answerIndex": 2,
-    "note": "They beat Argentina 4–2 in Montevideo, on home soil."
-  },
-  {
-    "q": "The World Snooker Championship is traditionally played at which venue?",
-    "choices": [
-      "The Crucible Theatre, Sheffield",
-      "The Alexandra Palace, London",
-      "The Barbican, York",
-      "The Empire, Leicester Square"
-    ],
-    "answerIndex": 0,
-    "note": "It has been held there since 1977."
-  },
-  {
-    "q": "How many rings appear on the Olympic flag?",
-    "choices": [
-      "Four",
-      "Five",
-      "Six",
-      "Seven"
-    ],
-    "answerIndex": 1,
-    "note": "Representing the five inhabited continents."
-  },
-  {
-    "q": "Lewis Hamilton is a multiple world champion in which sport?",
-    "choices": [
-      "MotoGP",
-      "IndyCar",
-      "Rallying",
-      "Formula 1"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "The Tour de France traditionally finishes on which street?",
-    "choices": [
-      "The Champs-Élysées, Paris",
-      "Oxford Street, London",
-      "La Rambla, Barcelona",
-      "Unter den Linden, Berlin"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "In darts, what is the maximum score possible with three darts?",
-    "choices": [
-      "150",
-      "160",
-      "170",
-      "180"
-    ],
-    "answerIndex": 3,
-    "note": "Three treble twenties — 'one hundred and eighty!'"
-  },
-  {
-    "q": "Which film features the line 'I'll be back'?",
-    "choices": [
-      "RoboCop",
-      "The Terminator",
-      "Predator",
-      "Die Hard"
-    ],
-    "answerIndex": 1,
-    "note": "Delivered by Arnold Schwarzenegger in 1984."
-  },
-  {
-    "q": "Who directed Jaws?",
-    "choices": [
-      "George Lucas",
-      "Steven Spielberg",
-      "Ridley Scott",
-      "Martin Scorsese"
-    ],
-    "answerIndex": 1,
-    "note": "The 1975 film that invented the summer blockbuster."
-  },
-  {
-    "q": "Which band released the album Abbey Road?",
-    "choices": [
-      "The Rolling Stones",
-      "The Kinks",
-      "The Beatles",
-      "The Who"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Humphrey Bogart starred opposite which actress in Casablanca?",
-    "choices": [
-      "Greta Garbo",
-      "Bette Davis",
-      "Katharine Hepburn",
-      "Ingrid Bergman"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "The Oscars are officially known as what?",
-    "choices": [
-      "The Academy Awards",
-      "The Golden Globes",
-      "The Palme d'Or",
-      "The BAFTAs"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Who composed the Moonlight Sonata?",
-    "choices": [
-      "Beethoven",
-      "Mozart",
-      "Chopin",
-      "Haydn"
-    ],
-    "answerIndex": 0,
-    "note": "Piano Sonata No. 14, published in 1802."
-  },
-  {
-    "q": "Freddie Mercury was the lead singer of which band?",
-    "choices": [
-      "Queen",
-      "Led Zeppelin",
-      "Pink Floyd",
-      "The Who"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Which 1937 film is generally regarded as the first full-length animated feature?",
-    "choices": [
-      "Fantasia",
-      "Pinocchio",
-      "Snow White and the Seven Dwarfs",
-      "Bambi"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Which actor played James Bond in Skyfall?",
-    "choices": [
-      "Pierce Brosnan",
-      "Timothy Dalton",
-      "Roger Moore",
-      "Daniel Craig"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "In which city was Mozart born?",
-    "choices": [
-      "Vienna",
-      "Prague",
-      "Salzburg",
-      "Bonn"
-    ],
-    "answerIndex": 2,
-    "note": "In 1756, then part of the Archbishopric of Salzburg."
-  },
-  {
-    "q": "Which film features the character Jack Dawson?",
-    "choices": [
-      "The Notebook",
-      "Casablanca",
-      "Titanic",
-      "Pearl Harbor"
-    ],
-    "answerIndex": 2,
-    "note": "Played by Leonardo DiCaprio opposite Kate Winslet's Rose."
-  },
-  {
-    "q": "Bohemian Rhapsody appears on which Queen album?",
-    "choices": [
-      "Sheer Heart Attack",
-      "A Night at the Opera",
-      "News of the World",
-      "The Game"
-    ],
-    "answerIndex": 1,
-    "note": "Released in 1975."
-  },
-  {
-    "q": "In which Hitchcock film does the sinister Bates Motel appear?",
-    "choices": [
-      "Vertigo",
-      "Rear Window",
-      "Psycho",
-      "North by Northwest"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Who played Hermione Granger in the Harry Potter films?",
-    "choices": [
-      "Dakota Blue Richards",
-      "Emma Watson",
-      "Karen Gillan",
-      "Saoirse Ronan"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Who composed the ballet Swan Lake?",
-    "choices": [
-      "Tchaikovsky",
-      "Stravinsky",
-      "Prokofiev",
-      "Debussy"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "The Cannes Film Festival is held in which country?",
-    "choices": [
-      "Italy",
-      "Spain",
-      "Monaco",
-      "France"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Paella originated in which country?",
-    "choices": [
-      "Portugal",
-      "Spain",
-      "Italy",
-      "Mexico"
-    ],
-    "answerIndex": 1,
-    "note": "From the Valencia region; the name may come from the pan it is cooked in."
-  },
-  {
-    "q": "Ceviche, fish 'cooked' in citrus juice, originated in which country?",
-    "choices": [
-      "Mexico",
-      "Peru",
-      "Brazil",
-      "Thailand"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Which nut is the basis of marzipan?",
-    "choices": [
-      "Walnut",
-      "Cashew",
-      "Hazelnut",
-      "Almond"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Saffron, the world's most expensive spice, comes from which flower?",
-    "choices": [
-      "The rose",
-      "The lavender",
-      "The orchid",
-      "The crocus"
-    ],
-    "answerIndex": 3,
-    "note": "The stigmas are picked by hand — hence the price."
-  },
-  {
-    "q": "Guacamole's principal ingredient is which fruit?",
-    "choices": [
-      "The lime",
-      "The avocado",
-      "The tomato",
-      "The plantain"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Which cheese tops a traditional Margherita pizza?",
-    "choices": [
-      "Ricotta",
-      "Mozzarella",
-      "Fontina",
-      "Gorgonzola"
-    ],
-    "answerIndex": 1,
-    "note": "Created in 1889 to honour Queen Margherita, its colours echo the Italian flag."
-  },
-  {
-    "q": "On which date is haggis traditionally eaten, in honour of Robert Burns?",
-    "choices": [
-      "1 January",
-      "14 February",
-      "25 January",
-      "31 December"
-    ],
-    "answerIndex": 2,
-    "note": "Burns Night marks the poet's birthday."
-  },
-  {
-    "q": "Which vitamin is found in abundance in citrus fruits?",
-    "choices": [
-      "Vitamin A",
-      "Vitamin B12",
-      "Vitamin D",
-      "Vitamin C"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "The kiwifruit is native to which country?",
-    "choices": [
-      "China",
-      "New Zealand",
-      "Japan",
-      "Chile"
-    ],
-    "answerIndex": 0,
-    "note": "Known as the Chinese gooseberry before New Zealand growers renamed it."
-  },
-  {
-    "q": "Hummus's main ingredient is which pulse?",
-    "choices": [
-      "Lentils",
-      "Black beans",
-      "Butter beans",
-      "Chickpeas"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Which country has the highest per-capita consumption of chocolate?",
-    "choices": [
-      "Belgium",
-      "France",
-      "Switzerland",
-      "The United States"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Toad in the hole consists of sausages baked in what?",
-    "choices": [
-      "Bread dough",
-      "Yorkshire pudding batter",
-      "Mashed potato",
-      "Puff pastry"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "Prosecco is a sparkling wine from which country?",
-    "choices": [
-      "France",
-      "Italy",
-      "Spain",
-      "Portugal"
-    ],
-    "answerIndex": 1,
-    "note": "From the Veneto region, mainly around Valdobbiadene."
-  },
-  {
-    "q": "Which is the largest animal known to have ever lived?",
-    "choices": [
-      "The blue whale",
-      "The Argentinosaurus",
-      "The fin whale",
-      "The sperm whale"
-    ],
-    "answerIndex": 0,
-    "note": "Up to 30 metres long and nearly 200 tonnes."
-  },
-  {
-    "q": "A baby kangaroo is called what?",
-    "choices": [
-      "A cub",
-      "A calf",
-      "A kit",
-      "A joey"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Emperor penguins breed during the harsh winter of which continent?",
-    "choices": [
-      "South America",
-      "Africa",
-      "Australia",
-      "Antarctica"
-    ],
-    "answerIndex": 3
-  },
-  {
-    "q": "Which flightless bird is a national symbol of New Zealand?",
-    "choices": [
-      "The kiwi",
-      "The emu",
-      "The cassowary",
-      "The weka"
-    ],
-    "answerIndex": 0,
-    "note": "New Zealanders are themselves nicknamed 'Kiwis'."
-  },
-  {
-    "q": "Which is the largest species of big cat?",
-    "choices": [
-      "The lion",
-      "The tiger",
-      "The jaguar",
-      "The leopard"
-    ],
-    "answerIndex": 1,
-    "note": "The Siberian tiger is the largest living cat."
-  },
-  {
-    "q": "How many strings does a standard violin have?",
-    "choices": [
-      "Four",
-      "Five",
-      "Six",
-      "Seven"
-    ],
-    "answerIndex": 0,
-    "note": "Tuned G, D, A and E."
-  },
-  {
-    "q": "Which is the longest river in the United Kingdom?",
-    "choices": [
-      "The Thames",
-      "The Severn",
-      "The Tay",
-      "The Trent"
-    ],
-    "answerIndex": 1,
-    "note": "About 354 km; the Thames is the longest in England only."
-  },
-  {
-    "q": "Which gas makes up most of the Sun?",
-    "choices": [
-      "Helium",
-      "Oxygen",
-      "Hydrogen",
-      "Neon"
-    ],
-    "answerIndex": 2,
-    "note": "Roughly three-quarters hydrogen by mass."
-  },
-  {
-    "q": "What is the capital of Canada?",
-    "choices": [
-      "Toronto",
-      "Vancouver",
-      "Montreal",
-      "Ottawa"
-    ],
-    "answerIndex": 3,
-    "note": "Chosen in 1857 as a compromise between English- and French-speaking Canada."
-  },
-  {
-    "q": "Which metal is liquid at room temperature?",
-    "choices": [
-      "Mercury",
-      "Lead",
-      "Tin",
-      "Cadmium"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "Which ancient city was buried by the eruption of Vesuvius in AD 79?",
-    "choices": [
-      "Ostia",
-      "Herculaneum",
-      "Pompeii",
-      "Syracuse"
-    ],
-    "answerIndex": 2,
-    "note": "Herculaneum was also buried, but Pompeii is the famous name."
-  },
-  {
-    "q": "Who is credited with inventing the telephone?",
-    "choices": [
-      "Thomas Edison",
-      "Guglielmo Marconi",
-      "Alexander Graham Bell",
-      "Nikola Tesla"
-    ],
-    "answerIndex": 2,
-    "note": "Patented in 1876."
-  },
-  {
-    "q": "Which is the largest island in the Inner Hebrides?",
-    "choices": [
-      "Mull",
-      "Jura",
-      "Islay",
-      "Skye"
-    ],
-    "answerIndex": 3,
-    "note": "Around 1,656 square kilometres."
-  },
-  {
-    "q": "What is the currency of Japan?",
-    "choices": [
-      "The won",
-      "The yuan",
-      "The yen",
-      "The baht"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Which sea creature has three hearts and blue blood?",
-    "choices": [
-      "The octopus",
-      "The shark",
-      "The lobster",
-      "The eel"
-    ],
-    "answerIndex": 0,
-    "note": "Two hearts pump blood to the gills, one to the body."
-  },
-  {
-    "q": "Which Scottish poet is known as 'the Bard of Ayrshire'?",
-    "choices": [
-      "Hugh MacDiarmid",
-      "Robert Burns",
-      "Walter Scott",
-      "Liz Lochhead"
-    ],
-    "answerIndex": 1
-  },
-  {
-    "q": "How many players are on a football (soccer) team on the pitch?",
-    "choices": [
-      "Nine",
-      "Ten",
-      "Eleven",
-      "Twelve"
-    ],
-    "answerIndex": 2
-  },
-  {
-    "q": "Which country is home to the Pyramids of Giza?",
-    "choices": [
-      "Sudan",
-      "Egypt",
-      "Mexico",
-      "Iraq"
-    ],
-    "answerIndex": 1,
-    "note": "Sudan actually has more pyramids, but Egypt's are the grandest."
-  },
-  {
-    "q": "What is the smallest prime number?",
-    "choices": [
-      "0",
-      "1",
-      "2",
-      "3"
-    ],
-    "answerIndex": 2,
-    "note": "The only even prime."
-  },
-  {
-    "q": "Which instrument did Louis Armstrong famously play?",
-    "choices": [
-      "The trumpet",
-      "The piano",
-      "The clarinet",
-      "The trombone"
-    ],
-    "answerIndex": 0
-  },
-  {
-    "q": "In which year did the Chernobyl disaster occur?",
-    "choices": [
-      "1984",
+ {
+  "q": "Which Scottish city is known as the Granite City?",
+  "choices": [
+   "Aberdeen",
+   "Dundee",
+   "Inverness",
+   "Perth"
+  ],
+  "answerIndex": 0,
+  "note": "Famed for its silver-grey granite buildings, especially Union Street and Marischal College."
+ },
+ {
+  "q": "The River Clyde flows through which Scottish city?",
+  "choices": [
+   "Glasgow",
+   "Edinburgh",
+   "Dundee",
+   "Stirling"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Who wrote the novel Trainspotting?",
+  "choices": [
+   "Iain Banks",
+   "Alasdair Gray",
+   "James Kelman",
+   "Irvine Welsh"
+  ],
+  "answerIndex": 3,
+  "note": "Published in 1993 and filmed by Danny Boyle in 1996."
+ },
+ {
+  "q": "Ben Nevis, the highest mountain in the British Isles, stands in which mountain range?",
+  "choices": [
+   "The Cairngorms",
+   "The Northwest Highlands",
+   "The Southern Uplands",
+   "The Grampian Mountains"
+  ],
+  "answerIndex": 3,
+  "note": "It rises to 1,345 metres above Lochaber."
+ },
+ {
+  "q": "Which queen of Scotland was executed at Fotheringhay Castle in 1587?",
+  "choices": [
+   "Mary, Queen of Scots",
+   "Margaret Tudor",
+   "Anne of Denmark",
+   "Mary of Guise"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The Stone of Destiny, used in coronations for centuries at Westminster Abbey, was returned to Scotland in which year?",
+  "choices": [
+   "1976",
+   "1985",
+   "1992",
+   "1996"
+  ],
+  "answerIndex": 3,
+  "note": "It was taken from Scone Abbey by Edward I in 1296."
+ },
+ {
+  "q": "Who is the patron saint of Scotland?",
+  "choices": [
+   "St Columba",
+   "St Ninian",
+   "St Andrew",
+   "St Mungo"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Haggis is traditionally made from a sheep's heart, liver and which other organ?",
+  "choices": [
+   "Kidneys",
+   "Lungs",
+   "Tongue",
+   "Brain"
+  ],
+  "answerIndex": 1,
+  "note": "Mixed with oatmeal, suet and onion, and boiled in a stomach casing."
+ },
+ {
+  "q": "Which Glasgow football club is nicknamed 'the Hoops'?",
+  "choices": [
+   "Celtic",
+   "Rangers",
+   "Partick Thistle",
+   "Clyde"
+  ],
+  "answerIndex": 0,
+  "note": "After the green-and-white hooped shirts adopted in 1903."
+ },
+ {
+  "q": "The Old Firm derby is contested between Celtic and which other club?",
+  "choices": [
+   "Aberdeen",
+   "Hearts",
+   "Rangers",
+   "Hibernian"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which loch is said to contain more water than all the lakes of England and Wales combined?",
+  "choices": [
+   "Loch Ness",
+   "Loch Lomond",
+   "Loch Awe",
+   "Loch Morar"
+  ],
+  "answerIndex": 0,
+  "note": "Its great depth — up to 230 metres — makes it the largest loch by volume."
+ },
+ {
+  "q": "What is the national animal of Scotland?",
+  "choices": [
+   "The lion",
+   "The unicorn",
+   "The stag",
+   "The eagle"
+  ],
+  "answerIndex": 1,
+  "note": "The unicorn has appeared in the Scottish royal arms since the 12th century."
+ },
+ {
+  "q": "Which Scottish inventor gave the first public demonstration of working television in 1926?",
+  "choices": [
+   "Alexander Graham Bell",
+   "Kirkpatrick Macmillan",
+   "John Logie Baird",
+   "James Watt"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Penicillin was discovered by which Scottish scientist?",
+  "choices": [
+   "Joseph Lister",
+   "James Simpson",
+   "Robert Knox",
+   "Alexander Fleming"
+  ],
+  "answerIndex": 3,
+  "note": "Fleming noticed the mould killing bacteria in his London laboratory in 1928."
+ },
+ {
+  "q": "Opened in 1890, which bridge was the first major all-steel bridge in Britain?",
+  "choices": [
+   "The Forth Bridge",
+   "Tay Bridge",
+   "Menai Suspension Bridge",
+   "Tower Bridge"
+  ],
+  "answerIndex": 0,
+  "note": "Its cantilever span was the longest in the world when built."
+ },
+ {
+  "q": "The Edinburgh Festival Fringe is the largest arts festival in the world. In which month is it held?",
+  "choices": [
+   "May",
+   "June",
+   "August",
+   "October"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "The Battle of Culloden in 1746 ended which rising?",
+  "choices": [
+   "The Wars of Independence",
+   "The Killing Time",
+   "The Bishops' Wars",
+   "The Jacobite rising of 1745"
+  ],
+  "answerIndex": 3,
+  "note": "The last pitched battle fought on British soil."
+ },
+ {
+  "q": "The devolved Scottish Parliament reconvened in which year?",
+  "choices": [
+   "1979",
+   "1992",
+   "1997",
+   "1999"
+  ],
+  "answerIndex": 3,
+  "note": "After the 1997 devolution referendum; it adjourned in 1707."
+ },
+ {
+  "q": "Skara Brae, a remarkably preserved Neolithic village, stands on which archipelago?",
+  "choices": [
+   "Orkney",
+   "Shetland",
+   "The Outer Hebrides",
+   "The Inner Hebrides"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The smoky, heavily peated whiskies of Laphroaig and Ardbeg come from which island?",
+  "choices": [
+   "Jura",
+   "Arran",
+   "Mull",
+   "Islay"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Who wrote the poem Auld Lang Syne, sung at Hogmanay?",
+  "choices": [
+   "Walter Scott",
+   "Robert Burns",
+   "Hugh MacDiarmid",
+   "Robert Fergusson"
+  ],
+  "answerIndex": 1,
+  "note": "Burns wrote it down in 1788, partly based on older verses."
+ },
+ {
+  "q": "Which Scottish footballer won the Ballon d'Or in 1964?",
+  "choices": [
+   "Kenny Dalglish",
+   "Graeme Souness",
+   "Denis Law",
+   "Billy Bremner"
+  ],
+  "answerIndex": 2,
+  "note": "Still the only Scot to win it."
+ },
+ {
+  "q": "The Glasgow School of Art building is the masterwork of which architect?",
+  "choices": [
+   "Charles Rennie Mackintosh",
+   "Alexander 'Greek' Thomson",
+   "Robert Adam",
+   "James Gibbs"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which sea lies between Scotland and Norway?",
+  "choices": [
+   "The Irish Sea",
+   "The North Sea",
+   "The Norwegian Sea",
+   "The Celtic Sea"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Robert the Bruce defeated the English army at which battle in 1314?",
+  "choices": [
+   "Falkirk",
+   "Dunbar",
+   "Bannockburn",
+   "Homildon Hill"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which Scottish city hosted the 2014 Commonwealth Games?",
+  "choices": [
+   "Edinburgh",
+   "Dundee",
+   "Aberdeen",
+   "Glasgow"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Which duo from Edinburgh are famous for the song I'm Gonna Be (500 Miles)?",
+  "choices": [
+   "The Proclaimers",
+   "Deacon Blue",
+   "Simple Minds",
+   "Wet Wet Wet"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Edinburgh Castle is built atop the remains of what?",
+  "choices": [
+   "A Roman fort",
+   "A whale fossil",
+   "An extinct volcano",
+   "A medieval cathedral"
+  ],
+  "answerIndex": 2,
+  "note": "Castle Rock is a volcanic plug from around 350 million years ago."
+ },
+ {
+  "q": "Scotland's oldest university, founded in 1413, is in which town?",
+  "choices": [
+   "St Andrews",
+   "Aberdeen",
+   "Glasgow",
+   "Dunfermline"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The patterned woollen cloth traditionally worn as a kilt is called what?",
+  "choices": [
+   "Tweed",
+   "Tartan",
+   "Harris plaid",
+   "Serge"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which country has the longest coastline in the world?",
+  "choices": [
+   "Canada",
+   "Russia",
+   "Australia",
+   "Indonesia"
+  ],
+  "answerIndex": 0,
+  "note": "Over 200,000 kilometres, thanks to its Arctic islands and fjords."
+ },
+ {
+  "q": "Mount Kilimanjaro stands in which country?",
+  "choices": [
+   "Kenya",
+   "Uganda",
+   "Tanzania",
+   "Ethiopia"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which is the largest desert in the world?",
+  "choices": [
+   "The Sahara",
+   "The Gobi",
+   "The Arabian Desert",
+   "The Antarctic Desert"
+  ],
+  "answerIndex": 3,
+  "note": "Deserts are defined by low precipitation, so the icy Antarctic qualifies."
+ },
+ {
+  "q": "The Danube flows through which capital city?",
+  "choices": [
+   "Prague",
+   "Vienna",
+   "Budapest or Vienna",
+   "Warsaw"
+  ],
+  "answerIndex": 2,
+  "note": "It passes through four capitals: Vienna, Bratislava, Budapest and Belgrade."
+ },
+ {
+  "q": "Angkor Wat, the largest religious monument on Earth, is in which country?",
+  "choices": [
+   "Thailand",
+   "Vietnam",
+   "Laos",
+   "Cambodia"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Which country was known as Persia until 1935?",
+  "choices": [
+   "Iran",
+   "Iraq",
+   "Turkey",
+   "Afghanistan"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The majority of the Amazon rainforest lies within which country?",
+  "choices": [
+   "Peru",
+   "Brazil",
+   "Colombia",
+   "Bolivia"
+  ],
+  "answerIndex": 1,
+  "note": "Roughly 60 per cent of it."
+ },
+ {
+  "q": "Which strait separates Europe from Africa at its narrowest point?",
+  "choices": [
+   "The Bosphorus",
+   "The Strait of Hormuz",
+   "The Strait of Gibraltar",
+   "The Strait of Malacca"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Lake Baikal, the deepest lake on Earth, is in which country?",
+  "choices": [
+   "Mongolia",
+   "Kazakhstan",
+   "Canada",
+   "Russia"
+  ],
+  "answerIndex": 3,
+  "note": "Over 1,600 metres deep and around 25 million years old."
+ },
+ {
+  "q": "Which US state is the largest by area?",
+  "choices": [
+   "Alaska",
+   "Texas",
+   "California",
+   "Montana"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The Statue of Liberty was a gift to the United States from which country?",
+  "choices": [
+   "France",
+   "Britain",
+   "Spain",
+   "Italy"
+  ],
+  "answerIndex": 0,
+  "note": "Dedicated in 1886 and designed by Frédéric Auguste Bartholdi."
+ },
+ {
+  "q": "Which US city is nicknamed the Windy City?",
+  "choices": [
+   "Boston",
+   "New York",
+   "Chicago",
+   "Seattle"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Mount Rushmore is located in which state?",
+  "choices": [
+   "Wyoming",
+   "Montana",
+   "Colorado",
+   "South Dakota"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Which US president resigned from office in 1974?",
+  "choices": [
+   "Richard Nixon",
+   "Gerald Ford",
+   "Lyndon Johnson",
+   "Jimmy Carter"
+  ],
+  "answerIndex": 0,
+  "note": "Over the Watergate scandal — the only president ever to resign."
+ },
+ {
+  "q": "The Grand Canyon was carved by which river?",
+  "choices": [
+   "The Missouri",
+   "The Rio Grande",
+   "The Snake",
+   "The Colorado"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Which country donates the giant Christmas tree that stands in Trafalgar Square each year?",
+  "choices": [
+   "Denmark",
+   "Sweden",
+   "Norway",
+   "Finland"
+  ],
+  "answerIndex": 2,
+  "note": "A thank-you for British support during the Second World War, given since 1947."
+ },
+ {
+  "q": "The Acropolis overlooks which city?",
+  "choices": [
+   "Athens",
+   "Rome",
+   "Istanbul",
+   "Cairo"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Machu Picchu, the 15th-century citadel in the clouds, is in which country?",
+  "choices": [
+   "Bolivia",
+   "Peru",
+   "Chile",
+   "Ecuador"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which African country famously resisted colonisation apart from a brief Italian occupation?",
+  "choices": [
+   "Ghana",
+   "Kenya",
+   "Senegal",
+   "Ethiopia"
+  ],
+  "answerIndex": 3,
+  "note": "It defeated Italy at the Battle of Adwa in 1896."
+ },
+ {
+  "q": "The Great Barrier Reef lies off the coast of which country?",
+  "choices": [
+   "New Zealand",
+   "South Africa",
+   "Indonesia",
+   "Australia"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "In which ocean is the Mariana Trench, the deepest known point on Earth?",
+  "choices": [
+   "The Pacific",
+   "The Atlantic",
+   "The Indian",
+   "The Arctic"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "What is the capital of Iceland?",
+  "choices": [
+   "Bergen",
+   "Reykjavik",
+   "Tórshavn",
+   "Akureyri"
+  ],
+  "answerIndex": 1,
+  "note": "The world's northernmost capital of a sovereign state."
+ },
+ {
+  "q": "Which country spans the most time zones?",
+  "choices": [
+   "Russia",
+   "The United States",
+   "France",
+   "China"
+  ],
+  "answerIndex": 2,
+  "note": "Thanks to its overseas territories, France covers 12."
+ },
+ {
+  "q": "Mount Everest sits on the border of Nepal and which country?",
+  "choices": [
+   "India",
+   "Bhutan",
+   "China",
+   "Pakistan"
+  ],
+  "answerIndex": 2,
+  "note": "The northern side lies in Tibet."
+ },
+ {
+  "q": "Which canal links the Mediterranean Sea to the Red Sea?",
+  "choices": [
+   "The Suez Canal",
+   "The Panama Canal",
+   "The Kiel Canal",
+   "The Corinth Canal"
+  ],
+  "answerIndex": 0,
+  "note": "Opened in 1869."
+ },
+ {
+  "q": "The Po, the longest river entirely within its country, flows through which country?",
+  "choices": [
+   "Spain",
+   "Greece",
+   "France",
+   "Italy"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Which is the smallest country in the world by area?",
+  "choices": [
+   "Monaco",
+   "Nauru",
+   "Vatican City",
+   "San Marino"
+  ],
+  "answerIndex": 2,
+  "note": "About 0.44 square kilometres."
+ },
+ {
+  "q": "Cape Town is the legislative capital of which country?",
+  "choices": [
+   "Kenya",
+   "Nigeria",
+   "Australia",
+   "South Africa"
+  ],
+  "answerIndex": 3,
+  "note": "South Africa has three capitals: Cape Town, Pretoria and Bloemfontein."
+ },
+ {
+  "q": "Which country's flag features a green cedar tree?",
+  "choices": [
+   "Lebanon",
+   "Cyprus",
+   "Jordan",
+   "Morocco"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year was the Great Fire of London?",
+  "choices": [
+   "1649",
+   "1666",
+   "1688",
+   "1712"
+  ],
+  "answerIndex": 1,
+  "note": "It followed hard on the heels of the Great Plague of 1665."
+ },
+ {
+  "q": "Who was the first woman to win a Nobel Prize?",
+  "choices": [
+   "Rosalind Franklin",
+   "Ada Lovelace",
+   "Marie Curie",
+   "Lise Meitner"
+  ],
+  "answerIndex": 2,
+  "note": "Physics in 1903, and Chemistry in 1911."
+ },
+ {
+  "q": "The Berlin Wall fell in which year?",
+  "choices": [
+   "1987",
+   "1989",
+   "1990",
+   "1991"
+  ],
+  "answerIndex": 1,
+  "note": "On 9 November 1989, amid the revolutions of that autumn."
+ },
+ {
+  "q": "Which civilisation built Machu Picchu?",
+  "choices": [
+   "The Inca",
+   "The Maya",
+   "The Aztec",
+   "The Olmec"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year did the Battle of Hastings take place?",
+  "choices": [
+   "1042",
+   "1101",
+   "1087",
+   "1066"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Who was British prime minister for most of the Second World War?",
+  "choices": [
+   "Neville Chamberlain",
+   "David Lloyd George",
+   "Stanley Baldwin",
+   "Winston Churchill"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "In which year did the Titanic sink on her maiden voyage?",
+  "choices": [
+   "1907",
+   "1910",
+   "1912",
+   "1915"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which of the Seven Wonders of the Ancient World stood in the harbour of Alexandria?",
+  "choices": [
+   "The Lighthouse of Alexandria",
+   "The Colossus of Rhodes",
+   "The Hanging Gardens",
+   "The Mausoleum at Halicarnassus"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The Rosetta Stone was the key to deciphering which writing system?",
+  "choices": [
+   "Linear B",
+   "Egyptian hieroglyphs",
+   "Cuneiform",
+   "Mayan glyphs"
+  ],
+  "answerIndex": 1,
+  "note": "Champollion cracked it in 1822 using the stone's Greek text."
+ },
+ {
+  "q": "Who was the last emperor of Russia?",
+  "choices": [
+   "Peter III",
+   "Paul I",
+   "Nicholas II",
+   "Alexander III"
+  ],
+  "answerIndex": 2,
+  "note": "Abdicated in 1917; the family was killed at Yekaterinburg the next year."
+ },
+ {
+  "q": "In which year was Magna Carta sealed?",
+  "choices": [
+   "1154",
+   "1199",
+   "1215",
+   "1265"
+  ],
+  "answerIndex": 2,
+  "note": "By King John at Runnymede."
+ },
+ {
+  "q": "The Romans built which wall across northern England?",
+  "choices": [
+   "The Antonine Wall",
+   "Hadrian's Wall",
+   "Offa's Dyke",
+   "The Gask Ridge"
+  ],
+  "answerIndex": 1,
+  "note": "Begun in AD 122; the Antonine Wall was its shorter Scottish counterpart."
+ },
+ {
+  "q": "The French Revolution began in which year?",
+  "choices": [
+   "1789",
+   "1776",
+   "1793",
+   "1799"
+  ],
+  "answerIndex": 0,
+  "note": "With the storming of the Bastille on 14 July."
+ },
+ {
+  "q": "Who was the first person to walk on the Moon?",
+  "choices": [
+   "Buzz Aldrin",
+   "Yuri Gagarin",
+   "Neil Armstrong",
+   "Michael Collins"
+  ],
+  "answerIndex": 2,
+  "note": "On 20 July 1969, during Apollo 11."
+ },
+ {
+  "q": "In which year was the Spanish Armada defeated?",
+  "choices": [
+   "1568",
+   "1642",
+   "1601",
+   "1588"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "In which city did Anne Frank and her family hide during the Second World War?",
+  "choices": [
+   "Rotterdam",
+   "Berlin",
+   "Antwerp",
+   "Amsterdam"
+  ],
+  "answerIndex": 3,
+  "note": "In the Secret Annex above her father's office, from 1942 to 1944."
+ },
+ {
+  "q": "The Bayeux Tapestry depicts which event?",
+  "choices": [
+   "The Crusades",
+   "The Norman conquest of England",
+   "The signing of Magna Carta",
+   "The Peasants' Revolt"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Charles Darwin developed his theory of evolution aboard which ship?",
+  "choices": [
+   "HMS Resolution",
+   "HMS Beagle",
+   "HMS Endeavour",
+   "HMS Bounty"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "The Wars of the Roses were fought between the houses of York and which other house?",
+  "choices": [
+   "Tudor",
+   "Plantagenet",
+   "Lancaster",
+   "Percy"
+  ],
+  "answerIndex": 2,
+  "note": "Ended by Henry VII's victory at Bosworth in 1485."
+ },
+ {
+  "q": "Who was the first President of the United States?",
+  "choices": [
+   "Thomas Jefferson",
+   "Benjamin Franklin",
+   "John Adams",
+   "George Washington"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "The Berlin Conference of 1884–85 regulated the European partition of which continent?",
+  "choices": [
+   "Asia",
+   "Africa",
+   "South America",
+   "Oceania"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "What is the chemical symbol for gold?",
+  "choices": [
+   "Ag",
+   "Go",
+   "Au",
+   "Gd"
+  ],
+  "answerIndex": 2,
+  "note": "From the Latin aurum."
+ },
+ {
+  "q": "How many bones are there in the adult human body?",
+  "choices": [
+   "186",
+   "206",
+   "226",
+   "246"
+  ],
+  "answerIndex": 1,
+  "note": "Babies start with around 270; many fuse as we grow."
+ },
+ {
+  "q": "Which planet is closest to the Sun?",
+  "choices": [
+   "Mercury",
+   "Venus",
+   "Mars",
+   "Earth"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which gas do plants absorb from the atmosphere for photosynthesis?",
+  "choices": [
+   "Oxygen",
+   "Nitrogen",
+   "Hydrogen",
+   "Carbon dioxide"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "In which year did Watson and Crick publish the double-helix structure of DNA?",
+  "choices": [
+   "1938",
+   "1968",
+   "1962",
+   "1953"
+  ],
+  "answerIndex": 3,
+  "note": "Drawing crucially on Rosalind Franklin's X-ray images."
+ },
+ {
+  "q": "Which blood type is known as the universal donor?",
+  "choices": [
+   "AB positive",
+   "A negative",
+   "O negative",
+   "B positive"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "The speed of light is approximately how fast?",
+  "choices": [
+   "300,000 km per second",
+   "300,000 km per hour",
+   "30,000 km per second",
+   "3,000 km per second"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "What is the hardest naturally occurring substance?",
+  "choices": [
+   "Quartz",
+   "Diamond",
+   "Titanium",
+   "Obsidian"
+  ],
+  "answerIndex": 1,
+  "note": "Carbon atoms packed in a tetrahedral lattice."
+ },
+ {
+  "q": "Which element has the atomic number 1?",
+  "choices": [
+   "Helium",
+   "Carbon",
+   "Hydrogen",
+   "Lithium"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Isaac Newton is famed for formulating the law of what?",
+  "choices": [
+   "Electromagnetism",
+   "Relativity",
+   "Thermodynamics",
+   "Universal gravitation"
+  ],
+  "answerIndex": 3,
+  "note": "Published in the Principia of 1687."
+ },
+ {
+  "q": "Which organ produces insulin?",
+  "choices": [
+   "The pancreas",
+   "The liver",
+   "The spleen",
+   "The thyroid"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "What is the most abundant gas in Earth's atmosphere?",
+  "choices": [
+   "Oxygen",
+   "Nitrogen",
+   "Argon",
+   "Carbon dioxide"
+  ],
+  "answerIndex": 1,
+  "note": "About 78 per cent; oxygen is around 21 per cent."
+ },
+ {
+  "q": "What is a group of lions called?",
+  "choices": [
+   "A pride",
+   "A pack",
+   "A herd",
+   "A troop"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which is the fastest land animal over short distances?",
+  "choices": [
+   "The pronghorn",
+   "The lion",
+   "The greyhound",
+   "The cheetah"
+  ],
+  "answerIndex": 3,
+  "note": "Sprint speeds over 100 km/h."
+ },
+ {
+  "q": "In which organelle does photosynthesis take place?",
+  "choices": [
+   "The chloroplast",
+   "The mitochondrion",
+   "The nucleus",
+   "The ribosome"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which scientist developed the theory of general relativity?",
+  "choices": [
+   "Niels Bohr",
+   "Erwin Schrödinger",
+   "Max Planck",
+   "Albert Einstein"
+  ],
+  "answerIndex": 3,
+  "note": "Published in 1915."
+ },
+ {
+  "q": "Who devised the periodic table in its recognisable modern form?",
+  "choices": [
+   "Antoine Lavoisier",
+   "Dmitri Mendeleev",
+   "John Dalton",
+   "Ernest Rutherford"
+  ],
+  "answerIndex": 1,
+  "note": "In 1869 — and he left gaps for elements not yet discovered."
+ },
+ {
+  "q": "What does the pH scale measure?",
+  "choices": [
+   "Temperature",
+   "Density",
+   "Radioactivity",
+   "Acidity and alkalinity"
+  ],
+  "answerIndex": 3,
+  "note": "It runs from 0 to 14, with 7 neutral."
+ },
+ {
+  "q": "Which is the only mammal capable of true flight?",
+  "choices": [
+   "The flying squirrel",
+   "The colugo",
+   "The sugar glider",
+   "The bat"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Which is the largest planet in the Solar System?",
+  "choices": [
+   "Saturn",
+   "Jupiter",
+   "Neptune",
+   "Uranus"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Marie Curie won Nobel Prizes in physics and which other subject?",
+  "choices": [
+   "Chemistry",
+   "Medicine",
+   "Literature",
+   "Peace"
+  ],
+  "answerIndex": 0,
+  "note": "Chemistry in 1911 for the discovery of polonium and radium."
+ },
+ {
+  "q": "Which blood cells fight infection?",
+  "choices": [
+   "Red blood cells",
+   "Platelets",
+   "Plasma cells of the bone marrow",
+   "White blood cells"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "What is the chemical formula for water?",
+  "choices": [
+   "H2O",
+   "HO2",
+   "H2O2",
+   "OH"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The study of fossils is called what?",
+  "choices": [
+   "Archaeology",
+   "Anthropology",
+   "Geology",
+   "Palaeontology"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Which planet is famed for its prominent ring system?",
+  "choices": [
+   "Mars",
+   "Venus",
+   "Saturn",
+   "Mercury"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Who painted the Mona Lisa?",
+  "choices": [
+   "Raphael",
+   "Titian",
+   "Michelangelo",
+   "Leonardo da Vinci"
+  ],
+  "answerIndex": 3,
+  "note": "Painted in the early 1500s and now behind glass in the Louvre."
+ },
+ {
+  "q": "Who wrote the dystopian novel Nineteen Eighty-Four?",
+  "choices": [
+   "George Orwell",
+   "Aldous Huxley",
+   "H. G. Wells",
+   "Ray Bradbury"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which artist painted The Starry Night while staying in an asylum in Saint-Rémy?",
+  "choices": [
+   "Claude Monet",
+   "Vincent van Gogh",
+   "Paul Cézanne",
+   "Edvard Munch"
+  ],
+  "answerIndex": 1,
+  "note": "In 1889, from the view of his window."
+ },
+ {
+  "q": "Who wrote Pride and Prejudice?",
+  "choices": [
+   "Charlotte Brontë",
+   "Elizabeth Gaskell",
+   "Jane Austen",
+   "George Eliot"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Who painted the ceiling of the Sistine Chapel?",
+  "choices": [
+   "Leonardo da Vinci",
+   "Raphael",
+   "Michelangelo",
+   "Botticelli"
+  ],
+  "answerIndex": 2,
+  "note": "Between 1508 and 1512, mostly standing rather than lying down."
+ },
+ {
+  "q": "Who wrote One Hundred Years of Solitude?",
+  "choices": [
+   "Pablo Neruda",
+   "Jorge Luis Borges",
+   "Gabriel García Márquez",
+   "Isabel Allende"
+  ],
+  "answerIndex": 2,
+  "note": "The defining novel of magical realism, published in 1967."
+ },
+ {
+  "q": "In which museum does the Mona Lisa hang?",
+  "choices": [
+   "The Uffizi",
+   "The Louvre",
+   "The Prado",
+   "The Vatican Museums"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "How many sonnets did Shakespeare publish?",
+  "choices": [
+   "112",
+   "126",
+   "180",
+   "154"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Who wrote To Kill a Mockingbird?",
+  "choices": [
+   "Harper Lee",
+   "Toni Morrison",
+   "John Steinbeck",
+   "Truman Capote"
+  ],
+  "answerIndex": 0,
+  "note": "Published in 1960; it won the Pulitzer Prize."
+ },
+ {
+  "q": "Which sculptor created The Thinker?",
+  "choices": [
+   "Auguste Rodin",
+   "Camille Claudel",
+   "Henry Moore",
+   "Alberto Giacometti"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Who wrote the Harry Potter series?",
+  "choices": [
+   "Philip Pullman",
+   "J. R. R. Tolkien",
+   "C. S. Lewis",
+   "J. K. Rowling"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Who wrote Crime and Punishment?",
+  "choices": [
+   "Leo Tolstoy",
+   "Anton Chekhov",
+   "Fyodor Dostoevsky",
+   "Ivan Turgenev"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Who painted Guernica, depicting the bombing of a Basque town?",
+  "choices": [
+   "Salvador Dalí",
+   "Joan Miró",
+   "Pablo Picasso",
+   "Diego Rivera"
+  ],
+  "answerIndex": 2,
+  "note": "In 1937, now in Madrid."
+ },
+ {
+  "q": "Which poet wrote The Waste Land?",
+  "choices": [
+   "W. B. Yeats",
+   "Ezra Pound",
+   "T. S. Eliot",
+   "Wallace Stevens"
+  ],
+  "answerIndex": 2,
+  "note": "Published in 1922."
+ },
+ {
+  "q": "Which artist created The Scream?",
+  "choices": [
+   "Edvard Munch",
+   "Gustav Klimt",
+   "Egon Schiele",
+   "Marc Chagall"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Who wrote Don Quixote?",
+  "choices": [
+   "Lope de Vega",
+   "Miguel de Cervantes",
+   "Federico García Lorca",
+   "Molière"
+  ],
+  "answerIndex": 1,
+  "note": "Published in two parts, 1605 and 1615; often called the first modern novel."
+ },
+ {
+  "q": "Who wrote Wuthering Heights?",
+  "choices": [
+   "Charlotte Brontë",
+   "Anne Brontë",
+   "Emily Brontë",
+   "Elizabeth Gaskell"
+  ],
+  "answerIndex": 2,
+  "note": "Published in 1847 under the name Ellis Bell."
+ },
+ {
+  "q": "Frida Kahlo, famed for her self-portraits, came from which country?",
+  "choices": [
+   "Mexico",
+   "Spain",
+   "Argentina",
+   "Brazil"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Who wrote Great Expectations?",
+  "choices": [
+   "Thomas Hardy",
+   "Charles Dickens",
+   "Anthony Trollope",
+   "Wilkie Collins"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "The Uffizi Gallery stands in which city?",
+  "choices": [
+   "Rome",
+   "Venice",
+   "Milan",
+   "Florence"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "How many players make up a rugby union team on the pitch?",
+  "choices": [
+   "15",
+   "13",
+   "17",
+   "11"
+  ],
+  "answerIndex": 0,
+  "note": "Rugby league fields 13."
+ },
+ {
+  "q": "The Ashes is a famous series in which sport?",
+  "choices": [
+   "Rugby",
+   "Rowing",
+   "Golf",
+   "Cricket"
+  ],
+  "answerIndex": 3,
+  "note": "Contested between England and Australia since 1882."
+ },
+ {
+  "q": "Which country hosted the 2016 Summer Olympic Games?",
+  "choices": [
+   "China",
+   "Brazil",
+   "Japan",
+   "Greece"
+  ],
+  "answerIndex": 1,
+  "note": "Rio de Janeiro, the first Games in South America."
+ },
+ {
+  "q": "In golf, what is a score of one stroke under par on a hole called?",
+  "choices": [
+   "An eagle",
+   "An albatross",
+   "A birdie",
+   "A bogey"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Wimbledon, the oldest tennis tournament in the world, is played on which surface?",
+  "choices": [
+   "Grass",
+   "Clay",
+   "Hard court",
+   "Carpet"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "What is the distance of a marathon, to the nearest kilometre?",
+  "choices": [
+   "32 km",
+   "42 km",
+   "50 km",
+   "60 km"
+  ],
+  "answerIndex": 1,
+  "note": "Exactly 42.195 kilometres, or 26 miles 385 yards."
+ },
+ {
+  "q": "Which footballer has won the most Ballon d'Or awards?",
+  "choices": [
+   "Cristiano Ronaldo",
+   "Johan Cruyff",
+   "Michel Platini",
+   "Lionel Messi"
+  ],
+  "answerIndex": 3,
+  "note": "Messi has won it eight times."
+ },
+ {
+  "q": "The Summer Olympic Games are held how often?",
+  "choices": [
+   "Every two years",
+   "Every three years",
+   "Every four years",
+   "Every five years"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which stadium hosts the FA Cup final?",
+  "choices": [
+   "Wembley",
+   "Old Trafford",
+   "The Etihad",
+   "Twickenham"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In tennis, what word describes a score of zero?",
+  "choices": [
+   "Nil",
+   "Love",
+   "Duck",
+   "Blank"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which country won the first football World Cup in 1930?",
+  "choices": [
+   "Brazil",
+   "Italy",
+   "Uruguay",
+   "Argentina"
+  ],
+  "answerIndex": 2,
+  "note": "They beat Argentina 4–2 in Montevideo, on home soil."
+ },
+ {
+  "q": "The World Snooker Championship is traditionally played at which venue?",
+  "choices": [
+   "The Crucible Theatre, Sheffield",
+   "The Alexandra Palace, London",
+   "The Barbican, York",
+   "The Empire, Leicester Square"
+  ],
+  "answerIndex": 0,
+  "note": "It has been held there since 1977."
+ },
+ {
+  "q": "How many rings appear on the Olympic flag?",
+  "choices": [
+   "Four",
+   "Five",
+   "Six",
+   "Seven"
+  ],
+  "answerIndex": 1,
+  "note": "Representing the five inhabited continents."
+ },
+ {
+  "q": "Lewis Hamilton is a multiple world champion in which sport?",
+  "choices": [
+   "MotoGP",
+   "IndyCar",
+   "Rallying",
+   "Formula 1"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "The Tour de France traditionally finishes on which street?",
+  "choices": [
+   "The Champs-Élysées, Paris",
+   "Oxford Street, London",
+   "La Rambla, Barcelona",
+   "Unter den Linden, Berlin"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In darts, what is the maximum score possible with three darts?",
+  "choices": [
+   "150",
+   "160",
+   "170",
+   "180"
+  ],
+  "answerIndex": 3,
+  "note": "Three treble twenties — 'one hundred and eighty!'"
+ },
+ {
+  "q": "Which film features the line 'I'll be back'?",
+  "choices": [
+   "RoboCop",
+   "The Terminator",
+   "Predator",
+   "Die Hard"
+  ],
+  "answerIndex": 1,
+  "note": "Delivered by Arnold Schwarzenegger in 1984."
+ },
+ {
+  "q": "Who directed Jaws?",
+  "choices": [
+   "George Lucas",
+   "Steven Spielberg",
+   "Ridley Scott",
+   "Martin Scorsese"
+  ],
+  "answerIndex": 1,
+  "note": "The 1975 film that invented the summer blockbuster."
+ },
+ {
+  "q": "Which band released the album Abbey Road?",
+  "choices": [
+   "The Rolling Stones",
+   "The Kinks",
+   "The Beatles",
+   "The Who"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Humphrey Bogart starred opposite which actress in Casablanca?",
+  "choices": [
+   "Greta Garbo",
+   "Bette Davis",
+   "Katharine Hepburn",
+   "Ingrid Bergman"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "The Oscars are officially known as what?",
+  "choices": [
+   "The Academy Awards",
+   "The Golden Globes",
+   "The Palme d'Or",
+   "The BAFTAs"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Who composed the Moonlight Sonata?",
+  "choices": [
+   "Beethoven",
+   "Mozart",
+   "Chopin",
+   "Haydn"
+  ],
+  "answerIndex": 0,
+  "note": "Piano Sonata No. 14, published in 1802."
+ },
+ {
+  "q": "Freddie Mercury was the lead singer of which band?",
+  "choices": [
+   "Queen",
+   "Led Zeppelin",
+   "Pink Floyd",
+   "The Who"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which 1937 film is generally regarded as the first full-length animated feature?",
+  "choices": [
+   "Fantasia",
+   "Pinocchio",
+   "Snow White and the Seven Dwarfs",
+   "Bambi"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which actor played James Bond in Skyfall?",
+  "choices": [
+   "Pierce Brosnan",
+   "Timothy Dalton",
+   "Roger Moore",
+   "Daniel Craig"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "In which city was Mozart born?",
+  "choices": [
+   "Vienna",
+   "Prague",
+   "Salzburg",
+   "Bonn"
+  ],
+  "answerIndex": 2,
+  "note": "In 1756, then part of the Archbishopric of Salzburg."
+ },
+ {
+  "q": "Which film features the character Jack Dawson?",
+  "choices": [
+   "The Notebook",
+   "Casablanca",
+   "Titanic",
+   "Pearl Harbor"
+  ],
+  "answerIndex": 2,
+  "note": "Played by Leonardo DiCaprio opposite Kate Winslet's Rose."
+ },
+ {
+  "q": "Bohemian Rhapsody appears on which Queen album?",
+  "choices": [
+   "Sheer Heart Attack",
+   "A Night at the Opera",
+   "News of the World",
+   "The Game"
+  ],
+  "answerIndex": 1,
+  "note": "Released in 1975."
+ },
+ {
+  "q": "In which Hitchcock film does the sinister Bates Motel appear?",
+  "choices": [
+   "Vertigo",
+   "Rear Window",
+   "Psycho",
+   "North by Northwest"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Who played Hermione Granger in the Harry Potter films?",
+  "choices": [
+   "Dakota Blue Richards",
+   "Emma Watson",
+   "Karen Gillan",
+   "Saoirse Ronan"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Who composed the ballet Swan Lake?",
+  "choices": [
+   "Tchaikovsky",
+   "Stravinsky",
+   "Prokofiev",
+   "Debussy"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "The Cannes Film Festival is held in which country?",
+  "choices": [
+   "Italy",
+   "Spain",
+   "Monaco",
+   "France"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Paella originated in which country?",
+  "choices": [
+   "Portugal",
+   "Spain",
+   "Italy",
+   "Mexico"
+  ],
+  "answerIndex": 1,
+  "note": "From the Valencia region; the name may come from the pan it is cooked in."
+ },
+ {
+  "q": "Ceviche, fish 'cooked' in citrus juice, originated in which country?",
+  "choices": [
+   "Mexico",
+   "Peru",
+   "Brazil",
+   "Thailand"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which nut is the basis of marzipan?",
+  "choices": [
+   "Walnut",
+   "Cashew",
+   "Hazelnut",
+   "Almond"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Saffron, the world's most expensive spice, comes from which flower?",
+  "choices": [
+   "The rose",
+   "The lavender",
+   "The orchid",
+   "The crocus"
+  ],
+  "answerIndex": 3,
+  "note": "The stigmas are picked by hand — hence the price."
+ },
+ {
+  "q": "Guacamole's principal ingredient is which fruit?",
+  "choices": [
+   "The lime",
+   "The avocado",
+   "The tomato",
+   "The plantain"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Which cheese tops a traditional Margherita pizza?",
+  "choices": [
+   "Ricotta",
+   "Mozzarella",
+   "Fontina",
+   "Gorgonzola"
+  ],
+  "answerIndex": 1,
+  "note": "Created in 1889 to honour Queen Margherita, its colours echo the Italian flag."
+ },
+ {
+  "q": "On which date is haggis traditionally eaten, in honour of Robert Burns?",
+  "choices": [
+   "1 January",
+   "14 February",
+   "25 January",
+   "31 December"
+  ],
+  "answerIndex": 2,
+  "note": "Burns Night marks the poet's birthday."
+ },
+ {
+  "q": "Which vitamin is found in abundance in citrus fruits?",
+  "choices": [
+   "Vitamin A",
+   "Vitamin B12",
+   "Vitamin D",
+   "Vitamin C"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "The kiwifruit is native to which country?",
+  "choices": [
+   "China",
+   "New Zealand",
+   "Japan",
+   "Chile"
+  ],
+  "answerIndex": 0,
+  "note": "Known as the Chinese gooseberry before New Zealand growers renamed it."
+ },
+ {
+  "q": "Hummus's main ingredient is which pulse?",
+  "choices": [
+   "Lentils",
+   "Black beans",
+   "Butter beans",
+   "Chickpeas"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Which country has the highest per-capita consumption of chocolate?",
+  "choices": [
+   "Belgium",
+   "France",
+   "Switzerland",
+   "The United States"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Toad in the hole consists of sausages baked in what?",
+  "choices": [
+   "Bread dough",
+   "Yorkshire pudding batter",
+   "Mashed potato",
+   "Puff pastry"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "Prosecco is a sparkling wine from which country?",
+  "choices": [
+   "France",
+   "Italy",
+   "Spain",
+   "Portugal"
+  ],
+  "answerIndex": 1,
+  "note": "From the Veneto region, mainly around Valdobbiadene."
+ },
+ {
+  "q": "Which is the largest animal known to have ever lived?",
+  "choices": [
+   "The blue whale",
+   "The Argentinosaurus",
+   "The fin whale",
+   "The sperm whale"
+  ],
+  "answerIndex": 0,
+  "note": "Up to 30 metres long and nearly 200 tonnes."
+ },
+ {
+  "q": "A baby kangaroo is called what?",
+  "choices": [
+   "A cub",
+   "A calf",
+   "A kit",
+   "A joey"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Emperor penguins breed during the harsh winter of which continent?",
+  "choices": [
+   "South America",
+   "Africa",
+   "Australia",
+   "Antarctica"
+  ],
+  "answerIndex": 3
+ },
+ {
+  "q": "Which flightless bird is a national symbol of New Zealand?",
+  "choices": [
+   "The kiwi",
+   "The emu",
+   "The cassowary",
+   "The weka"
+  ],
+  "answerIndex": 0,
+  "note": "New Zealanders are themselves nicknamed 'Kiwis'."
+ },
+ {
+  "q": "Which is the largest species of big cat?",
+  "choices": [
+   "The lion",
+   "The tiger",
+   "The jaguar",
+   "The leopard"
+  ],
+  "answerIndex": 1,
+  "note": "The Siberian tiger is the largest living cat."
+ },
+ {
+  "q": "How many strings does a standard violin have?",
+  "choices": [
+   "Four",
+   "Five",
+   "Six",
+   "Seven"
+  ],
+  "answerIndex": 0,
+  "note": "Tuned G, D, A and E."
+ },
+ {
+  "q": "Which is the longest river in the United Kingdom?",
+  "choices": [
+   "The Thames",
+   "The Severn",
+   "The Tay",
+   "The Trent"
+  ],
+  "answerIndex": 1,
+  "note": "About 354 km; the Thames is the longest in England only."
+ },
+ {
+  "q": "Which gas makes up most of the Sun?",
+  "choices": [
+   "Helium",
+   "Oxygen",
+   "Hydrogen",
+   "Neon"
+  ],
+  "answerIndex": 2,
+  "note": "Roughly three-quarters hydrogen by mass."
+ },
+ {
+  "q": "What is the capital of Canada?",
+  "choices": [
+   "Toronto",
+   "Vancouver",
+   "Montreal",
+   "Ottawa"
+  ],
+  "answerIndex": 3,
+  "note": "Chosen in 1857 as a compromise between English- and French-speaking Canada."
+ },
+ {
+  "q": "Which metal is liquid at room temperature?",
+  "choices": [
+   "Mercury",
+   "Lead",
+   "Tin",
+   "Cadmium"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which ancient city was buried by the eruption of Vesuvius in AD 79?",
+  "choices": [
+   "Ostia",
+   "Herculaneum",
+   "Pompeii",
+   "Syracuse"
+  ],
+  "answerIndex": 2,
+  "note": "Herculaneum was also buried, but Pompeii is the famous name."
+ },
+ {
+  "q": "Who is credited with inventing the telephone?",
+  "choices": [
+   "Thomas Edison",
+   "Guglielmo Marconi",
+   "Alexander Graham Bell",
+   "Nikola Tesla"
+  ],
+  "answerIndex": 2,
+  "note": "Patented in 1876."
+ },
+ {
+  "q": "Which is the largest island in the Inner Hebrides?",
+  "choices": [
+   "Mull",
+   "Jura",
+   "Islay",
+   "Skye"
+  ],
+  "answerIndex": 3,
+  "note": "Around 1,656 square kilometres."
+ },
+ {
+  "q": "What is the currency of Japan?",
+  "choices": [
+   "The won",
+   "The yuan",
+   "The yen",
+   "The baht"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which sea creature has three hearts and blue blood?",
+  "choices": [
+   "The octopus",
+   "The shark",
+   "The lobster",
+   "The eel"
+  ],
+  "answerIndex": 0,
+  "note": "Two hearts pump blood to the gills, one to the body."
+ },
+ {
+  "q": "Which Scottish poet is known as 'the Bard of Ayrshire'?",
+  "choices": [
+   "Hugh MacDiarmid",
+   "Robert Burns",
+   "Walter Scott",
+   "Liz Lochhead"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "How many players are on a football (soccer) team on the pitch?",
+  "choices": [
+   "Nine",
+   "Ten",
+   "Eleven",
+   "Twelve"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which country is home to the Pyramids of Giza?",
+  "choices": [
+   "Sudan",
+   "Egypt",
+   "Mexico",
+   "Iraq"
+  ],
+  "answerIndex": 1,
+  "note": "Sudan actually has more pyramids, but Egypt's are the grandest."
+ },
+ {
+  "q": "What is the smallest prime number?",
+  "choices": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "answerIndex": 2,
+  "note": "The only even prime."
+ },
+ {
+  "q": "Which instrument did Louis Armstrong famously play?",
+  "choices": [
+   "The trumpet",
+   "The piano",
+   "The clarinet",
+   "The trombone"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "In which year did the Chernobyl disaster occur?",
+  "choices": [
+   "1984",
+   "1990",
+   "1988",
+   "1986"
+  ],
+  "answerIndex": 3,
+  "note": "26 April 1986, in Soviet Ukraine."
+ },
+ {
+  "q": "What is the largest bone in the human body?",
+  "choices": [
+   "The femur",
+   "The tibia",
+   "The humerus",
+   "The pelvis"
+  ],
+  "answerIndex": 0,
+  "note": "The thigh bone."
+ },
+ {
+  "q": "Which artist cut off part of his own ear in 1888?",
+  "choices": [
+   "Paul Gauguin",
+   "Vincent van Gogh",
+   "Henri de Toulouse-Lautrec",
+   "Paul Signac"
+  ],
+  "answerIndex": 1,
+  "note": "In Arles, after a quarrel with Gauguin."
+ },
+ {
+  "q": "Which author created the detective Sherlock Holmes?",
+  "choices": [
+   "Agatha Christie",
+   "Arthur Conan Doyle",
+   "Dorothy L. Sayers",
+   "Wilkie Collins"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "The Rubik's Cube was invented in which country?",
+  "choices": [
+   "Japan",
+   "Poland",
+   "Czechoslovakia",
+   "Hungary"
+  ],
+  "answerIndex": 3,
+  "note": "By Ernő Rubik in 1974."
+ },
+ {
+  "q": "Which is the world's largest coral reef system?",
+  "choices": [
+   "The Belize Barrier Reef",
+   "The Great Barrier Reef",
+   "The Red Sea reef system",
+   "The Maldivian reefs"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "What colour is a polar bear's fur?",
+  "choices": [
+   "White",
+   "Cream",
+   "Black",
+   "Grey"
+  ],
+  "answerIndex": 2,
+  "note": "The hairs are hollow and translucent; the skin underneath is black."
+ },
+ {
+  "q": "Which sport is played at Twickenham Stadium?",
+  "choices": [
+   "Football",
+   "Cricket",
+   "Rugby union",
+   "Tennis"
+  ],
+  "answerIndex": 2,
+  "note": "The home of English rugby."
+ },
+ {
+  "q": "Which city was the capital of the Byzantine Empire?",
+  "choices": [
+   "Athens",
+   "Rome",
+   "Constantinople",
+   "Alexandria"
+  ],
+  "answerIndex": 2,
+  "note": "Modern Istanbul, founded as Byzantium and renamed Nova Roma by Constantine."
+ },
+ {
+  "q": "How many degrees are in a full circle?",
+  "choices": [
+   "180",
+   "270",
+   "360",
+   "400"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Which writer created the character Miss Marple?",
+  "choices": [
+   "Ngaio Marsh",
+   "Agatha Christie",
+   "Margery Allingham",
+   "Ruth Rendell"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "What is the name of the prehistoric monument on Salisbury Plain?",
+  "choices": [
+   "Avebury",
+   "Newgrange",
+   "Callanish",
+   "Stonehenge"
+  ],
+  "answerIndex": 3,
+  "note": "Built in stages from around 3000 BC."
+ },
+ {
+  "q": "Which planet is known as the Red Planet?",
+  "choices": [
+   "Venus",
+   "Jupiter",
+   "Mars",
+   "Mercury"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "Who wrote Lord of the Flies?",
+  "choices": [
+   "William Golding",
+   "Aldous Huxley",
+   "John Wyndham",
+   "Anthony Burgess"
+  ],
+  "answerIndex": 0
+ },
+ {
+  "q": "Which Argentine scored the infamous 'Hand of God' goal against England in 1986?",
+  "choices": [
+   "Diego Maradona",
+   "Gabriel Batistuta",
+   "Javier Zanetti",
+   "Claudio Caniggia"
+  ],
+  "answerIndex": 0,
+  "note": "In the World Cup quarter-final, minutes before his Goal of the Century."
+ },
+ {
+  "q": "Which is the tallest animal in the world?",
+  "choices": [
+   "The elephant",
+   "The giraffe",
+   "The ostrich",
+   "The camel"
+  ],
+  "answerIndex": 1,
+  "note": "Adults reach up to 5.5 metres."
+ },
+ {
+  "q": "Which sea lies between Jordan, Israel and Egypt — and is the saltiest water body swimmable by humans?",
+  "choices": [
+   "The Red Sea",
+   "The Dead Sea",
+   "The Caspian Sea",
+   "The Aral Sea"
+  ],
+  "answerIndex": 1,
+  "note": "Around ten times saltier than the ocean."
+ },
+ {
+  "q": "Which British monarch reigned for 63 years and 7 months in the 19th century?",
+  "choices": [
+   "Queen Anne",
+   "Queen Victoria",
+   "Queen Elizabeth I",
+   "Queen Charlotte"
+  ],
+  "answerIndex": 1,
+  "note": "From 1837 to 1901."
+ },
+ {
+  "q": "In which country would you find the fjord Geirangerfjord?",
+  "choices": [
+   "Iceland",
+   "Sweden",
+   "Norway",
+   "Denmark"
+  ],
+  "answerIndex": 2
+ },
+ {
+  "q": "What does a seismograph measure?",
+  "choices": [
+   "Wind speed",
+   "Earthquakes",
+   "Tides",
+   "Air pressure"
+  ],
+  "answerIndex": 1
+ },
+ {
+  "q": "What is the name of the pig in Charlotte's Web?",
+  "choices": [
+   "Wilbur",
+   "Babe",
+   "Napoleon",
+   "Snowball"
+  ],
+  "answerIndex": 0,
+  "note": "E. B. White's 1952 classic."
+ },
+ {
+  "q": "Which two colours make up the flag of Scotland?",
+  "choices": [
+   "Red and white",
+   "Blue and white",
+   "Blue and gold",
+   "Green and white"
+  ],
+  "answerIndex": 1,
+  "note": "The saltire of St Andrew on a blue field."
+ },
+ {
+  "q": "Which unit of electrical resistance is named after a Bavarian physicist?",
+  "choices": [
+   "The volt",
+   "The ohm",
+   "The watt",
+   "The ampere"
+  ],
+  "answerIndex": 1,
+  "note": "After Georg Ohm; the watt is named after the Scot James Watt."
+ },
+ {
+  "q": "Which long-distance footpath runs 96 miles from Milngavie to Fort William?",
+  "choices": [
+   "The Pennine Way",
+   "The West Highland Way",
+   "The Speyside Way",
+   "The Great Glen Way"
+  ],
+  "answerIndex": 1,
+  "note": "Scotland's first official long-distance route, opened in 1980."
+ }
+]
