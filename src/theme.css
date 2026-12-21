@@ -159,10 +159,9 @@ button { font-family: var(--font-ui); cursor: pointer; }
   .masthead-row { position: relative; gap: 6px; }
   .masthead .masthead-spacer { width: 10px; }
   .masthead .back-link { position: absolute; right: 6px; bottom: 6px; font-size: 11px; }
-  /* Asymmetric padding nudges the logo right, freeing left room so callout
-     text fits; the date shifts with it to stay centred under the logo. */
-  .logo-img-box { width: min(360px, 100%); padding: 0 2px 0 58px; }
-  .masthead .dateline { margin-left: 56px; }
+  /* Symmetric padding keeps the logo perfectly centred. At 196px content
+     width an 80px callout still fits on-screen to its left (360px geometry). */
+  .logo-img-box { width: min(360px, 100%); padding: 0 58px; }
   .meow-bubble { top: 36%; transform: translateY(-50%); right: -56px; width: 80px; font-size: 9px; padding: 3px 5px 4px; border-radius: 7px; }
   .meow-bubble.len-m { font-size: 8.5px; }
   .meow-bubble.len-l { font-size: 8px; }
