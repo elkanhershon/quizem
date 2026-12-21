@@ -12,7 +12,7 @@ export function GameIcon({ id, size = 30 }: { id: GameId; size?: number }) {
       width={size}
       height={size}
       draggable={false}
-      style={{ display: 'block', width: size, height: size }}
+      style={{ display: 'block', width: size, height: size, objectFit: 'contain' }}
     />
   );
 }

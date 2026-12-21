@@ -53,6 +53,7 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
               <span className={'meow-bubble' + lenClass + (showBubble ? '' : ' meow-hidden')}>{quote}</span>
             </span>
             <span className="logo-img-box">
+              <span className="logo-img-inner">
               <img
                 className="masthead-img"
                 src={HEADER_IMAGE}
@@ -72,6 +73,7 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
                   }}
                 />
               ))}
+              </span>
             </span>
           </div>
           {dateLine && <p className="dateline">{dateLine}</p>}

@@ -90,9 +90,12 @@ button { font-family: var(--font-ui); cursor: pointer; }
 }
 .masthead .back-link:hover { border-bottom-color: var(--burgundy); }
 .masthead .wordmark { text-align: center; flex: 1; min-width: 0; }
-.logo-cat-wrap { position: relative; display: flex; justify-content: center; align-items: flex-start; gap: 8px; }
-.logo-bubble-slot { position: relative; flex: none; width: 112px; height: 0; }
-.logo-img-box { position: relative; display: block; width: min(420px, calc(100% - 120px)); line-height: 0; }
+.logo-cat-wrap { position: relative; display: flex; justify-content: center; align-items: stretch; }
+.logo-bubble-slot { position: relative; flex: none; width: 0; align-self: stretch; }
+/* Symmetric horizontal padding keeps the visible logo (cat + wordmark +
+   slogan) truly centred while leaving room on the left for the callout. */
+.logo-img-box { position: relative; display: block; width: min(600px, 100%); padding: 0 72px; }
+.logo-img-inner { position: relative; display: block; line-height: 0; }
 .masthead-img { display: block; width: 100%; height: auto; }
 .eyelid {
   position: absolute;
@@ -106,16 +109,16 @@ button { font-family: var(--font-ui); cursor: pointer; }
   0%, 91%, 98%, 100% { transform: translate(-50%, -50%) scaleY(0); }
   93%, 95.5% { transform: translate(-50%, -50%) scaleY(1); }
 }
-/* Small callout perched to the LEFT of the cat, at mouth height, tail
-   pointing right at him. Swaps quotes via opacity transition (no remount). */
+/* Callout perched in the banner's left padding at the cat's mouth height,
+   tail pointing right at his mouth. Quotes swap via opacity transition. */
 .meow-bubble {
   position: absolute;
-  top: 30px;
-  right: 8px;
+  top: 24%;
+  right: -64px;
   width: 112px;
   background: rgba(255, 255, 255, 0.97);
   border: 2px solid #000;
-  border-radius: 12px;
+  border-radius: 8px;
   padding: 4px 8px 6px;
   font-family: var(--font-display);
   font-weight: 900;
@@ -134,24 +137,28 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .meow-bubble::after {
   content: '';
   position: absolute;
-  right: -6px;
-  top: 12px;
-  width: 9px;
-  height: 9px;
+  right: -7px;
+  top: 40%;
+  width: 12px;
+  height: 12px;
   background: #fff;
   border-right: 2px solid #000;
   border-bottom: 2px solid #000;
   transform: rotate(-45deg);
 }
-/* Phones + tablets: even smaller callout, same perch left of the cat */
+/* Phones + tablets: tighter chrome (back-link floats so the wordmark stays
+   centred), smaller callout, same perch in the banner's left padding. */
 @media (max-width: 860px) {
-  .masthead .masthead-spacer { width: 44px; }
-  .logo-bubble-slot { width: 96px; }
-  .logo-img-box { width: min(300px, calc(100% - 104px)); }
-  .meow-bubble { top: 12px; right: 6px; width: 96px; font-size: 12px; padding: 3px 6px 5px; }
-  .meow-bubble.len-m { font-size: 11px; }
-  .meow-bubble.len-l { font-size: 10px; }
-  .meow-bubble.len-xl { font-size: 9px; }
+  .masthead { padding: 10px 8px 0; }
+  .masthead-row { position: relative; gap: 6px; }
+  .masthead .masthead-spacer { width: 10px; }
+  .masthead .back-link { position: absolute; left: 8px; bottom: 8px; }
+  .logo-img-box { width: min(360px, 100%); padding: 0 44px; }
+  .meow-bubble { top: 16%; right: -38px; width: 64px; font-size: 10px; padding: 3px 5px 4px; border-radius: 7px; }
+  .meow-bubble.len-m { font-size: 9.5px; }
+  .meow-bubble.len-l { font-size: 9px; }
+  .meow-bubble.len-xl { font-size: 8.5px; }
+  .meow-bubble::after { width: 10px; height: 10px; right: -6px; }
 }
 .masthead .dateline {
   font-family: var(--font-reading);
@@ -391,6 +398,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 }
 .archive-row .score { font-family: var(--font-display); font-weight: 800; font-size: 17px; color: var(--ink); }
 .stat-chips { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+
 .stat-chip { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 12px 16px; text-align: center; flex: 1; min-width: 90px; box-shadow: var(--shadow); }
 .stat-chip .num { font-family: var(--font-display); font-size: 24px; font-weight: 800; color: var(--ink); }
 .stat-chip .lbl { font-family: var(--font-ui); font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); margin-top: 3px; }
@@ -398,7 +406,6 @@ button { font-family: var(--font-ui); cursor: pointer; }
 /* ---- wall / connections ---- */
 .wall-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px; }
 .wall-tile {
-
   aspect-ratio: 1.4;
   background: #f0efeC;
   color: var(--ink);
