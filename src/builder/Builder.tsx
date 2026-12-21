@@ -3,7 +3,7 @@ import type { GameId } from '../types';
 import { Masthead } from '../components/Chrome';
 import { GAMES } from '../games/registry';
 import { REPO_OWNER, REPO_NAME, REPO_BRANCH } from '../lib/content';
-
+import { getToken, saveToken, publishFile } from '../lib/github';
 /* ---------- small form helpers ---------- */
 
 function Field({ label, value, onChange, placeholder, hint }: {
@@ -30,7 +30,60 @@ function Card({ title, onRemove, children }: { title: string; onRemove?: () => v
   );
 }
 
+const localDateKey = () => {
+  const d = new Date();
+  return `-` + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+};
+
 const splitList = (s: string) => s.split(',').map((x) => x.trim()).filter(Boolean);
+
+// Stable keys for repeater cards so removing a card never reuses another card's input state.
+let keyCounter = 0;
+const withKey = <T extends object>(o: T): T & { _key: string } => ({ ...o, _key: `k${++keyCounter}` });
+const stripKeys = (v: any): any => {
+  if (Array.isArray(v)) return v.map(stripKeys);
+  if (v && typeof v === 'object') {
+    return Object.fromEntries(
+      Object.entries(v).filter(([k]) => k !== '_key').map(([k, val]) => [k, stripKeys(val)])
+    );
+  }
+  return v;
+};
+
+// Raw-text input for comma-separated lists (keeps commas while typing).
+function CellListInput({ values, onChange }: { values: string[]; onChange: (v: string[]) => void }) {
+  const [text, setText] = useState(values.join(', '));
+  return (
+    <input
+      type="text"
+      value={text}
+      placeholder="Film title(s), comma-separated"
+      onChange={(e) => { setText(e.target.value); onChange(splitList(e.target.value)); }}
+      onBlur={() => setText(splitList(text).join(', '))}
+    />
+  );
+}
+
+// Comma-separated field that keeps raw text while typing (splitting on every
+// keystroke would eat the comma the user is trying to type).
+function ListField({ label, values, onChange, placeholder, hint }: {
+  label: string; values: string[]; onChange: (v: string[]) => void; placeholder?: string; hint?: string;
+}) {
+  const [text, setText] = useState(values.join(', '));
+  return (
+    <div style={{ marginBottom: 10 }}>
+      <label>{label}</label>
+      <input
+        type="text"
+        value={text}
+        placeholder={placeholder}
+        onChange={(e) => { setText(e.target.value); onChange(splitList(e.target.value)); }}
+        onBlur={() => setText(splitList(text).join(', '))}
+      />
+      {hint && <p className="hint">{hint}</p>}
+    </div>
+  );
+}
 
 /* ---------- per-game editors ---------- */
 
@@ -45,7 +98,7 @@ function ChoiceQuestionsEditor({ data, setData, allowTyped }: EditorProps & { al
   };
   const add = () => setData({
     ...data,
-    questions: [...qs, { q: '', choices: ['', '', '', ''], answerIndex: 0 }]
+    questions: [...qs, withKey({ q: '', choices: ['', '', '', ''], answerIndex: 0 })]
   });
   const setType = (i: number, typed: boolean) => {
     const next = [...qs];
@@ -57,7 +110,7 @@ function ChoiceQuestionsEditor({ data, setData, allowTyped }: EditorProps & { al
   return (
     <div>
       {qs.map((q: any, i: number) => (
-        <Card key={i} title={`Question ${i + 1}`} onRemove={() => setData({ ...data, questions: qs.filter((_: any, j: number) => j !== i) })}>
+        <Card key={q._key || i} title={`Question ${i + 1}`} onRemove={() => setData({ ...data, questions: qs.filter((_: any, j: number) => j !== i) })}>
           {allowTyped && (
             <div style={{ marginBottom: 10 }}>
               <label>Answer type</label>
@@ -96,7 +149,7 @@ function ChoiceQuestionsEditor({ data, setData, allowTyped }: EditorProps & { al
           ) : (
             <div>
               <Field label="Answer" value={q.answer || ''} onChange={(v) => update(i, { answer: v })} />
-              <Field label="Also accept (comma-separated)" value={(q.accept || []).join(', ')} onChange={(v) => update(i, { accept: splitList(v) })} />
+              <ListField label="Also accept (comma-separated)" values={q.accept || []} onChange={(v) => update(i, { accept: v })} />
             </div>
           )}
           <Field label="Note shown after answering (optional)" value={q.note || ''} onChange={(v) => update(i, { note: v })} />
@@ -166,17 +219,17 @@ function VerseEditor({ data, setData }: EditorProps) {
   return (
     <div>
       {ps.map((p: any, i: number) => (
-        <Card key={i} title={`Passage ${i + 1}`} onRemove={() => setData({ ...data, passages: ps.filter((_: any, j: number) => j !== i) })}>
+        <Card key={p._key || i} title={`Passage ${i + 1}`} onRemove={() => setData({ ...data, passages: ps.filter((_: any, j: number) => j !== i) })}>
           <Field label="Passage – use ____ where the missing word goes" value={p.passage} onChange={(v) => update(i, { passage: v })}
             placeholder="Shall I compare thee to a ____ day?" />
           <Field label="Missing word(s)" value={p.answer} onChange={(v) => update(i, { answer: v })} />
-          <Field label="Also accept (comma-separated)" value={(p.accept || []).join(', ')} onChange={(v) => update(i, { accept: splitList(v) })} />
+          <ListField label="Also accept (comma-separated)" values={p.accept || []} onChange={(v) => update(i, { accept: v })} />
           <Field label="Poet" value={p.poet} onChange={(v) => update(i, { poet: v })} />
-          <Field label="Poet – also accept (comma-separated)" value={(p.poetAccept || []).join(', ')} onChange={(v) => update(i, { poetAccept: splitList(v) })} />
+          <ListField label="Poet – also accept (comma-separated)" values={p.poetAccept || []} onChange={(v) => update(i, { poetAccept: v })} />
           <Field label="Work (optional)" value={p.work || ''} onChange={(v) => update(i, { work: v })} />
         </Card>
       ))}
-      <button className="mini-btn" onClick={() => setData({ ...data, passages: [...ps, { passage: '', answer: '', accept: [], poet: '', poetAccept: [] }] })}>+ Add passage</button>
+      <button className="mini-btn" onClick={() => setData({ ...data, passages: [...ps, withKey({ passage: '', answer: '', accept: [], poet: '', poetAccept: [] })] })}>+ Add passage</button>
     </div>
   );
 }
@@ -192,7 +245,7 @@ function CastEditor({ data, setData }: EditorProps) {
     <div>
       <p className="hint">One film per card – the player names ONE actor from it. List the film's principal cast (comma-separated); any of them is accepted. Five films make a full daily puzzle.</p>
       {films.map((f: any, i: number) => (
-        <Card key={i} title={`Film ${i + 1}`} onRemove={() => setData({ ...data, films: films.filter((_: any, j: number) => j !== i) })}>
+        <Card key={f._key || i} title={`Film ${i + 1}`} onRemove={() => setData({ ...data, films: films.filter((_: any, j: number) => j !== i) })}>
           <Field label="Film title" value={f.title} onChange={(v) => update(i, { title: v })} />
           <Field label="Year" value={String(f.year || '')} onChange={(v) => update(i, { year: v })} />
           <Field label="Cast (comma-separated actor names)" value={f.castText || ''}
@@ -200,7 +253,7 @@ function CastEditor({ data, setData }: EditorProps) {
             hint="6–10 principal cast members. Any one of them scores." />
         </Card>
       ))}
-      <button className="mini-btn" onClick={() => setData({ ...data, films: [...films, { title: '', year: 2020, castText: '' }] })}>+ Add film</button>
+      <button className="mini-btn" onClick={() => setData({ ...data, films: [...films, withKey({ title: '', year: 2020, castText: '' })] })}>+ Add film</button>
     </div>
   );
 }
@@ -211,9 +264,9 @@ function FilmEditor({ data, setData }: EditorProps) {
     arr[i] = { label: v };
     setData({ ...data, [side]: arr });
   };
-  const setCell = (r: number, c: number, v: string) => {
+  const setCell = (r: number, c: number, v: string[]) => {
     const answers = (data.answers || []).map((row: string[]) => [...row]);
-    answers[r][c] = splitList(v);
+    answers[r][c] = v;
     setData({ ...data, answers });
   };
   return (
@@ -228,12 +281,10 @@ function FilmEditor({ data, setData }: EditorProps) {
           <div key={r} style={{ display: 'contents' }}>
             <Field label={`Row clue ${r + 1}`} value={data.rows?.[r]?.label || ''} onChange={(v) => setLabel('rows', r, v)} placeholder="e.g. Actor John Cusack" />
             {[0, 1, 2].map((c) => (
-              <input
+              <CellListInput
                 key={c}
-                type="text"
-                value={(data.answers?.[r]?.[c] || []).join(', ')}
-                placeholder="Film title(s), comma-separated"
-                onChange={(e) => setCell(r, c, e.target.value)}
+                values={data.answers?.[r]?.[c] || []}
+                onChange={(v) => setCell(r, c, v)}
               />
             ))}
           </div>
@@ -254,7 +305,7 @@ function NameEditor({ data, setData }: EditorProps) {
     <div>
       <p className="hint">Pointless-style: points estimate how many of 100 people would give each answer. Niche answers score low. Five rounds per day, each a “name anything” prompt.</p>
       {rounds.map((r: any, i: number) => (
-        <Card key={i} title={`Round ${i + 1}`} onRemove={() => setData({ ...data, rounds: rounds.filter((_: any, j: number) => j !== i) })}>
+        <Card key={r._key || i} title={`Round ${i + 1}`} onRemove={() => setData({ ...data, rounds: rounds.filter((_: any, j: number) => j !== i) })}>
           <Field label="Category" value={r.category} onChange={(v) => update(i, { category: v })} />
           <Field label="Prompt (the specific question players answer)" value={r.prompt} onChange={(v) => update(i, { prompt: v })}
             placeholder="e.g. Anyone credited in three episodes or more of Stranger Things?" />
@@ -274,10 +325,10 @@ function NameEditor({ data, setData }: EditorProps) {
               <button className="mini-btn" onClick={() => update(i, { answers: r.answers.filter((_: any, j: number) => j !== ai) })}>×</button>
             </div>
           ))}
-          <button className="mini-btn" onClick={() => update(i, { answers: [...(r.answers || []), { answer: '', points: 50 }] })}>+ Add answer</button>
+          <button className="mini-btn" onClick={() => update(i, { answers: [...(r.answers || []), withKey({ answer: '', points: 50 })] })}>+ Add answer</button>
         </Card>
       ))}
-      <button className="mini-btn" onClick={() => setData({ ...data, rounds: [...rounds, { kind: 'list', category: '', prompt: '', answers: [] }] })}>+ Add round</button>
+      <button className="mini-btn" onClick={() => setData({ ...data, rounds: [...rounds, withKey({ kind: 'list', category: '', prompt: '', answers: [] })] })}>+ Add round</button>
     </div>
   );
 }
@@ -285,19 +336,19 @@ function NameEditor({ data, setData }: EditorProps) {
 /* ---------- templates ---------- */
 
 const TEMPLATES: Record<GameId, any> = {
-  speedem: { questions: [{ q: '', choices: ['', '', '', ''], answerIndex: 0 }] },
+  speedem: { questions: [withKey({ q: '', choices: ['', '', '', ''], answerIndex: 0 })] },
   connectem: { groups: [0, 1, 2, 3].map(() => ({ theme: '', words: ['', '', '', ''] })) },
   mapem: { country: '', clues: ['', '', '', '', ''] },
-  castem: { films: [{ title: '', year: 2020, castText: '' }] },
-  chartem: { questions: [{ q: '', choices: ['', '', '', ''], answerIndex: 0 }] },
+  castem: { films: [withKey({ title: '', year: 2020, castText: '' })] },
+  chartem: { questions: [withKey({ q: '', choices: ['', '', '', ''], answerIndex: 0 })] },
   filmem: {
     rows: [{ label: '' }, { label: '' }, { label: '' }],
     cols: [{ label: '' }, { label: '' }, { label: '' }],
     answers: [[[], [], []], [[], [], []], [[], [], []]]
   },
-  verseem: { passages: [{ passage: '', answer: '', accept: [], poet: '', poetAccept: [] }] },
-  nameem: { rounds: [{ kind: 'list', category: '', prompt: '', answers: [{ answer: '', points: 50 }] }] },
-  religem: { questions: [{ q: '', answer: '', accept: [] }] }
+  verseem: { passages: [withKey({ passage: '', answer: '', accept: [], poet: '', poetAccept: [] })] },
+  nameem: { rounds: [withKey({ kind: 'list', category: '', prompt: '', answers: [withKey({ answer: '', points: 50 })] })] },
+  religem: { questions: [withKey({ q: '', answer: '', accept: [] })] }
 };
 
 const EDITORS: Record<GameId, (p: EditorProps) => React.ReactElement> = {
@@ -323,14 +374,14 @@ function ReligEditor({ data, setData }: EditorProps) {
   return (
     <div>
       {qs.map((q: any, i: number) => (
-        <Card key={i} title={`Question ${i + 1}`} onRemove={() => setData({ ...data, questions: qs.filter((_: any, j: number) => j !== i) })}>
+        <Card key={q._key || i} title={`Question ${i + 1}`} onRemove={() => setData({ ...data, questions: qs.filter((_: any, j: number) => j !== i) })}>
           <Field label="Question" value={q.q} onChange={(v) => update(i, { q: v })} />
           <Field label="Answer" value={q.answer || ''} onChange={(v) => update(i, { answer: v })} />
-          <Field label="Also accept (comma-separated)" value={(q.accept || []).join(', ')} onChange={(v) => update(i, { accept: splitList(v) })} />
+          <ListField label="Also accept (comma-separated)" values={q.accept || []} onChange={(v) => update(i, { accept: v })} />
           <Field label="Note (optional)" value={q.note || ''} onChange={(v) => update(i, { note: v })} />
         </Card>
       ))}
-      <button className="mini-btn" onClick={() => setData({ ...data, questions: [...qs, { q: '', answer: '', accept: [] }] })}>+ Add question</button>
+      <button className="mini-btn" onClick={() => setData({ ...data, questions: [...qs, withKey({ q: '', answer: '', accept: [] })] })}>+ Add question</button>
     </div>
   );
 }
@@ -344,7 +395,7 @@ function validate(game: GameId, data: any): string[] {
   switch (game) {
     case 'speedem':
     case 'chartem':
-      push(Array.isArray(data.questions) && data.questions.length >= 3, 'Add at least 3 questions');
+      push(Array.isArray(data.questions) && data.questions.length === 10, 'Exactly 10 questions are needed for a daily puzzle');
       (data.questions || []).forEach((q: any, i: number) => {
         push(!!q.q?.trim(), `Question ${i + 1}: text is empty`);
         if (Array.isArray(q.choices)) {
@@ -356,7 +407,7 @@ function validate(game: GameId, data: any): string[] {
       });
       break;
     case 'religem':
-      push(Array.isArray(data.questions) && data.questions.length >= 3, 'Add at least 3 questions');
+      push(Array.isArray(data.questions) && data.questions.length === 5, 'Exactly 5 questions are needed for a daily puzzle');
       (data.questions || []).forEach((q: any, i: number) => {
         push(!!q.q?.trim() && !!q.answer?.trim(), `Question ${i + 1}: needs question and answer`);
       });
@@ -374,14 +425,14 @@ function validate(game: GameId, data: any): string[] {
       push((data.clues || []).length === 5 && data.clues.every((c: string) => c.trim()), 'All five clues need text');
       break;
     case 'verseem':
-      push((data.passages || []).length >= 1, 'Add at least one passage');
+      push((data.passages || []).length === 5, 'Exactly 5 passages are needed for a daily puzzle');
       (data.passages || []).forEach((p: any, i: number) => {
         push(/_{2,}/.test(p.passage || ''), `Passage ${i + 1}: include ____ for the blank`);
         push(!!p.answer?.trim() && !!p.poet?.trim(), `Passage ${i + 1}: needs the missing word and the poet`);
       });
       break;
     case 'castem':
-      push((data.films || []).length >= 1, 'Add at least one film');
+      push((data.films || []).length === 5, 'Exactly 5 films are needed for a daily puzzle');
       (data.films || []).forEach((f: any, i: number) => {
         push(!!f.title?.trim(), `Film ${i + 1}: title is empty`);
         push(splitList(f.castText || '').length >= 3, `Film ${i + 1}: list at least 3 cast members`);
@@ -394,7 +445,7 @@ function validate(game: GameId, data: any): string[] {
         row.forEach((cell, c) => push(!!((cell || []).length > 0 && cell[0]?.trim()), `Cell row ${r + 1}, column ${c + 1}: needs a film`)));
       break;
     case 'nameem':
-      push((data.rounds || []).length >= 1, 'Add at least one round');
+      push((data.rounds || []).length === 5, 'Exactly 5 rounds are needed for a daily puzzle');
       (data.rounds || []).forEach((r: any, i: number) => {
         push(!!r.category?.trim(), `Round ${i + 1}: category is empty`);
         push((r.answers || []).length >= 3, `Round ${i + 1}: add at least 3 answers`);
@@ -409,7 +460,7 @@ function validate(game: GameId, data: any): string[] {
 /* ---------- clean data for export (strip editor-only fields) ---------- */
 
 function cleanForExport(game: GameId, data: any): any {
-  const clone = JSON.parse(JSON.stringify(data));
+  const clone = stripKeys(JSON.parse(JSON.stringify(data)));
   if (game === 'castem') {
     clone.films = (clone.films || []).map((f: any) => ({
       title: f.title,
@@ -424,11 +475,15 @@ function cleanForExport(game: GameId, data: any): any {
 
 export function Builder() {
   const [game, setGame] = useState<GameId>('connectem');
-  const [dateKey, setDateKey] = useState(new Date().toISOString().slice(0, 10));
+  const [dateKey, setDateKey] = useState(localDateKey());
   const [data, setData] = useState<any>(() => JSON.parse(JSON.stringify(TEMPLATES.connectem)));
   const [errors, setErrors] = useState<string[] | null>(null);
   const [downloaded, setDownloaded] = useState(false);
   const [showJson, setShowJson] = useState(false);
+  const [tokenInput, setTokenInput] = useState('');
+  const [hasToken, setHasToken] = useState(!!getToken());
+  const [publishStatus, setPublishStatus] = useState<{ ok: boolean; text: string; url?: string } | null>(null);
+  const [publishing, setPublishing] = useState(false);
 
   const meta = GAMES.find((g) => g.id === game)!;
   const Editor = EDITORS[game];
@@ -443,7 +498,8 @@ export function Builder() {
   const exported = useMemo(() => JSON.stringify(cleanForExport(game, data), null, 2), [game, data]);
 
   const doValidate = () => {
-    const errs = validate(game, cleanForExport(game, data));
+    const errs = validate(game, data);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dateKey)) errs.unshift('Date must be in YYYY-MM-DD format');
     setErrors(errs);
     return errs.length === 0;
   };
@@ -457,6 +513,20 @@ export function Builder() {
     a.click();
     URL.revokeObjectURL(a.href);
     setDownloaded(true);
+  };
+
+  const doPublish = async () => {
+    if (!doValidate()) return;
+    setPublishing(true);
+    setPublishStatus(null);
+    const path = `content/daily/${game}/${dateKey}.json`;
+    const res = await publishFile(path, exported, `puzzle: ${meta.name} – ${dateKey} (via Puzzle Builder)`);
+    setPublishing(false);
+    if (res.ok) {
+      setPublishStatus({ ok: true, text: 'Published! It is live in the app now (devices pick it up on next launch).', url: res.url });
+    } else {
+      setPublishStatus({ ok: false, text: `Publish failed: ${res.error}` });
+    }
   };
 
   const uploadUrl = `https://github.com/${REPO_OWNER}/${REPO_NAME}/upload/${REPO_BRANCH}/content/daily/${game}`;
@@ -490,7 +560,13 @@ export function Builder() {
 
         <div className="row" style={{ margin: '18px 0' }}>
           <button className="btn secondary" onClick={doValidate}>Validate</button>
-          <button className="btn" onClick={doDownload}>Download {dateKey}.json</button>
+          {hasToken ? (
+            <button className="btn" onClick={doPublish} disabled={publishing}>
+              {publishing ? 'Publishing…' : 'Publish to the app'}
+            </button>
+          ) : (
+            <button className="btn" onClick={doDownload}>Download {dateKey}.json</button>
+          )}
           <button className="btn ghost" onClick={() => setShowJson((s) => !s)}>{showJson ? 'Hide' : 'Show'} JSON</button>
         </div>
 
@@ -505,6 +581,63 @@ export function Builder() {
             <b style={{ color: 'var(--good)', fontFamily: 'var(--font-ui)' }}>Looks good – ready to publish.</b>
           </div>
         )}
+
+        {publishStatus && (
+          <div className="field-card" style={{ borderColor: publishStatus.ok ? 'var(--good)' : 'var(--bad)' }}>
+            <b style={{ color: publishStatus.ok ? 'var(--good)' : 'var(--bad)', fontFamily: 'var(--font-ui)' }}>
+              {publishStatus.text}
+            </b>
+            {publishStatus.url && (
+              <p style={{ fontFamily: 'var(--font-ui)', fontSize: 14, margin: '8px 0 0' }}>
+                <a href={publishStatus.url} target="_blank" rel="noreferrer" style={{ color: 'var(--burgundy)', fontWeight: 600 }}>
+                  View the committed file on GitHub →
+                </a>
+              </p>
+            )}
+          </div>
+        )}
+
+        {/* GitHub connection for one-click publishing */}
+        <div className="field-card" style={{ marginTop: 22 }}>
+          <h4><span>GitHub connection (one-time setup)</span></h4>
+          {hasToken ? (
+            <div>
+              <p className="hint" style={{ marginTop: 0 }}>
+                Connected – the <b>Publish to the app</b> button commits your puzzle straight to the repo.
+              </p>
+              <button className="mini-btn" onClick={() => { saveToken(''); setHasToken(false); setTokenInput(''); setPublishStatus(null); }}>
+                Disconnect
+              </button>
+            </div>
+          ) : (
+            <div>
+              <p className="hint" style={{ marginTop: 0 }}>
+                To publish with one click, paste a GitHub token here once. Create a{' '}
+                <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noreferrer" style={{ color: 'var(--burgundy)', fontWeight: 600 }}>
+                  fine-grained personal access token
+                </a>{' '}
+                with <b>Repository access: only {REPO_NAME}</b> and <b>Permissions: Contents – Read and write</b>.
+                It is stored only in this browser, on this device.
+              </p>
+              <div className="row">
+                <input
+                  type="password"
+                  value={tokenInput}
+                  placeholder="github_pat_…"
+                  onChange={(e) => setTokenInput(e.target.value)}
+                  style={{ maxWidth: 380, marginBottom: 0 }}
+                />
+                <button
+                  className="mini-btn"
+                  disabled={!tokenInput.trim()}
+                  onClick={() => { saveToken(tokenInput); setHasToken(!!getToken()); setTokenInput(''); }}
+                >
+                  Save token
+                </button>
+              </div>
+            </div>
+          )}
+        </div>
 
         {showJson && <textarea value={exported} readOnly spellCheck={false} />}
 

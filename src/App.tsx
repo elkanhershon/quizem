@@ -6,7 +6,12 @@ import { GameIcon } from './components/Icons';
 import { getResult, getResults, getStreak, getPlayedCount, getBest } from './lib/storage';
 import { formatDate, todayKey } from './lib/dates';
 
-type View = { page: 'home' } | { page: 'game'; id: GameId; dateKey: string } | { page: 'archive'; id: GameId } | { page: 'stats' };
+type View =
+  | { page: 'home' }
+  | { page: 'preview'; id: GameId }
+  | { page: 'game'; id: GameId; dateKey: string }
+  | { page: 'archive'; id: GameId }
+  | { page: 'stats' };
 
 export function App() {
   const [view, setView] = useState<View>({ page: 'home' });
@@ -17,10 +22,19 @@ export function App() {
   if (view.page === 'home') {
     return (
       <Home today={today}
-        onOpen={(id) => setView({ page: 'game', id, dateKey: today })}
+        onOpen={(id) => setView({ page: 'preview', id })}
         onArchive={(id) => setView({ page: 'archive', id })}
         onStats={() => setView({ page: 'stats' })}
         tick={tick} />
+    );
+  }
+
+  if (view.page === 'preview') {
+    return (
+      <Preview id={view.id} today={today}
+        onBack={() => setView({ page: 'home' })}
+        onPlay={() => setView({ page: 'game', id: view.id, dateKey: today })}
+        onArchive={() => setView({ page: 'archive', id: view.id })} />
     );
   }
 
@@ -33,10 +47,10 @@ export function App() {
 
   return (
     <>
-      <Masthead showBack onBack={() => setView({ page: 'home' })} />
+      <Masthead showBack onBack={() => setView({ page: 'preview', id: view.id })} />
       <Comp key={view.id + view.dateKey + tick} meta={meta} dateKey={view.dateKey} result={result} onFinish={refresh} />
       <p className="footer-note">
-        <a href="#" style={{ color: 'var(--burgundy)' }} onClick={(e) => { e.preventDefault(); setView({ page: 'archive', id: view.id }); }}>
+        <a href="#" onClick={(e) => { e.preventDefault(); setView({ page: 'archive', id: view.id }); }}>
           View the archive
         </a>
       </p>
@@ -44,8 +58,8 @@ export function App() {
   );
 }
 
-function TileStatus({ id, schedule, maxScore, today }: { id: GameId; schedule: string; maxScore: number; today: string }) {
-  const r = getResult(id, schedule === 'weekly' ? today : today);
+function TileStatus({ id, maxScore, today }: { id: GameId; maxScore: number; today: string }) {
+  const r = getResult(id, today);
   const streak = getStreak(id);
   const played = getPlayedCount(id);
   if (r) return <div className="tile-status done">Played ✓ {r.score}/{maxScore}</div>;
@@ -64,9 +78,9 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
         <div className="tile-icon"><GameIcon id={g.id} /></div>
         <h3>{g.name}</h3>
         <p>{g.tagline}</p>
-        <TileStatus id={g.id} schedule={g.schedule} maxScore={g.maxScore} today={today} />
+        <TileStatus id={g.id} maxScore={g.maxScore} today={today} />
       </button>
-      <a href="#" className="archive-link" style={{ fontSize: 12, color: 'var(--ink-soft)', display: 'inline-block', marginTop: 4 }}
+      <a href="#" className="archive-link"
         onClick={(e) => { e.preventDefault(); onArchive(g.id); }}>
         Archive →
       </a>
@@ -89,6 +103,38 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
   );
 }
 
+function Preview({ id, today, onBack, onPlay, onArchive }: {
+  id: GameId; today: string; onBack: () => void; onPlay: () => void; onArchive: () => void;
+}) {
+  const meta = GAMES.find((g) => g.id === id)!;
+  const result = getResult(id, today);
+  const streak = getStreak(id);
+  return (
+    <>
+      <Masthead showBack onBack={onBack} />
+      <div className="game">
+        <div className="preview-card" style={{ ['--tile-color' as any]: meta.color } as any}>
+          <div className="preview-icon"><GameIcon id={id} size={40} /></div>
+          <h2 className="game-title">{meta.name}</h2>
+          <p className="preview-title">{meta.tagline}</p>
+          <hr className="game-rule" />
+          <p className="preview-instructions">{meta.instructions}</p>
+          {result && (
+            <p className="preview-played">
+              Already played today: <b>{result.score} / {meta.maxScore}</b>
+              {streak > 1 && <> · {streak}-day streak</>}
+            </p>
+          )}
+          <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 22, flexWrap: 'wrap' }}>
+            <button className="btn" onClick={onPlay}>{result ? 'View today’s result' : 'Play now'}</button>
+            <button className="btn ghost" onClick={onArchive}>Archive</button>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+}
+
 function Archive({ id, onBack }: { id: GameId; onBack: () => void }) {
   const meta = GAMES.find((g) => g.id === id)!;
   const results = getResults(id);
@@ -97,7 +143,7 @@ function Archive({ id, onBack }: { id: GameId; onBack: () => void }) {
     <>
       <Masthead showBack onBack={onBack} />
       <div className="game">
-        <h2 className="game-title" style={{ color: meta.color }}>{meta.name} – Archive</h2>
+        <h2 className="game-title">{meta.name} – Archive</h2>
         <hr className="game-rule" />
         {keys.length === 0 && <p style={{ fontStyle: 'italic', color: 'var(--ink-soft)' }}>No plays yet. The archive fills as you go.</p>}
         <div className="archive-list">
@@ -122,7 +168,7 @@ function Stats({ onBack }: { onBack: () => void }) {
         <hr className="game-rule" />
         {GAMES.map((g) => (
           <div key={g.id} style={{ marginBottom: 18 }}>
-            <h3 style={{ fontFamily: 'var(--serif-display)', color: g.color, margin: '0 0 4px' }}>{g.name}</h3>
+            <h3 style={{ fontFamily: 'var(--font-display)', color: 'var(--ink)', margin: '0 0 4px' }}>{g.name}</h3>
             <StatChips chips={[
               { num: getStreak(g.id), lbl: 'Streak' },
               { num: getPlayedCount(g.id), lbl: 'Played' },

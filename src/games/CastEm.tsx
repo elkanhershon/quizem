@@ -12,7 +12,6 @@ import { useOverride } from '../lib/content';
 
 const FILMS_PER_DAY = 5;
 const WINDOW_SECONDS = 10;
-const MAX_SCORE = FILMS_PER_DAY * 200;
 
 interface Film { title: string; year: number; cast: string[] }
 interface CastPuzzle { films: Film[] }
@@ -22,6 +21,9 @@ function pointsFor(elapsedMs: number): number {
   if (elapsed >= WINDOW_SECONDS) return 100;
   return Math.max(100, Math.round(200 - (elapsed / WINDOW_SECONDS) * 100));
 }
+
+const isValidFilm = (f: any): f is Film =>
+  f && typeof f.title === 'string' && f.title.trim() && Array.isArray(f.cast) && f.cast.length > 0;
 
 export function CastEm({ meta, dateKey, onFinish, result }: {
   meta: GameMeta; dateKey: string; onFinish: () => void; result: { score: number; maxScore: number } | null;
@@ -41,10 +43,11 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
     (async () => {
       const ov = await useOverride<CastPuzzle>('castem', dateKey);
       if (!live) return;
-      if (ov?.films?.length) {
-        setFilms(ov.films.slice(0, FILMS_PER_DAY));
+      const ovFilms = (ov?.films || []).filter(isValidFilm).slice(0, FILMS_PER_DAY);
+      if (ovFilms.length) {
+        setFilms(ovFilms);
       } else {
-        const picks = dailyRotation(bank as unknown as Film[], FILMS_PER_DAY, dateKey);
+        const picks = dailyRotation(bank as unknown as Film[], FILMS_PER_DAY, dateKey).filter(isValidFilm);
         setFilms(picks);
       }
     })();
@@ -74,6 +77,7 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
   }
   if (!films) return <GameShell meta={meta}><p>Loading…</p></GameShell>;
 
+  const MAX_SCORE = films.length * 200;
   const film = films[idx];
   const inWindow = elapsed < WINDOW_SECONDS * 1000;
   const potential = solved ? 0 : pointsFor(elapsed);
@@ -93,6 +97,7 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
       setTyped('');
       setFeedback(null);
       setSolved(false);
+      setElapsed(0);
     }
   };
 

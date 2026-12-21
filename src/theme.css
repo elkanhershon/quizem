@@ -503,3 +503,59 @@ button { font-family: var(--font-ui); cursor: pointer; }
 /* ---- game-specific additions ---- */
 .cast-round-meta { font-family: var(--font-ui); font-size: 13px; color: var(--ink-soft); font-style: italic; }
 .fm-lives-note { font-family: var(--font-ui); font-size: 13px; color: var(--ink-soft); text-align: center; margin-top: 10px; }
+
+/* ---- v4: colourful thick-outlined tiles + preview screens ---- */
+.tile {
+  border: 3px solid var(--tile-color, var(--burgundy));
+  background: color-mix(in srgb, var(--tile-color, var(--burgundy)) 6%, white);
+}
+.tile:hover { border-color: var(--tile-color, var(--burgundy)); background: color-mix(in srgb, var(--tile-color, var(--burgundy)) 10%, white); }
+.tile .tile-icon { background: color-mix(in srgb, var(--tile-color, var(--burgundy)) 14%, white); }
+
+.preview-card {
+  background: var(--paper);
+  border: 3px solid var(--tile-color, var(--burgundy));
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--tile-color, var(--burgundy)) 5%, white);
+  padding: 34px 28px 30px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  animation: popIn 0.3s ease both;
+}
+.preview-icon {
+  width: 72px; height: 72px;
+  margin: 0 auto 16px;
+  border-radius: 18px;
+  display: flex; align-items: center; justify-content: center;
+  background: color-mix(in srgb, var(--tile-color, var(--burgundy)) 14%, white);
+  color: var(--tile-color, var(--burgundy));
+}
+.preview-card .game-title { margin: 0 0 6px; }
+.preview-title {
+  font-family: var(--font-reading);
+  font-style: italic;
+  font-size: 19px;
+  color: var(--ink);
+  margin: 0 0 4px;
+}
+.preview-instructions {
+  font-family: var(--font-reading);
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--ink);
+  max-width: 460px;
+  margin: 18px auto 0;
+}
+.preview-played {
+  font-family: var(--font-ui);
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  margin: 18px 0 0;
+}
+
+/* ---- Name'Em incorrect answers ---- */
+.pp-slot.incorrect { border-color: var(--bad); background: var(--bad-wash); }
+.pp-slot.incorrect .pp-slot-a { color: var(--bad); }
+.pp-wrong-mark { font-weight: 800; }
+.pp-incorrect-label { font-style: italic; font-size: 13px; }
+.pp-points.bad { color: var(--bad); }

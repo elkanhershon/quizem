@@ -10,7 +10,7 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
         ) : <span className="masthead-spacer" />}
         <div className="wordmark">
           <div className="logo-word">Quiz<span className="apos">&rsquo;</span>Em</div>
-          <div className="logo-kicker">The Daily Puzzle Portfolio</div>
+          <div className="logo-kicker">Quizzes for Em</div>
           {dateLine && <p className="dateline">{dateLine}</p>}
         </div>
         <span className="masthead-spacer" />

@@ -20,6 +20,7 @@ export interface GameMeta {
   schedule: 'daily' | 'weekly';
   maxScore: number;
   byline: string;
+  instructions: string;
 }
 
 // ---- content shapes ----
