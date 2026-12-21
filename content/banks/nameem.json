@@ -1,0 +1,2000 @@
+[
+ {
+  "rounds": [
+   {
+    "kind": "list",
+    "category": "Premier League footballers of the 2020s",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Erling Haaland",
+      "points": 92
+     },
+     {
+      "answer": "Mohamed Salah",
+      "points": 90
+     },
+     {
+      "answer": "Harry Kane",
+      "points": 88
+     },
+     {
+      "answer": "Kevin De Bruyne",
+      "points": 80
+     },
+     {
+      "answer": "Bukayo Saka",
+      "points": 78
+     },
+     {
+      "answer": "Son Heung-min",
+      "points": 76
+     },
+     {
+      "answer": "Marcus Rashford",
+      "points": 74
+     },
+     {
+      "answer": "Bruno Fernandes",
+      "points": 72
+     },
+     {
+      "answer": "Virgil van Dijk",
+      "points": 68
+     },
+     {
+      "answer": "Declan Rice",
+      "points": 60
+     },
+     {
+      "answer": "Ollie Watkins",
+      "points": 42
+     },
+     {
+      "answer": "William Saliba",
+      "points": 24
+     },
+     {
+      "answer": "Morgan Gibbs-White",
+      "points": 15
+     },
+     {
+      "answer": "Dean Henderson",
+      "points": 5
+     },
+     {
+      "answer": "Daniel Muñoz",
+      "points": 2
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Chemical symbols",
+    "prompts": [
+     "Fe",
+     "Au",
+     "Na",
+     "K",
+     "Pb",
+     "Sn",
+     "Ag",
+     "W"
+    ],
+    "answers": [
+     {
+      "answer": "Iron",
+      "points": 90
+     },
+     {
+      "answer": "Gold",
+      "points": 92
+     },
+     {
+      "answer": "Sodium",
+      "points": 70
+     },
+     {
+      "answer": "Potassium",
+      "points": 60
+     },
+     {
+      "answer": "Lead",
+      "points": 55
+     },
+     {
+      "answer": "Tin",
+      "points": 45
+     },
+     {
+      "answer": "Silver",
+      "points": 80
+     },
+     {
+      "answer": "Tungsten",
+      "points": 9
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "Capital cities of the European Union",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Paris",
+      "points": 95
+     },
+     {
+      "answer": "Berlin",
+      "points": 92
+     },
+     {
+      "answer": "Rome",
+      "points": 93
+     },
+     {
+      "answer": "Madrid",
+      "points": 88
+     },
+     {
+      "answer": "Amsterdam",
+      "points": 85
+     },
+     {
+      "answer": "Dublin",
+      "points": 80
+     },
+     {
+      "answer": "Vienna",
+      "points": 70
+     },
+     {
+      "answer": "Lisbon",
+      "points": 72
+     },
+     {
+      "answer": "Warsaw",
+      "points": 68
+     },
+     {
+      "answer": "Sofia",
+      "points": 25
+     },
+     {
+      "answer": "Vilnius",
+      "points": 15
+     },
+     {
+      "answer": "Tallinn",
+      "points": 12
+     },
+     {
+      "answer": "Ljubljana",
+      "points": 5
+     },
+     {
+      "answer": "Luxembourg City",
+      "points": 20
+     },
+     {
+      "answer": "Valletta",
+      "points": 4
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Capitals of less-visited EU countries",
+    "prompts": [
+     "Slovakia",
+     "Slovenia",
+     "Estonia",
+     "Latvia",
+     "Lithuania",
+     "Malta",
+     "Cyprus",
+     "Croatia"
+    ],
+    "answers": [
+     {
+      "answer": "Bratislava",
+      "points": 20
+     },
+     {
+      "answer": "Ljubljana",
+      "points": 14
+     },
+     {
+      "answer": "Tallinn",
+      "points": 18
+     },
+     {
+      "answer": "Riga",
+      "points": 16
+     },
+     {
+      "answer": "Vilnius",
+      "points": 17
+     },
+     {
+      "answer": "Valletta",
+      "points": 9
+     },
+     {
+      "answer": "Nicosia",
+      "points": 11
+     },
+     {
+      "answer": "Zagreb",
+      "points": 26
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Bond films and their leading men",
+    "prompts": [
+     "Dr. No",
+     "Skyfall",
+     "GoldenEye",
+     "Octopussy",
+     "The Living Daylights",
+     "On Her Majesty's Secret Service",
+     "Casino Royale",
+     "Die Another Day"
+    ],
+    "answers": [
+     {
+      "answer": "Sean Connery",
+      "points": 85
+     },
+     {
+      "answer": "Daniel Craig",
+      "points": 88
+     },
+     {
+      "answer": "Pierce Brosnan",
+      "points": 68
+     },
+     {
+      "answer": "Roger Moore",
+      "points": 60
+     },
+     {
+      "answer": "Timothy Dalton",
+      "points": 32
+     },
+     {
+      "answer": "George Lazenby",
+      "points": 9
+     },
+     {
+      "answer": "Daniel Craig",
+      "points": 82
+     },
+     {
+      "answer": "Pierce Brosnan",
+      "points": 45
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "rounds": [
+   {
+    "kind": "list",
+    "category": "Pixar movies",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Toy Story",
+      "points": 95
+     },
+     {
+      "answer": "Finding Nemo",
+      "points": 88
+     },
+     {
+      "answer": "Monsters, Inc.",
+      "points": 84
+     },
+     {
+      "answer": "Up",
+      "points": 82
+     },
+     {
+      "answer": "Inside Out",
+      "points": 80
+     },
+     {
+      "answer": "WALL-E",
+      "points": 78
+     },
+     {
+      "answer": "The Incredibles",
+      "points": 75
+     },
+     {
+      "answer": "Cars",
+      "points": 72
+     },
+     {
+      "answer": "Coco",
+      "points": 70
+     },
+     {
+      "answer": "Ratatouille",
+      "points": 68
+     },
+     {
+      "answer": "A Bug's Life",
+      "points": 55
+     },
+     {
+      "answer": "Brave",
+      "points": 48
+     },
+     {
+      "answer": "Turning Red",
+      "points": 15
+     },
+     {
+      "answer": "Onward",
+      "points": 5
+     },
+     {
+      "answer": "Lightyear",
+      "points": 4
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "World currencies",
+    "prompts": [
+     "Japan",
+     "India",
+     "Poland",
+     "Sweden",
+     "Turkey",
+     "Vietnam",
+     "South Africa",
+     "Hungary"
+    ],
+    "answers": [
+     {
+      "answer": "Yen",
+      "points": 88
+     },
+     {
+      "answer": "Rupee",
+      "points": 80
+     },
+     {
+      "answer": "Złoty",
+      "points": 30
+     },
+     {
+      "answer": "Krona",
+      "points": 45
+     },
+     {
+      "answer": "Lira",
+      "points": 60
+     },
+     {
+      "answer": "Đồng",
+      "points": 10
+     },
+     {
+      "answer": "Rand",
+      "points": 50
+     },
+     {
+      "answer": "Forint",
+      "points": 15
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "Taylor Swift songs",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Shake It Off",
+      "points": 90
+     },
+     {
+      "answer": "Love Story",
+      "points": 88
+     },
+     {
+      "answer": "Blank Space",
+      "points": 85
+     },
+     {
+      "answer": "Anti-Hero",
+      "points": 82
+     },
+     {
+      "answer": "Cruel Summer",
+      "points": 78
+     },
+     {
+      "answer": "22",
+      "points": 70
+     },
+     {
+      "answer": "Cardigan",
+      "points": 65
+     },
+     {
+      "answer": "Bad Blood",
+      "points": 62
+     },
+     {
+      "answer": "All Too Well",
+      "points": 60
+     },
+     {
+      "answer": "Wildest Dreams",
+      "points": 55
+     },
+     {
+      "answer": "Fortnight",
+      "points": 45
+     },
+     {
+      "answer": "Willow",
+      "points": 40
+     },
+     {
+      "answer": "Ivy",
+      "points": 12
+     },
+     {
+      "answer": "The Lakes",
+      "points": 5
+     },
+     {
+      "answer": "Cowboy Like Me",
+      "points": 4
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Films and their directors",
+    "prompts": [
+     "Jaws",
+     "Inception",
+     "Pulp Fiction",
+     "Vertigo",
+     "Parasite",
+     "Get Out",
+     "Amélie",
+     "Roma"
+    ],
+    "answers": [
+     {
+      "answer": "Steven Spielberg",
+      "points": 85
+     },
+     {
+      "answer": "Christopher Nolan",
+      "points": 88
+     },
+     {
+      "answer": "Quentin Tarantino",
+      "points": 86
+     },
+     {
+      "answer": "Alfred Hitchcock",
+      "points": 60
+     },
+     {
+      "answer": "Bong Joon-ho",
+      "points": 40
+     },
+     {
+      "answer": "Jordan Peele",
+      "points": 35
+     },
+     {
+      "answer": "Jean-Pierre Jeunet",
+      "points": 15
+     },
+     {
+      "answer": "Alfonso Cuarón",
+      "points": 8
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "Cities that have hosted the Summer Olympic Games",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Paris",
+      "points": 92
+     },
+     {
+      "answer": "London",
+      "points": 90
+     },
+     {
+      "answer": "Tokyo",
+      "points": 85
+     },
+     {
+      "answer": "Los Angeles",
+      "points": 78
+     },
+     {
+      "answer": "Beijing",
+      "points": 75
+     },
+     {
+      "answer": "Rio de Janeiro",
+      "points": 72
+     },
+     {
+      "answer": "Athens",
+      "points": 70
+     },
+     {
+      "answer": "Sydney",
+      "points": 68
+     },
+     {
+      "answer": "Barcelona",
+      "points": 65
+     },
+     {
+      "answer": "Atlanta",
+      "points": 50
+     },
+     {
+      "answer": "Moscow",
+      "points": 45
+     },
+     {
+      "answer": "Munich",
+      "points": 40
+     },
+     {
+      "answer": "Helsinki",
+      "points": 25
+     },
+     {
+      "answer": "St Louis",
+      "points": 5
+     },
+     {
+      "answer": "Antwerp",
+      "points": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "rounds": [
+   {
+    "kind": "list",
+    "category": "Classic cocktails",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Martini",
+      "points": 82
+     },
+     {
+      "answer": "Mojito",
+      "points": 80
+     },
+     {
+      "answer": "Margarita",
+      "points": 78
+     },
+     {
+      "answer": "Piña Colada",
+      "points": 75
+     },
+     {
+      "answer": "Bloody Mary",
+      "points": 68
+     },
+     {
+      "answer": "Aperol Spritz",
+      "points": 65
+     },
+     {
+      "answer": "Old Fashioned",
+      "points": 55
+     },
+     {
+      "answer": "Moscow Mule",
+      "points": 50
+     },
+     {
+      "answer": "Negroni",
+      "points": 45
+     },
+     {
+      "answer": "Daiquiri",
+      "points": 40
+     },
+     {
+      "answer": "Manhattan",
+      "points": 38
+     },
+     {
+      "answer": "Tom Collins",
+      "points": 30
+     },
+     {
+      "answer": "Paloma",
+      "points": 22
+     },
+     {
+      "answer": "Sazerac",
+      "points": 5
+     },
+     {
+      "answer": "Rusty Nail",
+      "points": 4
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Premier League grounds",
+    "prompts": [
+     "Liverpool",
+     "Manchester United",
+     "Chelsea",
+     "Arsenal",
+     "Newcastle United",
+     "Aston Villa",
+     "Everton",
+     "Brighton"
+    ],
+    "answers": [
+     {
+      "answer": "Anfield",
+      "points": 88
+     },
+     {
+      "answer": "Old Trafford",
+      "points": 90
+     },
+     {
+      "answer": "Stamford Bridge",
+      "points": 82
+     },
+     {
+      "answer": "The Emirates Stadium",
+      "points": 80
+     },
+     {
+      "answer": "St James' Park",
+      "points": 75
+     },
+     {
+      "answer": "Villa Park",
+      "points": 70
+     },
+     {
+      "answer": "Goodison Park",
+      "points": 65
+     },
+     {
+      "answer": "The American Express Stadium",
+      "points": 9
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "Beatles songs",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Hey Jude",
+      "points": 92
+     },
+     {
+      "answer": "Let It Be",
+      "points": 91
+     },
+     {
+      "answer": "Yesterday",
+      "points": 90
+     },
+     {
+      "answer": "Come Together",
+      "points": 78
+     },
+     {
+      "answer": "Help!",
+      "points": 76
+     },
+     {
+      "answer": "Twist and Shout",
+      "points": 74
+     },
+     {
+      "answer": "Here Comes the Sun",
+      "points": 72
+     },
+     {
+      "answer": "Eleanor Rigby",
+      "points": 65
+     },
+     {
+      "answer": "Blackbird",
+      "points": 45
+     },
+     {
+      "answer": "Ticket to Ride",
+      "points": 38
+     },
+     {
+      "answer": "I Am the Walrus",
+      "points": 35
+     },
+     {
+      "answer": "Her Majesty",
+      "points": 8
+     },
+     {
+      "answer": "Being for the Benefit of Mr. Kite!",
+      "points": 6
+     },
+     {
+      "answer": "Honey Pie",
+      "points": 5
+     },
+     {
+      "answer": "Why Don't We Do It in the Road?",
+      "points": 4
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Singers and their signature songs",
+    "prompts": [
+     "Adele",
+     "Ed Sheeran",
+     "Robbie Williams",
+     "Amy Winehouse",
+     "Lewis Capaldi",
+     "Kate Bush",
+     "Sam Smith",
+     "Stormzy"
+    ],
+    "answers": [
+     {
+      "answer": "Someone Like You",
+      "points": 85
+     },
+     {
+      "answer": "Shape of You",
+      "points": 88
+     },
+     {
+      "answer": "Angels",
+      "points": 75
+     },
+     {
+      "answer": "Rehab",
+      "points": 70
+     },
+     {
+      "answer": "Someone You Loved",
+      "points": 60
+     },
+     {
+      "answer": "Wuthering Heights",
+      "points": 45
+     },
+     {
+      "answer": "Stay With Me",
+      "points": 55
+     },
+     {
+      "answer": "Vossi Bop",
+      "points": 8
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Dog breeds and where they come from",
+    "prompts": [
+     "Chihuahua",
+     "Akita",
+     "Dachshund",
+     "Beagle",
+     "Border Collie",
+     "Pug",
+     "Saluki",
+     "Keeshond"
+    ],
+    "answers": [
+     {
+      "answer": "Mexico",
+      "points": 65
+     },
+     {
+      "answer": "Japan",
+      "points": 55
+     },
+     {
+      "answer": "Germany",
+      "points": 45
+     },
+     {
+      "answer": "England",
+      "points": 40
+     },
+     {
+      "answer": "Scotland",
+      "points": 35
+     },
+     {
+      "answer": "China",
+      "points": 30
+     },
+     {
+      "answer": "Persia",
+      "points": 8
+     },
+     {
+      "answer": "The Netherlands",
+      "points": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "rounds": [
+   {
+    "kind": "list",
+    "category": "Dog breeds",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Labrador",
+      "points": 92
+     },
+     {
+      "answer": "German Shepherd",
+      "points": 85
+     },
+     {
+      "answer": "Poodle",
+      "points": 80
+     },
+     {
+      "answer": "Bulldog",
+      "points": 78
+     },
+     {
+      "answer": "Chihuahua",
+      "points": 75
+     },
+     {
+      "answer": "Beagle",
+      "points": 70
+     },
+     {
+      "answer": "Dachshund",
+      "points": 68
+     },
+     {
+      "answer": "Pug",
+      "points": 66
+     },
+     {
+      "answer": "Border Collie",
+      "points": 65
+     },
+     {
+      "answer": "Greyhound",
+      "points": 55
+     },
+     {
+      "answer": "Shar Pei",
+      "points": 30
+     },
+     {
+      "answer": "Saluki",
+      "points": 15
+     },
+     {
+      "answer": "Otterhound",
+      "points": 5
+     },
+     {
+      "answer": "Clumber Spaniel",
+      "points": 4
+     },
+     {
+      "answer": "Azawakh",
+      "points": 1
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Players on each side",
+    "prompts": [
+     "Football",
+     "Basketball",
+     "Rugby union",
+     "Baseball",
+     "Netball",
+     "Ice hockey",
+     "Rugby league",
+     "Australian rules football"
+    ],
+    "answers": [
+     {
+      "answer": "Eleven",
+      "points": 95
+     },
+     {
+      "answer": "Five",
+      "points": 85
+     },
+     {
+      "answer": "Fifteen",
+      "points": 80
+     },
+     {
+      "answer": "Nine",
+      "points": 70
+     },
+     {
+      "answer": "Seven",
+      "points": 65
+     },
+     {
+      "answer": "Six",
+      "points": 50
+     },
+     {
+      "answer": "Thirteen",
+      "points": 40
+     },
+     {
+      "answer": "Eighteen",
+      "points": 8
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "African countries",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "South Africa",
+      "points": 90
+     },
+     {
+      "answer": "Egypt",
+      "points": 88
+     },
+     {
+      "answer": "Nigeria",
+      "points": 80
+     },
+     {
+      "answer": "Kenya",
+      "points": 78
+     },
+     {
+      "answer": "Morocco",
+      "points": 75
+     },
+     {
+      "answer": "Ghana",
+      "points": 60
+     },
+     {
+      "answer": "Ethiopia",
+      "points": 55
+     },
+     {
+      "answer": "Zimbabwe",
+      "points": 58
+     },
+     {
+      "answer": "Botswana",
+      "points": 40
+     },
+     {
+      "answer": "Burkina Faso",
+      "points": 22
+     },
+     {
+      "answer": "Mauritania",
+      "points": 10
+     },
+     {
+      "answer": "Lesotho",
+      "points": 9
+     },
+     {
+      "answer": "Eswatini",
+      "points": 6
+     },
+     {
+      "answer": "Guinea-Bissau",
+      "points": 4
+     },
+     {
+      "answer": "São Tomé and Príncipe",
+      "points": 2
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Rivers and the cities they flow through",
+    "prompts": [
+     "Thames",
+     "Mersey",
+     "Tyne",
+     "Clyde",
+     "Trent",
+     "Tay",
+     "Dee",
+     "Wear"
+    ],
+    "answers": [
+     {
+      "answer": "London",
+      "points": 90
+     },
+     {
+      "answer": "Liverpool",
+      "points": 80
+     },
+     {
+      "answer": "Newcastle",
+      "points": 75
+     },
+     {
+      "answer": "Glasgow",
+      "points": 70
+     },
+     {
+      "answer": "Nottingham",
+      "points": 65
+     },
+     {
+      "answer": "Dundee",
+      "points": 55
+     },
+     {
+      "answer": "Chester",
+      "points": 30
+     },
+     {
+      "answer": "Sunderland",
+      "points": 10
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "Shakespeare plays",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Romeo and Juliet",
+      "points": 95
+     },
+     {
+      "answer": "Hamlet",
+      "points": 93
+     },
+     {
+      "answer": "Macbeth",
+      "points": 92
+     },
+     {
+      "answer": "A Midsummer Night's Dream",
+      "points": 78
+     },
+     {
+      "answer": "Othello",
+      "points": 70
+     },
+     {
+      "answer": "King Lear",
+      "points": 62
+     },
+     {
+      "answer": "Twelfth Night",
+      "points": 58
+     },
+     {
+      "answer": "Much Ado About Nothing",
+      "points": 55
+     },
+     {
+      "answer": "The Tempest",
+      "points": 50
+     },
+     {
+      "answer": "Julius Caesar",
+      "points": 48
+     },
+     {
+      "answer": "Richard III",
+      "points": 42
+     },
+     {
+      "answer": "Henry V",
+      "points": 40
+     },
+     {
+      "answer": "Cymbeline",
+      "points": 6
+     },
+     {
+      "answer": "Timon of Athens",
+      "points": 5
+     },
+     {
+      "answer": "Pericles, Prince of Tyre",
+      "points": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "rounds": [
+   {
+    "kind": "list",
+    "category": "Christmas films",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Home Alone",
+      "points": 92
+     },
+     {
+      "answer": "Elf",
+      "points": 85
+     },
+     {
+      "answer": "Love Actually",
+      "points": 82
+     },
+     {
+      "answer": "Die Hard",
+      "points": 78
+     },
+     {
+      "answer": "It's a Wonderful Life",
+      "points": 70
+     },
+     {
+      "answer": "The Muppet Christmas Carol",
+      "points": 60
+     },
+     {
+      "answer": "Miracle on 34th Street",
+      "points": 55
+     },
+     {
+      "answer": "Jingle All the Way",
+      "points": 35
+     },
+     {
+      "answer": "Arthur Christmas",
+      "points": 28
+     },
+     {
+      "answer": "Nativity!",
+      "points": 25
+     },
+     {
+      "answer": "Klaus",
+      "points": 18
+     },
+     {
+      "answer": "Rare Exports",
+      "points": 4
+     },
+     {
+      "answer": "Anna and the Apocalypse",
+      "points": 2
+     },
+     {
+      "answer": "The Ref",
+      "points": 3
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Great rugby venues",
+    "prompts": [
+     "Murrayfield",
+     "Twickenham",
+     "Stade de France",
+     "Principality Stadium",
+     "Aviva Stadium",
+     "Stadio Olimpico",
+     "Eden Park",
+     "Ellis Park"
+    ],
+    "answers": [
+     {
+      "answer": "Scotland",
+      "points": 55
+     },
+     {
+      "answer": "England",
+      "points": 60
+     },
+     {
+      "answer": "France",
+      "points": 65
+     },
+     {
+      "answer": "Wales",
+      "points": 70
+     },
+     {
+      "answer": "Ireland",
+      "points": 40
+     },
+     {
+      "answer": "Italy",
+      "points": 30
+     },
+     {
+      "answer": "New Zealand",
+      "points": 35
+     },
+     {
+      "answer": "South Africa",
+      "points": 10
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "Birds found in a British garden",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Robin",
+      "points": 90
+     },
+     {
+      "answer": "Blackbird",
+      "points": 80
+     },
+     {
+      "answer": "Blue Tit",
+      "points": 78
+     },
+     {
+      "answer": "House Sparrow",
+      "points": 72
+     },
+     {
+      "answer": "Magpie",
+      "points": 70
+     },
+     {
+      "answer": "Starling",
+      "points": 60
+     },
+     {
+      "answer": "Wren",
+      "points": 55
+     },
+     {
+      "answer": "Great Tit",
+      "points": 52
+     },
+     {
+      "answer": "Goldfinch",
+      "points": 50
+     },
+     {
+      "answer": "Chaffinch",
+      "points": 45
+     },
+     {
+      "answer": "Great Spotted Woodpecker",
+      "points": 30
+     },
+     {
+      "answer": "Long-tailed Tit",
+      "points": 28
+     },
+     {
+      "answer": "Nuthatch",
+      "points": 20
+     },
+     {
+      "answer": "Fieldfare",
+      "points": 5
+     },
+     {
+      "answer": "Treecreeper",
+      "points": 4
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "British sitcom catchphrases",
+    "prompts": [
+     "Only Fools and Horses",
+     "One Foot in the Grave",
+     "Dad's Army",
+     "Fawlty Towers",
+     "Blackadder",
+     "Little Britain",
+     "Some Mothers Do 'Ave 'Em",
+     "'Allo 'Allo!"
+    ],
+    "answers": [
+     {
+      "answer": "Lovely jubbly",
+      "points": 60
+     },
+     {
+      "answer": "I don't believe it!",
+      "points": 65
+     },
+     {
+      "answer": "Don't panic!",
+      "points": 55
+     },
+     {
+      "answer": "Don't mention the war",
+      "points": 50
+     },
+     {
+      "answer": "I have a cunning plan",
+      "points": 45
+     },
+     {
+      "answer": "Yeah, I know",
+      "points": 35
+     },
+     {
+      "answer": "Ooh Betty",
+      "points": 30
+     },
+     {
+      "answer": "Good moaning",
+      "points": 9
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Cocktails and their base spirits",
+    "prompts": [
+     "Margarita",
+     "Espresso Martini",
+     "Mojito",
+     "Bloody Mary",
+     "Old Fashioned",
+     "Aperol Spritz",
+     "Negroni",
+     "Paloma"
+    ],
+    "answers": [
+     {
+      "answer": "Tequila",
+      "points": 85
+     },
+     {
+      "answer": "Vodka",
+      "points": 72
+     },
+     {
+      "answer": "Rum",
+      "points": 78
+     },
+     {
+      "answer": "Vodka",
+      "points": 68
+     },
+     {
+      "answer": "Whisky",
+      "points": 60
+     },
+     {
+      "answer": "Prosecco",
+      "points": 55
+     },
+     {
+      "answer": "Gin",
+      "points": 50
+     },
+     {
+      "answer": "Tequila",
+      "points": 9
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "rounds": [
+   {
+    "kind": "list",
+    "category": "Premier League managers of the 2020s",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Pep Guardiola",
+      "points": 90
+     },
+     {
+      "answer": "Jürgen Klopp",
+      "points": 88
+     },
+     {
+      "answer": "José Mourinho",
+      "points": 80
+     },
+     {
+      "answer": "Mikel Arteta",
+      "points": 75
+     },
+     {
+      "answer": "Ole Gunnar Solskjær",
+      "points": 65
+     },
+     {
+      "answer": "Erik ten Hag",
+      "points": 60
+     },
+     {
+      "answer": "David Moyes",
+      "points": 58
+     },
+     {
+      "answer": "Eddie Howe",
+      "points": 55
+     },
+     {
+      "answer": "Frank Lampard",
+      "points": 50
+     },
+     {
+      "answer": "Ruben Amorim",
+      "points": 45
+     },
+     {
+      "answer": "Sean Dyche",
+      "points": 38
+     },
+     {
+      "answer": "Graham Potter",
+      "points": 35
+     },
+     {
+      "answer": "Jesse Marsch",
+      "points": 12
+     },
+     {
+      "answer": "Nathan Jones",
+      "points": 5
+     },
+     {
+      "answer": "Chris Wilder",
+      "points": 3
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Christmas songs and their singers",
+    "prompts": [
+     "All I Want for Christmas Is You",
+     "Last Christmas",
+     "Fairytale of New York",
+     "Merry Xmas Everybody",
+     "Do They Know It's Christmas?",
+     "Merry Christmas Everyone",
+     "Lonely This Christmas",
+     "Stop the Cavalry"
+    ],
+    "answers": [
+     {
+      "answer": "Mariah Carey",
+      "points": 92
+     },
+     {
+      "answer": "Wham!",
+      "points": 88
+     },
+     {
+      "answer": "The Pogues (with Kirsty MacColl)",
+      "points": 80
+     },
+     {
+      "answer": "Slade",
+      "points": 70
+     },
+     {
+      "answer": "Band Aid",
+      "points": 60
+     },
+     {
+      "answer": "Shakin' Stevens",
+      "points": 45
+     },
+     {
+      "answer": "Mud",
+      "points": 9
+     },
+     {
+      "answer": "Jona Lewie",
+      "points": 8
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "Spices",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Cinnamon",
+      "points": 85
+     },
+     {
+      "answer": "Paprika",
+      "points": 78
+     },
+     {
+      "answer": "Cumin",
+      "points": 75
+     },
+     {
+      "answer": "Turmeric",
+      "points": 72
+     },
+     {
+      "answer": "Coriander",
+      "points": 60
+     },
+     {
+      "answer": "Cardamom",
+      "points": 55
+     },
+     {
+      "answer": "Nutmeg",
+      "points": 52
+     },
+     {
+      "answer": "Saffron",
+      "points": 50
+     },
+     {
+      "answer": "Cloves",
+      "points": 48
+     },
+     {
+      "answer": "Allspice",
+      "points": 30
+     },
+     {
+      "answer": "Sumac",
+      "points": 20
+     },
+     {
+      "answer": "Za'atar",
+      "points": 15
+     },
+     {
+      "answer": "Mace",
+      "points": 12
+     },
+     {
+      "answer": "Ajwain",
+      "points": 5
+     },
+     {
+      "answer": "Grains of Paradise",
+      "points": 2
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Cartoon characters and their species",
+    "prompts": [
+     "Tom",
+     "Bugs Bunny",
+     "Sylvester",
+     "Scooby-Doo",
+     "Pink Panther",
+     "Jerry",
+     "Road Runner",
+     "Tweety Pie"
+    ],
+    "answers": [
+     {
+      "answer": "Cat",
+      "points": 92
+     },
+     {
+      "answer": "Rabbit",
+      "points": 90
+     },
+     {
+      "answer": "Cat",
+      "points": 85
+     },
+     {
+      "answer": "Great Dane",
+      "points": 80
+     },
+     {
+      "answer": "Panther",
+      "points": 75
+     },
+     {
+      "answer": "Mouse",
+      "points": 92
+     },
+     {
+      "answer": "Roadrunner",
+      "points": 60
+     },
+     {
+      "answer": "Canary",
+      "points": 10
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "ABBA singles",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Dancing Queen",
+      "points": 92
+     },
+     {
+      "answer": "Mamma Mia",
+      "points": 90
+     },
+     {
+      "answer": "Waterloo",
+      "points": 85
+     },
+     {
+      "answer": "The Winner Takes It All",
+      "points": 70
+     },
+     {
+      "answer": "Take a Chance on Me",
+      "points": 65
+     },
+     {
+      "answer": "Fernando",
+      "points": 60
+     },
+     {
+      "answer": "Knowing Me, Knowing You",
+      "points": 55
+     },
+     {
+      "answer": "Money, Money, Money",
+      "points": 50
+     },
+     {
+      "answer": "Gimme! Gimme! Gimme!",
+      "points": 48
+     },
+     {
+      "answer": "SOS",
+      "points": 45
+     },
+     {
+      "answer": "Chiquitita",
+      "points": 42
+     },
+     {
+      "answer": "When I Kissed the Teacher",
+      "points": 10
+     },
+     {
+      "answer": "Eagle",
+      "points": 8
+     },
+     {
+      "answer": "Bang-A-Boomerang",
+      "points": 4
+     },
+     {
+      "answer": "On and On and On",
+      "points": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "rounds": [
+   {
+    "kind": "list",
+    "category": "Olympic sports",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "Athletics",
+      "points": 90
+     },
+     {
+      "answer": "Swimming",
+      "points": 88
+     },
+     {
+      "answer": "Gymnastics",
+      "points": 85
+     },
+     {
+      "answer": "Cycling",
+      "points": 75
+     },
+     {
+      "answer": "Rowing",
+      "points": 70
+     },
+     {
+      "answer": "Diving",
+      "points": 72
+     },
+     {
+      "answer": "Badminton",
+      "points": 60
+     },
+     {
+      "answer": "Judo",
+      "points": 50
+     },
+     {
+      "answer": "Archery",
+      "points": 45
+     },
+     {
+      "answer": "Handball",
+      "points": 40
+     },
+     {
+      "answer": "Sailing",
+      "points": 42
+     },
+     {
+      "answer": "Equestrian",
+      "points": 38
+     },
+     {
+      "answer": "Modern Pentathlon",
+      "points": 12
+     },
+     {
+      "answer": "Sport Climbing",
+      "points": 5
+     },
+     {
+      "answer": "Breaking",
+      "points": 4
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "National dishes",
+    "prompts": [
+     "Sushi",
+     "Haggis",
+     "Paella",
+     "Moussaka",
+     "Wiener Schnitzel",
+     "Coq au Vin",
+     "Ceviche",
+     "Pho"
+    ],
+    "answers": [
+     {
+      "answer": "Japan",
+      "points": 95
+     },
+     {
+      "answer": "Scotland",
+      "points": 90
+     },
+     {
+      "answer": "Spain",
+      "points": 85
+     },
+     {
+      "answer": "Greece",
+      "points": 65
+     },
+     {
+      "answer": "Austria",
+      "points": 50
+     },
+     {
+      "answer": "France",
+      "points": 45
+     },
+     {
+      "answer": "Peru",
+      "points": 40
+     },
+     {
+      "answer": "Vietnam",
+      "points": 18
+     }
+    ]
+   },
+   {
+    "kind": "list",
+    "category": "Disney animated films",
+    "prompt": "Name anything in this category — obscure answers earn fewer points.",
+    "answers": [
+     {
+      "answer": "The Lion King",
+      "points": 95
+     },
+     {
+      "answer": "Frozen",
+      "points": 92
+     },
+     {
+      "answer": "Aladdin",
+      "points": 85
+     },
+     {
+      "answer": "Beauty and the Beast",
+      "points": 84
+     },
+     {
+      "answer": "The Little Mermaid",
+      "points": 80
+     },
+     {
+      "answer": "Snow White and the Seven Dwarfs",
+      "points": 78
+     },
+     {
+      "answer": "Encanto",
+      "points": 75
+     },
+     {
+      "answer": "Moana",
+      "points": 72
+     },
+     {
+      "answer": "Tangled",
+      "points": 65
+     },
+     {
+      "answer": "Bambi",
+      "points": 55
+     },
+     {
+      "answer": "Lilo & Stitch",
+      "points": 58
+     },
+     {
+      "answer": "Hercules",
+      "points": 40
+     },
+     {
+      "answer": "Treasure Planet",
+      "points": 8
+     },
+     {
+      "answer": "The Black Cauldron",
+      "points": 5
+     },
+     {
+      "answer": "Home on the Range",
+      "points": 3
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "TV detectives and the actors who played them",
+    "prompts": [
+     "Sherlock Holmes (BBC)",
+     "Poirot",
+     "Vera",
+     "Morse",
+     "Frost",
+     "Lewis",
+     "Wallander (BBC)",
+     "Endeavour"
+    ],
+    "answers": [
+     {
+      "answer": "Benedict Cumberbatch",
+      "points": 85
+     },
+     {
+      "answer": "David Suchet",
+      "points": 70
+     },
+     {
+      "answer": "Brenda Blethyn",
+      "points": 60
+     },
+     {
+      "answer": "John Thaw",
+      "points": 55
+     },
+     {
+      "answer": "David Jason",
+      "points": 40
+     },
+     {
+      "answer": "Kevin Whately",
+      "points": 30
+     },
+     {
+      "answer": "Kenneth Branagh",
+      "points": 9
+     },
+     {
+      "answer": "Shaun Evans",
+      "points": 20
+     }
+    ]
+   },
+   {
+    "kind": "grid",
+    "category": "Mountain ranges and their continents",
+    "prompts": [
+     "The Alps",
+     "The Himalayas",
+     "The Rockies",
+     "The Andes",
+     "The Pyrenees",
+     "The Appalachians",
+     "The Atlas Mountains",
+     "The Southern Alps"
+    ],
+    "answers": [
+     {
+      "answer": "Europe",
+      "points": 88
+     },
+     {
+      "answer": "Asia",
+      "points": 85
+     },
