@@ -36,9 +36,13 @@ const CLEAR = { r: 0, g: 0, b: 0, alpha: 0 };
 // Legacy icon: white square, cat within 84% (8% padding each side).
 await sharp(await compose(1024, 0.84, WHITE)).toFile(join(root, 'assets', 'icon.png'));
 
-// Adaptive icon layers: white background + transparent foreground with the
-// cat inside the central 60% safe zone, so circular masks never clip it.
-await sharp(await compose(1024, 1, WHITE)).toFile(join(root, 'assets', 'icon-background.png'));
+// Adaptive icon layers: PLAIN white background (no artwork - otherwise the
+// launcher draws two overlapping cats at different scales) + transparent
+// foreground with the cat inside the central 60% safe zone, so circular masks
+// never clip it.
+await sharp({
+  create: { width: 1024, height: 1024, channels: 4, background: WHITE },
+}).png().toFile(join(root, 'assets', 'icon-background.png'));
 await sharp(await compose(1024, 0.6, CLEAR)).toFile(join(root, 'assets', 'icon-foreground.png'));
 
 // Splash: white square, cat centred at 46% of the canvas.

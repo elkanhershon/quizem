@@ -109,21 +109,25 @@ button { font-family: var(--font-ui); cursor: pointer; }
   position: absolute;
   left: 0;
   bottom: 0;
-  background: #fff;
+  max-width: min(72vw, 320px);
+  background: rgba(255, 255, 255, 0.97);
   border: 2.5px solid #000;
   border-radius: 14px;
-  padding: 3px 12px 5px;
+  padding: 5px 12px 7px;
   font-family: var(--font-display);
   font-weight: 900;
   font-size: 17px;
-  line-height: 1.2;
+  line-height: 1.25;
+  text-align: center;
   color: #000;
-  white-space: nowrap;
-  opacity: 0;
-  transform: scale(0.4) rotate(-8deg);
-  transform-origin: 85% 0%;
-  animation: meowCycle 9s infinite;
+  animation: meowPop 0.45s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  transform-origin: 85% 100%;
   pointer-events: none;
+  z-index: 2;
+}
+@keyframes meowPop {
+  from { opacity: 0; transform: scale(0.3) rotate(-10deg); }
+  to { opacity: 1; transform: scale(1) rotate(-2deg); }
 }
 .meow-bubble::after {
   content: '';
@@ -137,16 +141,9 @@ button { font-family: var(--font-ui); cursor: pointer; }
   border-bottom: 2.5px solid #000;
   transform: rotate(225deg);
 }
-@keyframes meowCycle {
-  0%, 62% { opacity: 0; transform: scale(0.4) rotate(-8deg); }
-  66% { opacity: 1; transform: scale(1.08) rotate(3deg); }
-  70%, 84% { opacity: 1; transform: scale(1) rotate(-2deg); }
-  90%, 100% { opacity: 0; transform: scale(0.4) rotate(-8deg); }
-}
 @media (max-width: 620px) {
   .masthead .masthead-spacer { width: 44px; }
   .logo-img-box { width: min(100%, 300px); }
-  .meow-bubble { font-size: 14px; }
 }
 .masthead .dateline {
   font-family: var(--font-reading);
@@ -398,10 +395,10 @@ button { font-family: var(--font-ui); cursor: pointer; }
   color: var(--ink);
   border: 1px solid var(--line);
   border-radius: var(--radius-sm);
-
   font-family: var(--font-ui);
   font-size: 13px;
   font-weight: 700;
+
   padding: 6px;
   line-height: 1.2;
   transition: background 0.12s ease, transform 0.1s ease;

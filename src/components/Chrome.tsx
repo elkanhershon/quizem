@@ -1,9 +1,37 @@
-import type { ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import type { GameMeta } from '../types';
 import { HEADER_IMAGE, HEADER_EYES } from '../cats/catImages';
+import { QUOTES } from '../cats/quotes';
 import { Cat } from './Cats';
 
+function shuffledIndices(n: number): number[] {
+  const a = [...Array(n).keys()];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
 export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; showBack?: boolean; onBack?: () => void }) {
+  // The cat's speech bubble: shuffled quotes, 10 seconds each, reshuffled
+  // every time the deck runs out.
+  const [quote, setQuote] = useState(() => QUOTES[Math.floor(Math.random() * QUOTES.length)]);
+  useEffect(() => {
+    let order = shuffledIndices(QUOTES.length);
+    let i = 0;
+    setQuote(QUOTES[order[0]]);
+    const t = setInterval(() => {
+      i += 1;
+      if (i >= order.length) {
+        order = shuffledIndices(QUOTES.length);
+        i = 0;
+      }
+      setQuote(QUOTES[order[i]]);
+    }, 10000);
+    return () => clearInterval(t);
+  }, []);
+  const quoteSize = quote.length > 60 ? 12.5 : quote.length > 40 ? 14 : quote.length > 24 ? 15 : 17;
   return (
     <header className="masthead">
       <div className="masthead-row">
@@ -32,7 +60,7 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
                   }}
                 />
               ))}
-              <span className="meow-bubble">meow!</span>
+              <span key={quote} className="meow-bubble" style={{ fontSize: quoteSize }}>{quote}</span>
             </span>
           </div>
           {dateLine && <p className="dateline">{dateLine}</p>}
