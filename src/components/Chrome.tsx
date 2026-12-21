@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { GameMeta } from '../types';
 import { HEADER_IMAGE, HEADER_EYES } from '../cats/catImages';
 import { QUOTES } from '../cats/quotes';
@@ -13,44 +13,31 @@ function shuffledIndices(n: number): number[] {
   return a;
 }
 
+// Module-level shuffled deck: each page view or app open draws the next quote
+// (reshuffling when the deck runs out), so the callout only changes on
+// navigation - never on a timer - and never repeats until the deck cycles.
+let quoteDeck: number[] = [];
+let quoteDeckPos = 0;
+function nextQuote(): string {
+  if (quoteDeckPos >= quoteDeck.length) {
+    quoteDeck = shuffledIndices(QUOTES.length);
+    quoteDeckPos = 0;
+  }
+  return QUOTES[quoteDeck[quoteDeckPos++]];
+}
+
 export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; showBack?: boolean; onBack?: () => void }) {
-  // The cat's speech bubble: shuffled quotes, 10 seconds each, reshuffled
-  // every time the deck runs out. The bubble element is NEVER remounted -
-  // quotes swap via a fade, which avoids WebView compositing ghosts.
-  const [quote, setQuote] = useState(() => QUOTES[Math.floor(Math.random() * QUOTES.length)]);
-  const [showBubble, setShowBubble] = useState(true);
-  useEffect(() => {
-    let order = shuffledIndices(QUOTES.length);
-    let i = -1;
-    let fade: ReturnType<typeof setTimeout> | undefined;
-    const t = setInterval(() => {
-      setShowBubble(false);
-      fade = setTimeout(() => {
-        i += 1;
-        if (i >= order.length) {
-          order = shuffledIndices(QUOTES.length);
-          i = 0;
-        }
-        setQuote(QUOTES[order[i]]);
-        setShowBubble(true);
-      }, 260);
-    }, 10000);
-    return () => {
-      clearInterval(t);
-      if (fade) clearTimeout(fade);
-    };
-  }, []);
+  const [quote] = useState(nextQuote);
   const lenClass = quote.length > 60 ? ' len-xl' : quote.length > 40 ? ' len-l' : quote.length > 24 ? ' len-m' : '';
   return (
     <header className="masthead">
       <div className="masthead-row">
-        {showBack ? (
-          <button className="back-link" onClick={onBack}>← All games</button>
-        ) : <span className="masthead-spacer" />}
+        <span className="masthead-spacer" />
+        {showBack && <button className="back-link" onClick={onBack}>← All games</button>}
         <div className="wordmark">
           <div className="logo-cat-wrap">
             <span className="logo-bubble-slot">
-              <span className={'meow-bubble' + lenClass + (showBubble ? '' : ' meow-hidden')}>{quote}</span>
+              <span className={'meow-bubble' + lenClass}>{quote}</span>
             </span>
             <span className="logo-img-box">
               <span className="logo-img-inner">

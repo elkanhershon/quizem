@@ -74,8 +74,12 @@ button { font-family: var(--font-ui); cursor: pointer; }
   margin: 0 auto;
   gap: 12px;
   padding-bottom: 10px;
+  position: relative;
 }
 .masthead .back-link {
+  position: absolute; /* floats over the left spacer so every page's banner lays out identically */
+  left: 16px;
+  bottom: 10px;
   font-family: var(--font-ui);
   font-size: 12px;
   font-weight: 600;
@@ -394,11 +398,11 @@ button { font-family: var(--font-ui); cursor: pointer; }
 /* ---- archive + stats ---- */
 .archive-list { display: grid; gap: 8px; }
 .archive-row {
+
   display: flex; justify-content: space-between; align-items: center;
   background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm);
   padding: 13px 16px; font-family: var(--font-ui); font-size: 14.5px;
 }
-
 .archive-row .score { font-family: var(--font-display); font-weight: 800; font-size: 17px; color: var(--ink); }
 .stat-chips { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
 .stat-chip { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 12px 16px; text-align: center; flex: 1; min-width: 90px; box-shadow: var(--shadow); }
