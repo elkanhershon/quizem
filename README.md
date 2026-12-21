@@ -59,4 +59,4 @@ Every push to `main`:
 
 ## Credits
 
-- Puzzle icons: [OpenMoji](https://openmoji.org) black-variant SVGs, licensed CC BY-SA 4.0.
+- Puzzle icons: hand-drawn artwork supplied by the site owner, embedded as data URIs (see `scripts/process-user-icons.mjs`).
