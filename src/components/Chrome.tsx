@@ -12,26 +12,28 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
         ) : <span className="masthead-spacer" />}
         <div className="wordmark">
           <div className="logo-cat-wrap">
-            <img
-              className="masthead-img"
-              src={HEADER_IMAGE}
-              alt="Quiz'Em – Quizzes for Em."
-              draggable={false}
-            />
-            {HEADER_EYES.map((e, i) => (
-              <span
-                key={i}
-                className="eyelid"
-                style={{
-                  left: `${e.x}%`,
-                  top: `${e.y}%`,
-                  width: `${e.rx * 2}%`,
-                  height: `${e.ry * 2}%`,
-                  animationDelay: `${i * 0.08}s`,
-                }}
-              />
-            ))}
             <span className="meow-bubble">meow!</span>
+            <span className="logo-img-box">
+              <img
+                className="masthead-img"
+                src={HEADER_IMAGE}
+                alt="Quiz'Em – Quizzes for Em."
+                draggable={false}
+              />
+              {HEADER_EYES.map((e, i) => (
+                <span
+                  key={i}
+                  className="eyelid"
+                  style={{
+                    left: `${e.x}%`,
+                    top: `${e.y}%`,
+                    width: `${e.rx * 2}%`,
+                    height: `${e.ry * 2}%`,
+                    animationDelay: `${i * 0.08}s`,
+                  }}
+                />
+              ))}
+            </span>
           </div>
           {dateLine && <p className="dateline">{dateLine}</p>}
         </div>
