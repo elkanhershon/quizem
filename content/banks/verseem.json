@@ -2096,5 +2096,1268 @@
    "burns"
   ],
   "work": "Up in the Morning Early"
+ },
+ {
+  "passage": "You are the ____ queen, young and sweet only seventeen",
+  "answer": "dancing",
+  "accept": [],
+  "poet": "ABBA",
+  "poetAccept": [
+   "abba"
+  ],
+  "work": "Dancing Queen"
+ },
+ {
+  "passage": "Mamma ____, here I go again",
+  "answer": "mia",
+  "accept": [],
+  "poet": "ABBA",
+  "poetAccept": [
+   "abba"
+  ],
+  "work": "Mamma Mia"
+ },
+ {
+  "passage": "Ah, ha, ha, ha, stayin' ____",
+  "answer": "alive",
+  "accept": [],
+  "poet": "Bee Gees",
+  "poetAccept": [
+   "bee gees",
+   "the bee gees"
+  ],
+  "work": "Stayin' Alive"
+ },
+ {
+  "passage": "We can be ____, just for one day",
+  "answer": "heroes",
+  "accept": [],
+  "poet": "David Bowie",
+  "poetAccept": [
+   "bowie",
+   "david bowie"
+  ],
+  "work": "Heroes"
+ },
+ {
+  "passage": "Thunder only happens when it's ____",
+  "answer": "raining",
+  "accept": [],
+  "poet": "Fleetwood Mac",
+  "poetAccept": [
+   "fleetwood mac"
+  ],
+  "work": "Dreams"
+ },
+ {
+  "passage": "And you can tell everybody this is your ____",
+  "answer": "song",
+  "accept": [],
+  "poet": "Elton John",
+  "poetAccept": [
+   "elton john",
+   "elton"
+  ],
+  "work": "Your Song"
+ },
+ {
+  "passage": "Imagine all the ____, living life in peace",
+  "answer": "people",
+  "accept": [],
+  "poet": "John Lennon",
+  "poetAccept": [
+   "john lennon",
+   "lennon"
+  ],
+  "work": "Imagine"
+ },
+ {
+  "passage": "No woman, no ____",
+  "answer": "cry",
+  "accept": [],
+  "poet": "Bob Marley",
+  "poetAccept": [
+   "bob marley",
+   "marley"
+  ],
+  "work": "No Woman, No Cry"
+ },
+ {
+  "passage": "I will survive, as long as I know how to ____",
+  "answer": "love",
+  "accept": [],
+  "poet": "Gloria Gaynor",
+  "poetAccept": [
+   "gloria gaynor"
+  ],
+  "work": "I Will Survive"
+ },
+ {
+  "passage": "Welcome to the Hotel ____",
+  "answer": "California",
+  "accept": [
+   "california"
+  ],
+  "poet": "Eagles",
+  "poetAccept": [
+   "eagles",
+   "the eagles"
+  ],
+  "work": "Hotel California"
+ },
+ {
+  "passage": "Baby, we were born to ____",
+  "answer": "run",
+  "accept": [],
+  "poet": "Bruce Springsteen",
+  "poetAccept": [
+   "bruce springsteen",
+   "springsteen"
+  ],
+  "work": "Born to Run"
+ },
+ {
+  "passage": "We will, we will ____ you",
+  "answer": "rock",
+  "accept": [],
+  "poet": "Queen",
+  "poetAccept": [
+   "queen"
+  ],
+  "work": "We Will Rock You"
+ },
+ {
+  "passage": "I'm begging of you, please don't take my ____",
+  "answer": "man",
+  "accept": [],
+  "poet": "Dolly Parton",
+  "poetAccept": [
+   "dolly parton",
+   "dolly"
+  ],
+  "work": "Jolene"
+ },
+ {
+  "passage": "Very superstitious, writing's on the ____",
+  "answer": "wall",
+  "accept": [],
+  "poet": "Stevie Wonder",
+  "poetAccept": [
+   "stevie wonder"
+  ],
+  "work": "Superstition"
+ },
+ {
+  "passage": "Billie Jean is not my ____",
+  "answer": "lover",
+  "accept": [],
+  "poet": "Michael Jackson",
+  "poetAccept": [
+   "michael jackson",
+   "jackson"
+  ],
+  "work": "Billie Jean"
+ },
+ {
+  "passage": "'Cause this is ____ night",
+  "answer": "thriller",
+  "accept": [],
+  "poet": "Michael Jackson",
+  "poetAccept": [
+   "michael jackson",
+   "jackson"
+  ],
+  "work": "Thriller"
+ },
+ {
+  "passage": "Like a ____, touched for the very first time",
+  "answer": "virgin",
+  "accept": [],
+  "poet": "Madonna",
+  "poetAccept": [
+   "madonna"
+  ],
+  "work": "Like a Virgin"
+ },
+ {
+  "passage": "This is what it sounds like when ____ cry",
+  "answer": "doves",
+  "accept": [],
+  "poet": "Prince",
+  "poetAccept": [
+   "prince"
+  ],
+  "work": "When Doves Cry"
+ },
+ {
+  "passage": "Girls just want to have ____",
+  "answer": "fun",
+  "accept": [],
+  "poet": "Cyndi Lauper",
+  "poetAccept": [
+   "cyndi lauper"
+  ],
+  "work": "Girls Just Want to Have Fun"
+ },
+ {
+  "passage": "We're halfway there, livin' on a ____",
+  "answer": "prayer",
+  "accept": [],
+  "poet": "Bon Jovi",
+  "poetAccept": [
+   "bon jovi"
+  ],
+  "work": "Livin' on a Prayer"
+ },
+ {
+  "passage": "Sweet child o' ____",
+  "answer": "mine",
+  "accept": [],
+  "poet": "Guns N' Roses",
+  "poetAccept": [
+   "guns n' roses",
+   "guns and roses",
+   "gnr"
+  ],
+  "work": "Sweet Child o' Mine"
+ },
+ {
+  "passage": "With or ____ you",
+  "answer": "without",
+  "accept": [],
+  "poet": "U2",
+  "poetAccept": [
+   "u2"
+  ],
+  "work": "With or Without You"
+ },
+ {
+  "passage": "Every breath you ____",
+  "answer": "take",
+  "accept": [],
+  "poet": "The Police",
+  "poetAccept": [
+   "the police",
+   "police",
+   "sting"
+  ],
+  "work": "Every Breath You Take"
+ },
+ {
+  "passage": "I'm never gonna ____ again",
+  "answer": "dance",
+  "accept": [],
+  "poet": "George Michael",
+  "poetAccept": [
+   "george michael"
+  ],
+  "work": "Careless Whisper"
+ },
+ {
+  "passage": "Last Christmas, I gave you my ____",
+  "answer": "heart",
+  "accept": [],
+  "poet": "Wham!",
+  "poetAccept": [
+   "wham",
+   "wham!"
+  ],
+  "work": "Last Christmas"
+ },
+ {
+  "passage": "It's the eye of the ____",
+  "answer": "tiger",
+  "accept": [],
+  "poet": "Survivor",
+  "poetAccept": [
+   "survivor"
+  ],
+  "work": "Eye of the Tiger"
+ },
+ {
+  "passage": "Never gonna give you ____",
+  "answer": "up",
+  "accept": [],
+  "poet": "Rick Astley",
+  "poetAccept": [
+   "rick astley"
+  ],
+  "work": "Never Gonna Give You Up"
+ },
+ {
+  "passage": "Sweet dreams are made of ____",
+  "answer": "this",
+  "accept": [],
+  "poet": "Eurythmics",
+  "poetAccept": [
+   "eurythmics",
+   "annie lennox"
+  ],
+  "work": "Sweet Dreams (Are Made of This)"
+ },
+ {
+  "passage": "Don't you forget about ____",
+  "answer": "me",
+  "accept": [],
+  "poet": "Simple Minds",
+  "poetAccept": [
+   "simple minds"
+  ],
+  "work": "Don't You (Forget About Me)"
+ },
+ {
+  "passage": "I would walk 500 ____",
+  "answer": "miles",
+  "accept": [],
+  "poet": "The Proclaimers",
+  "poetAccept": [
+   "the proclaimers",
+   "proclaimers"
+  ],
+  "work": "I'm Gonna Be (500 Miles)"
+ },
+ {
+  "passage": "Everybody wants to rule the ____",
+  "answer": "world",
+  "accept": [],
+  "poet": "Tears for Fears",
+  "poetAccept": [
+   "tears for fears"
+  ],
+  "work": "Everybody Wants to Rule the World"
+ },
+ {
+  "passage": "And if I only could, I'd make a ____ with God",
+  "answer": "deal",
+  "accept": [],
+  "poet": "Kate Bush",
+  "poetAccept": [
+   "kate bush"
+  ],
+  "work": "Running Up That Hill"
+ },
+ {
+  "passage": "With the lights out, it's less ____",
+  "answer": "dangerous",
+  "accept": [],
+  "poet": "Nirvana",
+  "poetAccept": [
+   "nirvana"
+  ],
+  "work": "Smells Like Teen Spirit"
+ },
+ {
+  "passage": "And all the roads we have to walk are ____",
+  "answer": "winding",
+  "accept": [],
+  "poet": "Oasis",
+  "poetAccept": [
+   "oasis"
+  ],
+  "work": "Wonderwall"
+ },
+ {
+  "passage": "Don't look back in ____",
+  "answer": "anger",
+  "accept": [],
+  "poet": "Oasis",
+  "poetAccept": [
+   "oasis"
+  ],
+  "work": "Don't Look Back in Anger"
+ },
+ {
+  "passage": "Tender is the ____",
+  "answer": "night",
+  "accept": [],
+  "poet": "Blur",
+  "poetAccept": [
+   "blur"
+  ],
+  "work": "Tender"
+ },
+ {
+  "passage": "I want to live like ____ people",
+  "answer": "common",
+  "accept": [],
+  "poet": "Pulp",
+  "poetAccept": [
+   "pulp"
+  ],
+  "work": "Common People"
+ },
+ {
+  "passage": "I'm a ____, I'm a weirdo",
+  "answer": "creep",
+  "accept": [],
+  "poet": "Radiohead",
+  "poetAccept": [
+   "radiohead"
+  ],
+  "work": "Creep"
+ },
+ {
+  "passage": "I'll tell you what I want, what I really, really ____",
+  "answer": "want",
+  "accept": [],
+  "poet": "Spice Girls",
+  "poetAccept": [
+   "spice girls",
+   "the spice girls"
+  ],
+  "work": "Wannabe"
+ },
+ {
+  "passage": "My loneliness is killing ____",
+  "answer": "me",
+  "accept": [],
+  "poet": "Britney Spears",
+  "poetAccept": [
+   "britney spears",
+   "britney"
+  ],
+  "work": "...Baby One More Time"
+ },
+ {
+  "passage": "And through it all, she offers me ____",
+  "answer": "protection",
+  "accept": [],
+  "poet": "Robbie Williams",
+  "poetAccept": [
+   "robbie williams"
+  ],
+  "work": "Angels"
+ },
+ {
+  "passage": "'Cause it's a bitter sweet ____",
+  "answer": "symphony",
+  "accept": [],
+  "poet": "The Verve",
+  "poetAccept": [
+   "the verve",
+   "verve"
+  ],
+  "work": "Bitter Sweet Symphony"
+ },
+ {
+  "passage": "He won the lottery and died the next ____",
+  "answer": "day",
+  "accept": [],
+  "poet": "Alanis Morissette",
+  "poetAccept": [
+   "alanis morissette",
+   "alanis"
+  ],
+  "work": "Ironic"
+ },
+ {
+  "passage": "Do you have the time to listen to me ____",
+  "answer": "whine",
+  "accept": [],
+  "poet": "Green Day",
+  "poetAccept": [
+   "green day"
+  ],
+  "work": "Basket Case"
+ },
+ {
+  "passage": "Near, far, wherever you ____",
+  "answer": "are",
+  "accept": [],
+  "poet": "Celine Dion",
+  "poetAccept": [
+   "celine dion",
+   "celine"
+  ],
+  "work": "My Heart Will Go On"
+ },
+ {
+  "passage": "All I want for Christmas is ____",
+  "answer": "you",
+  "accept": [],
+  "poet": "Mariah Carey",
+  "poetAccept": [
+   "mariah carey",
+   "mariah"
+  ],
+  "work": "All I Want for Christmas Is You"
+ },
+ {
+  "passage": "I will always love ____",
+  "answer": "you",
+  "accept": [],
+  "poet": "Whitney Houston",
+  "poetAccept": [
+   "whitney houston",
+   "whitney",
+   "dolly parton",
+   "dolly"
+  ],
+  "work": "I Will Always Love You"
+ },
+ {
+  "passage": "As I walk through the valley of the shadow of ____",
+  "answer": "death",
+  "accept": [],
+  "poet": "Coolio",
+  "poetAccept": [
+   "coolio"
+  ],
+  "work": "Gangsta's Paradise"
+ },
+ {
+  "passage": "Now this is a story all about how my life got flipped, turned upside ____",
+  "answer": "down",
+  "accept": [],
+  "poet": "Will Smith",
+  "poetAccept": [
+   "will smith",
+   "the fresh prince"
+  ],
+  "work": "The Fresh Prince of Bel-Air"
+ },
+ {
+  "passage": "It was all a ____",
+  "answer": "dream",
+  "accept": [],
+  "poet": "The Notorious B.I.G.",
+  "poetAccept": [
+   "the notorious big",
+   "notorious big",
+   "biggie",
+   "biggie smalls"
+  ],
+  "work": "Juicy"
+ },
+ {
+  "passage": "I don't want no ____",
+  "answer": "scrubs",
+  "accept": [],
+  "poet": "TLC",
+  "poetAccept": [
+   "tlc"
+  ],
+  "work": "No Scrubs"
+ },
+ {
+  "passage": "The best thing about being a woman is the prerogative to have a little ____",
+  "answer": "fun",
+  "accept": [],
+  "poet": "Shania Twain",
+  "poetAccept": [
+   "shania twain",
+   "shania"
+  ],
+  "work": "Man! I Feel Like a Woman"
+ },
+ {
+  "passage": "Do you believe in life after ____?",
+  "answer": "love",
+  "accept": [],
+  "poet": "Cher",
+  "poetAccept": [
+   "cher"
+  ],
+  "work": "Believe"
+ },
+ {
+  "passage": "I can't get no ____",
+  "answer": "sleep",
+  "accept": [],
+  "poet": "Faithless",
+  "poetAccept": [
+   "faithless"
+  ],
+  "work": "Insomnia"
+ },
+ {
+  "passage": "Love, love is a ____",
+  "answer": "verb",
+  "accept": [],
+  "poet": "Massive Attack",
+  "poetAccept": [
+   "massive attack"
+  ],
+  "work": "Teardrop"
+ },
+ {
+  "passage": "Why does it always rain on ____?",
+  "answer": "me",
+  "accept": [],
+  "poet": "Travis",
+  "poetAccept": [
+   "travis"
+  ],
+  "work": "Why Does It Always Rain on Me?"
+ },
+ {
+  "passage": "Libraries gave us ____",
+  "answer": "power",
+  "accept": [],
+  "poet": "Manic Street Preachers",
+  "poetAccept": [
+   "manic street preachers",
+   "manics"
+  ],
+  "work": "A Design for Life"
+ },
+ {
+  "passage": "Nothing compares, nothing compares to ____",
+  "answer": "you",
+  "accept": [],
+  "poet": "Sinéad O'Connor",
+  "poetAccept": [
+   "sinéad o'connor",
+   "sinead o'connor",
+   "sinead o connor"
+  ],
+  "work": "Nothing Compares 2 U"
+ },
+ {
+  "passage": "Friday I'm in ____",
+  "answer": "love",
+  "accept": [],
+  "poet": "The Cure",
+  "poetAccept": [
+   "the cure",
+   "cure"
+  ],
+  "work": "Friday I'm in Love"
+ },
+ {
+  "passage": "So close, no matter how ____",
+  "answer": "far",
+  "accept": [],
+  "poet": "Metallica",
+  "poetAccept": [
+   "metallica"
+  ],
+  "work": "Nothing Else Matters"
+ },
+ {
+  "passage": "Turn the lights off, carry me ____",
+  "answer": "home",
+  "accept": [],
+  "poet": "Blink-182",
+  "poetAccept": [
+   "blink-182",
+   "blink 182",
+   "blink"
+  ],
+  "work": "All the Small Things"
+ },
+ {
+  "passage": "My tea's gone cold, I'm wondering why I got out of ____ at all",
+  "answer": "bed",
+  "accept": [],
+  "poet": "Dido",
+  "poetAccept": [
+   "dido"
+  ],
+  "work": "Thank You"
+ },
+ {
+  "passage": "Look at the ____, look how they shine for you",
+  "answer": "stars",
+  "accept": [],
+  "poet": "Coldplay",
+  "poetAccept": [
+
+   "coldplay"
+  ],
+  "work": "Yellow"
+ },
+ {
+  "passage": "I used to rule the ____",
+  "answer": "world",
+  "accept": [],
+  "poet": "Coldplay",
+  "poetAccept": [
+   "coldplay"
+  ],
+  "work": "Viva la Vida"
+ },
+ {
+  "passage": "Boy, your loving is all I ____",
+  "answer": "think about",
+  "accept": [
+   "think of"
+  ],
+  "poet": "Kylie Minogue",
+  "poetAccept": [
+   "kylie minogue",
+   "kylie"
+  ],
+  "work": "Can't Get You Out of My Head"
+ },
+ {
+  "passage": "With a taste of your lips, I'm on a ____",
+  "answer": "ride",
+  "accept": [],
+  "poet": "Britney Spears",
+  "poetAccept": [
+   "britney spears",
+   "britney"
+  ],
+  "work": "Toxic"
+ },
+ {
+  "passage": "Your love's got me looking so crazy right ____",
+  "answer": "now",
+  "accept": [],
+  "poet": "Beyoncé",
+  "poetAccept": [
+   "beyonce",
+   "beyoncé"
+  ],
+  "work": "Crazy in Love"
+ },
+ {
+  "passage": "If you liked it, then you shoulda put a ____ on it",
+  "answer": "ring",
+  "accept": [],
+  "poet": "Beyoncé",
+  "poetAccept": [
+   "beyonce",
+   "beyoncé"
+  ],
+  "work": "Single Ladies (Put a Ring on It)"
+ },
+ {
+  "passage": "Shake it like a Polaroid ____",
+  "answer": "picture",
+  "accept": [],
+  "poet": "Outkast",
+  "poetAccept": [
+   "outkast"
+  ],
+  "work": "Hey Ya!"
+ },
+ {
+  "passage": "I put my thing down, flip it and ____",
+  "answer": "reverse",
+  "accept": [],
+  "poet": "Missy Elliott",
+  "poetAccept": [
+   "missy elliott",
+   "missy"
+  ],
+  "work": "Work It"
+ },
+ {
+  "passage": "You better lose yourself in the ____",
+  "answer": "music",
+  "accept": [],
+  "poet": "Eminem",
+  "poetAccept": [
+   "eminem"
+  ],
+  "work": "Lose Yourself"
+ },
+ {
+  "passage": "I'm gonna fight 'em off, a seven nation ____",
+  "answer": "army",
+  "accept": [],
+  "poet": "The White Stripes",
+  "poetAccept": [
+   "the white stripes",
+   "white stripes"
+  ],
+  "work": "Seven Nation Army"
+ },
+ {
+  "passage": "Jealousy, turning saints into the ____",
+  "answer": "sea",
+  "accept": [],
+  "poet": "The Killers",
+  "poetAccept": [
+   "the killers",
+   "killers"
+  ],
+  "work": "Mr. Brightside"
+ },
+ {
+  "passage": "I say, take me out, I say, take me out, take me out ____",
+  "answer": "tonight",
+  "accept": [],
+  "poet": "Franz Ferdinand",
+  "poetAccept": [
+   "franz ferdinand"
+  ],
+  "work": "Take Me Out"
+ },
+ {
+  "passage": "They tried to make me go to ____, I said no, no, no",
+  "answer": "rehab",
+  "accept": [],
+  "poet": "Amy Winehouse",
+  "poetAccept": [
+   "amy winehouse",
+   "amy"
+  ],
+  "work": "Rehab"
+ },
+ {
+  "passage": "If I lay here, would you lie with me and forget the ____",
+  "answer": "world",
+  "accept": [],
+  "poet": "Snow Patrol",
+  "poetAccept": [
+   "snow patrol"
+  ],
+  "work": "Chasing Cars"
+ },
+ {
+  "passage": "Can't read my poker ____",
+  "answer": "face",
+  "accept": [],
+  "poet": "Lady Gaga",
+  "poetAccept": [
+   "lady gaga",
+   "gaga"
+  ],
+  "work": "Poker Face"
+ },
+ {
+  "passage": "Romeo, take me somewhere we can be ____",
+  "answer": "alone",
+  "accept": [],
+  "poet": "Taylor Swift",
+  "poetAccept": [
+   "taylor swift",
+   "taylor"
+  ],
+  "work": "Love Story"
+ },
+ {
+  "passage": "I tried so hard and got so far, but in the end it doesn't even ____",
+  "answer": "matter",
+  "accept": [],
+  "poet": "Linkin Park",
+  "poetAccept": [
+   "linkin park"
+  ],
+  "work": "In the End"
+ },
+ {
+  "passage": "These streets will make you feel brand ____",
+  "answer": "new",
+  "accept": [],
+  "poet": "Jay-Z ft. Alicia Keys",
+  "poetAccept": [
+   "jay-z",
+   "jay z",
+   "alicia keys",
+   "jay-z ft. alicia keys"
+  ],
+  "work": "Empire State of Mind"
+ },
+ {
+  "passage": "I got a ____ feeling",
+  "answer": "good",
+  "accept": [],
+  "poet": "Black Eyed Peas",
+  "poetAccept": [
+   "the black eyed peas",
+   "black eyed peas",
+   "bep"
+  ],
+  "work": "I Gotta Feeling"
+ },
+ {
+  "passage": "We could have had it ____",
+  "answer": "all",
+  "accept": [],
+  "poet": "Adele",
+  "poetAccept": [
+   "adele"
+  ],
+  "work": "Rolling in the Deep"
+ },
+ {
+  "passage": "I'm in love with the shape of ____",
+  "answer": "you",
+  "accept": [],
+  "poet": "Ed Sheeran",
+  "poetAccept": [
+   "ed sheeran",
+   "ed"
+  ],
+  "work": "Shape of You"
+ },
+ {
+  "passage": "And the haters gonna hate, hate, hate, hate, ____",
+  "answer": "hate",
+  "accept": [],
+  "poet": "Taylor Swift",
+  "poetAccept": [
+   "taylor swift",
+   "taylor"
+  ],
+  "work": "Shake It Off"
+ },
+ {
+  "passage": "Devils roll the dice, angels roll their ____",
+  "answer": "eyes",
+  "accept": [],
+  "poet": "Taylor Swift",
+  "poetAccept": [
+   "taylor swift",
+   "taylor"
+  ],
+  "work": "Cruel Summer"
+ },
+ {
+  "passage": "Tastes like strawberries on a summer ____",
+  "answer": "evening",
+  "accept": [],
+  "poet": "Harry Styles",
+  "poetAccept": [
+   "harry styles",
+   "harry"
+  ],
+  "work": "Watermelon Sugar"
+ },
+ {
+  "passage": "Don't show up, don't come out, don't start caring about me ____",
+  "answer": "now",
+  "accept": [],
+  "poet": "Dua Lipa",
+  "poetAccept": [
+   "dua lipa",
+   "dua"
+  ],
+  "work": "Don't Start Now"
+ },
+ {
+  "passage": "You used to call me on my ____",
+  "answer": "cell phone",
+  "accept": [
+   "cellphone",
+   "cell"
+  ],
+  "poet": "Drake",
+  "poetAccept": [
+   "drake"
+  ],
+  "work": "Hotline Bling"
+ },
+ {
+  "passage": "Sit down, be ____",
+  "answer": "humble",
+  "accept": [],
+  "poet": "Kendrick Lamar",
+  "poetAccept": [
+   "kendrick lamar",
+   "kendrick"
+  ],
+  "work": "HUMBLE."
+ },
+ {
+  "passage": "We found love in a hopeless ____",
+  "answer": "place",
+  "accept": [],
+  "poet": "Rihanna",
+  "poetAccept": [
+   "rihanna"
+  ],
+  "work": "We Found Love"
+ },
+ {
+  "passage": "I said, ooh, I'm blinded by the ____",
+  "answer": "lights",
+  "accept": [],
+  "poet": "The Weeknd",
+  "poetAccept": [
+   "the weeknd",
+   "weeknd"
+  ],
+  "work": "Blinding Lights"
+ },
+ {
+  "passage": "This hit, that ice cold, Michelle Pfeiffer, that white ____",
+  "answer": "gold",
+  "accept": [],
+  "poet": "Mark Ronson ft. Bruno Mars",
+  "poetAccept": [
+   "mark ronson",
+   "bruno mars",
+   "mark ronson ft. bruno mars"
+  ],
+  "work": "Uptown Funk"
+ },
+ {
+  "passage": "Tell me something, girl, are you happy in this modern ____?",
+  "answer": "world",
+  "accept": [],
+  "poet": "Lady Gaga",
+  "poetAccept": [
+   "lady gaga",
+   "gaga"
+  ],
+  "work": "Shallow"
+ },
+ {
+  "passage": "I got the eye of the ____",
+  "answer": "tiger",
+  "accept": [],
+  "poet": "Katy Perry",
+  "poetAccept": [
+   "katy perry",
+   "katy"
+  ],
+  "work": "Roar"
+ },
+ {
+  "passage": "Clap along if you feel like a room without a ____",
+  "answer": "roof",
+  "accept": [],
+  "poet": "Pharrell Williams",
+  "poetAccept": [
+   "pharrell williams",
+   "pharrell"
+  ],
+  "work": "Happy"
+ },
+ {
+  "passage": "So wake me up when it's all ____",
+  "answer": "over",
+  "accept": [],
+  "poet": "Avicii",
+  "poetAccept": [
+   "avicii"
+  ],
+  "work": "Wake Me Up"
+ },
+ {
+  "passage": "We're up all night to get ____",
+  "answer": "lucky",
+  "accept": [],
+  "poet": "Daft Punk",
+  "poetAccept": [
+   "daft punk"
+  ],
+  "work": "Get Lucky"
+ },
+ {
+  "passage": "Do I wanna know, if this feeling flows both ____?",
+  "answer": "ways",
+  "accept": [],
+  "poet": "Arctic Monkeys",
+  "poetAccept": [
+   "arctic monkeys"
+  ],
+  "work": "Do I Wanna Know?"
+ },
+ {
+  "passage": "I need somebody to ____",
+  "answer": "heal",
+  "accept": [],
+  "poet": "Lewis Capaldi",
+  "poetAccept": [
+   "lewis capaldi",
+   "lewis"
+  ],
+  "work": "Someone You Loved"
+ },
+ {
+  "passage": "Before you go, was there something I could've ____?",
+  "answer": "said",
+  "accept": [],
+  "poet": "Lewis Capaldi",
+  "poetAccept": [
+   "lewis capaldi",
+   "lewis"
+  ],
+  "work": "Before You Go"
+ },
+ {
+  "passage": "I am not your ____",
+  "answer": "mother",
+  "accept": [],
+  "poet": "CHVRCHES",
+  "poetAccept": [
+   "chvrches"
+  ],
+  "work": "The Mother We Share"
+ },
+ {
+  "passage": "I love it when you call me ____",
+  "answer": "señorita",
+  "accept": [
+   "senorita"
+  ],
+  "poet": "Shawn Mendes & Camila Cabello",
+  "poetAccept": [
+   "shawn mendes",
+   "camila cabello",
+   "shawn mendes & camila cabello"
+  ],
+  "work": "Señorita"
+ },
+ {
+  "passage": "Kiss me hard before you go, summertime ____",
+  "answer": "sadness",
+  "accept": [],
+  "poet": "Lana Del Rey",
+  "poetAccept": [
+   "lana del rey",
+   "lana"
+  ],
+  "work": "Summertime Sadness"
+ },
+ {
+  "passage": "Pasito a pasito, suave ____",
+  "answer": "suavecito",
+  "accept": [],
+  "poet": "Luis Fonsi ft. Daddy Yankee",
+  "poetAccept": [
+   "luis fonsi",
+   "daddy yankee",
+   "luis fonsi ft. daddy yankee"
+  ],
+  "work": "Despacito"
+ },
+ {
+  "passage": "Oppan Gangnam ____",
+  "answer": "style",
+  "accept": [],
+  "poet": "PSY",
+  "poetAccept": [
+   "psy"
+  ],
+  "work": "Gangnam Style"
+ },
+ {
+  "passage": "Hate to think about you with somebody ____",
+  "answer": "else",
+  "accept": [],
+  "poet": "The 1975",
+  "poetAccept": [
+   "the 1975",
+   "1975"
+  ],
+  "work": "Somebody Else"
+ },
+ {
+  "passage": "It's me, hi, I'm the problem, it's ____",
+  "answer": "me",
+  "accept": [],
+  "poet": "Taylor Swift",
+  "poetAccept": [
+   "taylor swift",
+   "taylor"
+  ],
+  "work": "Anti-Hero"
+ },
+ {
+  "passage": "You know it's not the same as it ____",
+  "answer": "was",
+  "accept": [],
+  "poet": "Harry Styles",
+  "poetAccept": [
+   "harry styles",
+   "harry"
+  ],
+  "work": "As It Was"
+ },
+ {
+  "passage": "Birds of a feather, we should stick ____",
+  "answer": "together",
+  "accept": [],
+  "poet": "Billie Eilish",
+  "poetAccept": [
+   "billie eilish",
+   "billie"
+  ],
+  "work": "Birds of a Feather"
+ },
+ {
+  "passage": "I got my driver's ____ last week",
+  "answer": "license",
+  "accept": [
+   "licence"
+  ],
+  "poet": "Olivia Rodrigo",
+  "poetAccept": [
+   "olivia rodrigo",
+   "olivia"
+  ],
+  "work": "drivers license"
+ },
+ {
+  "passage": "Well good for ____, you look happy and healthy",
+  "answer": "you",
+  "accept": [],
+  "poet": "Olivia Rodrigo",
+  "poetAccept": [
+   "olivia rodrigo",
+   "olivia"
+  ],
+  "work": "good 4 u"
+ },
+ {
+  "passage": "I can buy myself ____",
+  "answer": "flowers",
+  "accept": [],
+  "poet": "Miley Cyrus",
+  "poetAccept": [
+   "miley cyrus",
+   "miley"
+  ],
+  "work": "Flowers"
+ },
+ {
+  "passage": "Watch me bring the fire and set the night ____",
+  "answer": "alight",
+  "accept": [],
+  "poet": "BTS",
+  "poetAccept": [
+   "bts",
+   "bangtan boys"
+  ],
+  "work": "Dynamite"
+ },
+ {
+  "passage": "Smooth like ____",
+  "answer": "butter",
+  "accept": [],
+  "poet": "BTS",
+  "poetAccept": [
+   "bts",
+   "bangtan boys"
+  ],
+  "work": "Butter"
+ },
+ {
+  "passage": "Me porto ____, ¿qué te pasa?",
+  "answer": "bonito",
+  "accept": [],
+  "poet": "Bad Bunny",
+  "poetAccept": [
+   "bad bunny"
+  ],
+  "work": "Me Porto Bonito"
+ },
+ {
+  "passage": "Sometimes, all I think about is ____",
+  "answer": "you",
+  "accept": [],
+  "poet": "Glass Animals",
+  "poetAccept": [
+   "glass animals"
+  ],
+  "work": "Heat Waves"
+ },
+ {
+  "passage": "That's that me ____",
+  "answer": "espresso",
+  "accept": [],
+  "poet": "Sabrina Carpenter",
+  "poetAccept": [
+   "sabrina carpenter",
+   "sabrina"
+  ],
+  "work": "Espresso"
  }
 ]

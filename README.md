@@ -56,3 +56,7 @@ Every push to `main`:
 - redeploys the web app + builder to GitHub Pages.
 
 > **Note:** Name'Em point values are our own estimates of a 100-person survey, not real survey data.
+
+## Credits
+
+- Puzzle icons: [OpenMoji](https://openmoji.org) black-variant SVGs, licensed CC BY-SA 4.0.
