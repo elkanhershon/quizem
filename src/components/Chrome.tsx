@@ -15,23 +15,32 @@ function shuffledIndices(n: number): number[] {
 
 export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; showBack?: boolean; onBack?: () => void }) {
   // The cat's speech bubble: shuffled quotes, 10 seconds each, reshuffled
-  // every time the deck runs out.
+  // every time the deck runs out. The bubble element is NEVER remounted -
+  // quotes swap via a fade, which avoids WebView compositing ghosts.
   const [quote, setQuote] = useState(() => QUOTES[Math.floor(Math.random() * QUOTES.length)]);
+  const [showBubble, setShowBubble] = useState(true);
   useEffect(() => {
     let order = shuffledIndices(QUOTES.length);
-    let i = 0;
-    setQuote(QUOTES[order[0]]);
+    let i = -1;
+    let fade: ReturnType<typeof setTimeout> | undefined;
     const t = setInterval(() => {
-      i += 1;
-      if (i >= order.length) {
-        order = shuffledIndices(QUOTES.length);
-        i = 0;
-      }
-      setQuote(QUOTES[order[i]]);
+      setShowBubble(false);
+      fade = setTimeout(() => {
+        i += 1;
+        if (i >= order.length) {
+          order = shuffledIndices(QUOTES.length);
+          i = 0;
+        }
+        setQuote(QUOTES[order[i]]);
+        setShowBubble(true);
+      }, 260);
     }, 10000);
-    return () => clearInterval(t);
+    return () => {
+      clearInterval(t);
+      if (fade) clearTimeout(fade);
+    };
   }, []);
-  const quoteSize = quote.length > 60 ? 12.5 : quote.length > 40 ? 14 : quote.length > 24 ? 15 : 17;
+  const lenClass = quote.length > 60 ? ' len-xl' : quote.length > 40 ? ' len-l' : quote.length > 24 ? ' len-m' : '';
   return (
     <header className="masthead">
       <div className="masthead-row">
@@ -41,7 +50,7 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
         <div className="wordmark">
           <div className="logo-cat-wrap">
             <span className="logo-bubble-slot">
-              <span key={quote} className="meow-bubble" style={{ fontSize: quoteSize }}>{quote}</span>
+              <span className={'meow-bubble' + lenClass + (showBubble ? '' : ' meow-hidden')}>{quote}</span>
             </span>
             <span className="logo-img-box">
               <img
