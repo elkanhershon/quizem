@@ -1,137 +1,1270 @@
 [
-  { "q": "What is the central Jewish prayer declaring the oneness of God, recited morning and evening?", "answer": "Shema", "accept": ["Shema Yisrael", "the Shema"], "note": "Its first line means 'Hear, O Israel: the Lord our God, the Lord is one'." },
-  { "q": "What is a Jewish place of worship called?", "answer": "Synagogue", "accept": ["Shul", "Temple"], "note": "Shul is common in Britain; 'temple' in American Reform Judaism." },
-  { "q": "What are the first five books of the Hebrew Bible collectively called?", "answer": "Torah", "accept": ["Pentateuch", "the Five Books of Moses", "Chumash"] },
-  { "q": "Which festival marks the Jewish New Year?", "answer": "Rosh Hashanah", "accept": ["Rosh Hashana", "Rosh Hashanna"], "note": "Falling in September or October; shofar blasts and sweet foods such as apple and honey." },
-  { "q": "Which Jewish holy day is known as the Day of Atonement?", "answer": "Yom Kippur", "accept": ["the Day of Atonement"], "note": "The holiest day of the Jewish year, spent in fasting and prayer." },
-  { "q": "Which Hebrew patriarch was asked by God to sacrifice his son Isaac?", "answer": "Abraham", "accept": ["Avraham"], "note": "The Akedah, in Genesis 22; a shared story with Islam, where the son is taken as Ishmael." },
-  { "q": "What is the coming-of-age ceremony and celebration for a Jewish boy aged 13?", "answer": "Bar Mitzvah", "accept": ["Barmitzvah"], "note": "Girls celebrate a Bat Mitzvah, from 12." },
-  { "q": "Which eight-day festival of lights commemorates the rededication of the Temple in Jerusalem?", "answer": "Hanukkah", "accept": ["Chanukah", "Chanukkah", "Hannukah", "Chanuka", "the Festival of Lights"], "note": "Recalls the oil that burnt for eight days in 165 BC." },
-  { "q": "During which festival are unleavened bread and matzo meal eaten?", "answer": "Passover", "accept": ["Pesach", "Pesah", "the Passover"], "note": "Commemorating the Exodus from Egypt." },
-  { "q": "What is the nine-branched candelabrum lit during Hanukkah called?", "answer": "Hanukkiah", "accept": ["Menorah", "Chanukiah", "the menorah"], "note": "Strictly, a hanukkiah has nine branches; a menorah has seven." },
-  { "q": "King David captured which city to make it his capital?", "answer": "Jerusalem", "accept": ["Yerushalayim"], "note": "From the Jebusites, around 1000 BC." },
-  { "q": "Which queen of Persia is the heroine of the festival of Purim?", "answer": "Esther", "accept": ["Queen Esther", "Hadassah"], "note": "The Scroll of Esther, the Megillah, is read at Purim." },
-  { "q": "Which vast work of rabbinic commentary and law expounds the Hebrew Bible and Mishnah?", "answer": "Talmud", "accept": ["the Talmud", "the Babylonian Talmud"], "note": "Exists in Babylonian and Jerusalem versions; the Babylonian is the more studied." },
-  { "q": "The Western Wall in Jerusalem is a surviving retaining wall of which temple?", "answer": "The Second Temple", "accept": ["Second Temple", "Herod's Temple", "the Temple"], "note": "Destroyed by the Romans in AD 70." },
-  { "q": "Which braided bread is eaten at the Sabbath meal?", "answer": "Challah", "accept": ["Chalah", "Hallah", "Challa"] },
-  { "q": "What is the first book of the New Testament?", "answer": "Matthew", "accept": ["The Gospel of Matthew", "St Matthew", "the Gospel of Matthew"], "note": "The Gospels are ordered Matthew, Mark, Luke and John." },
-  { "q": "The four Gospels are Matthew, Mark, Luke and which other?", "answer": "John", "accept": ["The Gospel of John", "St John", "the Gospel of John"] },
-  { "q": "In which town was Jesus born, according to the Gospels?", "answer": "Bethlehem", "accept": ["Beth-lehem"], "note": "In Judea, south of Jerusalem." },
-  { "q": "Who baptised Jesus in the River Jordan?", "answer": "John the Baptist", "accept": ["John the Baptizer", "St John the Baptist", "John"] },
-  { "q": "What name is given to Jesus's final meal with his disciples?", "answer": "The Last Supper", "accept": ["Last Supper"], "note": "Commemorated on Maundy Thursday; painted by Leonardo in the 1490s." },
-  { "q": "Which apostle betrayed Jesus?", "answer": "Judas Iscariot", "accept": ["Judas"], "note": "For thirty pieces of silver, according to Matthew." },
-  { "q": "Which Roman governor sentenced Jesus to death?", "answer": "Pontius Pilate", "accept": ["Pilate"], "note": "Prefect of Judaea from about AD 26 to 36." },
-  { "q": "What is the name of the hill outside Jerusalem where Jesus was crucified?", "answer": "Golgotha", "accept": ["Calvary", "the Place of the Skull"], "note": "'Golgotha' is Aramaic for 'place of the skull'." },
-  { "q": "Which festival celebrates the Holy Spirit descending on the apostles?", "answer": "Pentecost", "accept": ["Whitsun", "Whit Sunday", "White Sunday"], "note": "Fifty days after Easter; Whitsun is the traditional British name." },
-  { "q": "Who was the first Roman emperor to convert to Christianity?", "answer": "Constantine", "accept": ["Constantine I", "Constantine the Great"], "note": "The Edict of Milan of 313 legalised Christian worship." },
-  { "q": "What title is given to the Bishop of Rome?", "answer": "The Pope", "accept": ["Pope", "Pontiff", "the Pontiff", "Holy Father"], "note": "He is also head of state of Vatican City." },
-  { "q": "Which central Christian doctrine holds that God is three persons in one God?", "answer": "The Trinity", "accept": ["Trinity", "the Holy Trinity"], "note": "Father, Son and Holy Spirit, defined at Nicaea in 325." },
-  { "q": "Martin Luther's 1517 protest began which movement?", "answer": "The Reformation", "accept": ["Reformation", "the Protestant Reformation"], "note": "Sparked, tradition holds, by his Ninety-five Theses at Wittenberg." },
-  { "q": "What is the title of the supreme governor of the Church of England?", "answer": "The Monarch", "accept": ["The King", "The Queen", "the British monarch", "the English monarch", "the King or Queen", "the sovereign"], "note": "Established at the Elizabethan Settlement of 1559." },
-  { "q": "Which liturgical season of preparation and fasting precedes Easter?", "answer": "Lent", "accept": ["the Lent", "the Lenten season"], "note": "Forty days, beginning on Ash Wednesday." },
-  { "q": "By what other name is Shrove Tuesday known in Britain?", "answer": "Pancake Day", "accept": ["Mardi Gras", "Fat Tuesday", "Shrove Tuesday"], "note": "Pancakes use up eggs and fat before the Lenten fast." },
-  { "q": "What term covers the Christian service of bread and wine — the Eucharist, Communion or Mass?", "answer": "The Eucharist", "accept": ["Eucharist", "Holy Communion", "Communion", "Mass", "the Mass", "the Lord's Supper", "Breaking of Bread"] },
-  { "q": "In the Nativity story, which king ordered the massacre of the infants of Bethlehem?", "answer": "Herod", "accept": ["Herod the Great", "King Herod"], "note": "The Massacre of the Innocents, in Matthew's Gospel." },
-  { "q": "Which apostle wrote many of the New Testament epistles?", "answer": "Paul", "accept": ["St Paul", "Paul the Apostle", "Saul of Tarsus", "Saul"], "note": "Formerly Saul, a persecutor of Christians, converted on the road to Damascus." },
-  { "q": "Which king is traditionally credited with writing many of the Psalms?", "answer": "David", "accept": ["King David"], "note": "The superscriptions of about half the psalms name him." },
-  { "q": "What is the Islamic declaration of faith called?", "answer": "Shahada", "accept": ["Shahadah", "the Shahada"], "note": "There is no god but God, and Muhammad is the messenger of God." },
-  { "q": "What are the five daily ritual prayers of Islam called?", "answer": "Salat", "accept": ["Salah", "Salaat", "Namaz", "the Salat"], "note": "Performed at dawn, noon, mid-afternoon, sunset and night." },
-  { "q": "During which month do Muslims fast from dawn to sunset?", "answer": "Ramadan", "accept": ["Ramadhan", "Ramazan"], "note": "The ninth month of the Islamic calendar." },
-  { "q": "What is the Islamic pillar of almsgiving called?", "answer": "Zakat", "accept": ["Zakah", "Zakaat", "the Zakat"], "note": "Usually calculated as 2.5 per cent of qualifying wealth." },
-  { "q": "What is the pilgrimage to Mecca called?", "answer": "Hajj", "accept": ["Haj", "the Hajj", "the Haj"], "note": "Obligatory once for Muslims able to undertake it; performed in Dhu al-Hijjah." },
-  { "q": "What is the holy book of Islam called?", "answer": "The Quran", "accept": ["Quran", "Koran", "Qur'an", "Al-Quran", "the Koran"] },
-  { "q": "In which city is the Kaaba?", "answer": "Mecca", "accept": ["Makkah"], "note": "Muslims face the Kaaba in prayer, wherever they are." },
-  { "q": "Who is regarded as the final prophet of Islam?", "answer": "Muhammad", "accept": ["Mohammed", "Mohammad", "Muhammed", "the Prophet Muhammad", "the Prophet"] },
-  { "q": "Who was Muhammad's first wife and the first convert to Islam?", "answer": "Khadija", "accept": ["Khadijah", "Khadeeja", "Khadija"], "note": "A successful merchant who employed Muhammad; they married around 595." },
-  { "q": "What name is given to Muhammad's night journey from Mecca to Jerusalem?", "answer": "Isra", "accept": ["Al-Isra", "the Isra", "the Night Journey", "Isra and Miraj", "the Isra and Mi'raj"], "note": "Followed by the Mi'raj, the ascension through the heavens." },
-  { "q": "Who became the first caliph after Muhammad's death?", "answer": "Abu Bakr", "accept": ["Abubakr", "Abu-Bakr"], "note": "Muhammad's father-in-law and close companion; ruled 632–634." },
-  { "q": "Islam's largest branch is Sunni; what is the other main branch?", "answer": "Shia", "accept": ["Shi'a", "Shiite", "Shi'ite", "Shia Islam", "Shi'ah"], "note": "The split arose over the succession to Ali, Muhammad's cousin and son-in-law." },
-  { "q": "Which festival marks the end of Ramadan?", "answer": "Eid al-Fitr", "accept": ["Eid-ul-Fitr", "Id-ul-Fitr", "Eid ul Fitr", "Eid", "the Lesser Eid"], "note": "A day of prayer, feasting and gifts; 'Eid Mubarak' is the greeting." },
-  { "q": "What is the Arabic term for the direction of prayer, towards the Kaaba?", "answer": "Qibla", "accept": ["Qiblah", "Kibla"] },
-  { "q": "What is the name of Muhammad's migration from Mecca to Medina in 622?", "answer": "Hijra", "accept": ["Hegira", "Hijrah", "the Hijra"], "note": "Year 1 of the Islamic calendar." },
-  { "q": "What is Islamic religious law collectively called?", "answer": "Sharia", "accept": ["Shariah", "Sharia law", "the Sharia"] },
-  { "q": "Which angel is said to have revealed the Quran to Muhammad?", "answer": "Jibril", "accept": ["Gabriel", "Jibreel", "the angel Gabriel"], "note": "The same angel as the biblical Gabriel." },
-  { "q": "Which golden-domed shrine stands on the Temple Mount in Jerusalem?", "answer": "The Dome of the Rock", "accept": ["Dome of the Rock", "Qubbat al-Sakhra"], "note": "Completed in 691–92; not to be confused with the Al-Aqsa Mosque beside it." },
-  { "q": "What is the most sacred syllable and mantra in Hinduism?", "answer": "Om", "accept": ["Aum", "the Om"], "note": "Chanted at the start and end of prayers and readings." },
-  { "q": "The Bhagavad Gita, Krishna's discourse to Arjuna, forms part of which epic?", "answer": "Mahabharata", "accept": ["Mahabharatam", "the Mahabharata", "the Mahabharat"], "note": "The world's longest epic poem, attributed to Vyasa." },
-  { "q": "Which is the Hindu festival of lights?", "answer": "Diwali", "accept": ["Deepavali", "Divali", "the Festival of Lights"], "note": "Row of lamps lit to celebrate light over darkness, variously linked to Rama, Krishna or Lakshmi." },
-  { "q": "Which Hindu god is known as the destroyer or transformer?", "answer": "Shiva", "accept": ["Siva", "Lord Shiva"], "note": "Part of the Trimurti with Brahma and Vishnu." },
-  { "q": "Which Hindu god is the preserver of the universe?", "answer": "Vishnu", "accept": ["Lord Vishnu"], "note": "His avatars include Rama and Krishna." },
-  { "q": "Which Hindu god is the creator?", "answer": "Brahma", "accept": ["Lord Brahma"], "note": "Distinct from Brahman, the ultimate reality, and from the priests called brahmins." },
-  { "q": "Which wife of Rama was abducted by the demon king Ravana?", "answer": "Sita", "accept": ["Sita Devi"], "note": "Rescued after Ravana's defeat in Lanka." },
-  { "q": "Which epic poem recounts Rama's rescue of Sita?", "answer": "Ramayana", "accept": ["the Ramayana", "Ramayan"] },
-  { "q": "Which exuberant spring festival is known as the festival of colours?", "answer": "Holi", "accept": ["the Holi", "the festival of colours"], "note": "Celebrated with coloured powders called gulal." },
-  { "q": "Which sacred river is worshipped as a goddess in Hinduism?", "answer": "The Ganges", "accept": ["Ganges", "Ganga", "the Ganga"], "note": "Bathing in it is believed to cleanse sins." },
-  { "q": "Which animal is sacred in Hinduism and commonly not eaten?", "answer": "The cow", "accept": ["Cow", "cattle"], "note": "Twenty-two of India's states restrict cow slaughter." },
-  { "q": "Which Sanskrit word means righteous duty, law or virtue?", "answer": "Dharma", "accept": ["the dharma", "Sanatana Dharma"], "note": "Also central to Buddhism and Jainism, with differing shades of meaning." },
-  { "q": "What is the Hindu term for the endless cycle of birth, death and rebirth?", "answer": "Samsara", "accept": ["Samsara", "the cycle of rebirth", "transmigration"], "note": "Escape from it is the goal of the spiritual life." },
-  { "q": "What is the liberation from samsara called in Hindu thought?", "answer": "Moksha", "accept": ["Mukti", "the Moksha"], "note": "Realised through paths of knowledge, devotion or action." },
-  { "q": "Which monkey god is Rama's devoted helper?", "answer": "Hanuman", "accept": ["Lord Hanuman", "Hanuman ji"], "note": "Hero of the Ramayana; Tuesday is a popular day for his worship." },
-  { "q": "Who founded Sikhism in the Punjab in the late 15th century?", "answer": "Guru Nanak", "accept": ["Guru Nanak Dev", "Guru Nanak Dev Ji", "Nanak"], "note": "Born in 1469 at Talwandi, now Nankana Sahib in Pakistan." },
-  { "q": "What is the Sikh holy scripture called?", "answer": "Guru Granth Sahib", "accept": ["Adi Granth", "the Guru Granth Sahib", "Sri Guru Granth Sahib"], "note": "Treated as the living Guru; installed by Guru Gobind Singh in 1708." },
-  { "q": "What is a Sikh place of worship called?", "answer": "Gurdwara", "accept": ["Gurudwara", "the gurdwara"], "note": "Literally 'the door to the Guru'." },
-  { "q": "Which of the Five Ks is the cotton undergarment worn by initiated Sikhs?", "answer": "Kachera", "accept": ["Kachh", "Kachhera", "Kaccha", "Kachera"] },
-  { "q": "What is the community kitchen found in every gurdwara called?", "answer": "Langar", "accept": ["the langar", "Langar Hall"], "note": "Free vegetarian meals served to all, seated together regardless of caste." },
-  { "q": "Who was the tenth and last human Guru of the Sikhs?", "answer": "Guru Gobind Singh", "accept": ["Gobind Singh", "Guru Gobind Rai"], "note": "Founded the Khalsa in 1699 and declared the scripture his successor." },
-  { "q": "Which of the Five Ks is a ceremonial sword or dagger?", "answer": "Kirpan", "accept": ["the kirpan"], "note": "The others are kesh (uncut hair), kanga (comb), kara (steel bracelet) and kachera." },
-  { "q": "What is the community of initiated Sikhs, founded in 1699, called?", "answer": "Khalsa", "accept": ["the Khalsa"], "note": "Its members take the names Singh (lion) or Kaur (princess)." },
-  { "q": "In which Indian city is the Golden Temple?", "answer": "Amritsar", "accept": ["Shri Amritsar"], "note": "The Harmandir Sahib, founded in 1577 and gilded under Ranjit Singh." },
-  { "q": "Sikhs form the majority population of which Indian state?", "answer": "Punjab", "accept": ["the Punjab", "Indian Punjab", "Punjab, India"], "note": "Around 58 per cent of the state's population." },
-  { "q": "What is the Sikh term for the turban, worn to cover uncut hair?", "answer": "Dastar", "accept": ["Pagri", "Pagg", "Turban"], "note": "A visible mark of Sikh identity and sovereignty." },
-  { "q": "The word 'Sikh' derives from a Sanskrit term meaning what?", "answer": "Disciple", "accept": ["Learner", "Student", "a disciple", "discipleship"], "note": "Via the Sanskrit shishya; a Sikh is a disciple of the Guru." },
-  { "q": "Who is the founder of Buddhism, born a prince named Siddhartha?", "answer": "Siddhartha Gautama", "accept": ["Gautama Buddha", "the Buddha", "Buddha", "Sakyamuni", "Shakyamuni", "Gautama"], "note": "Born at Lumbini, in modern Nepal, around the 6th–5th century BC." },
-  { "q": "In which modern country was the Buddha born?", "answer": "Nepal", "accept": ["Modern Nepal"], "note": "Lumbini, near the Indian border; a UNESCO World Heritage Site." },
-  { "q": "Under which tree did the Buddha attain enlightenment?", "answer": "The Bodhi tree", "accept": ["Bodhi tree", "the Bodhi Tree", "peepal tree", "pipal tree", "a fig tree", "the sacred fig"], "note": "At Bodh Gaya; its descendant still draws pilgrims." },
-  { "q": "What is the state of liberation from suffering and rebirth in Buddhism called?", "answer": "Nirvana", "accept": ["Nibbana", "the nirvana"], "note": "Literally 'blowing out', as of a flame." },
-  { "q": "Complete the phrase: the Four ______ Truths.", "answer": "Noble", "accept": ["the noble"], "note": "Suffering, its cause, its cessation, and the path to that cessation." },
-  { "q": "How many steps make up the Buddhist Eightfold Path?", "answer": "Eight", "accept": ["8"], "note": "Right view, intention, speech, action, livelihood, effort, mindfulness and concentration." },
-  { "q": "What is the Buddhist monastic community called?", "answer": "Sangha", "accept": ["the Sangha", "the sangha"], "note": "One of Buddhism's Three Jewels, with the Buddha and the dharma." },
-  { "q": "What is the law of moral cause and effect called in Buddhism and Hinduism?", "answer": "Karma", "accept": ["Kamma", "the karma"], "note": "Kamma is the Pali form used in Theravada texts." },
-  { "q": "Who is the spiritual leader of Tibetan Buddhism, based in Dharamshala since 1959?", "answer": "Dalai Lama", "accept": ["the Dalai Lama", "His Holiness the Dalai Lama"], "note": "Tenzin Gyatso is the 14th Dalai Lama; awarded the Nobel Peace Prize in 1989." },
-  { "q": "Theravada is one main branch of Buddhism; what is the other major branch?", "answer": "Mahayana", "accept": ["Mahayana Buddhism", "the Mahayana"], "note": "'The Great Vehicle'; dominant in China, Japan, Korea and Vietnam." },
-  { "q": "Which Buddhist festival commemorates the Buddha's birth, enlightenment and death?", "answer": "Vesak", "accept": ["Wesak", "Visakha Puja", "Buddha Day", "Vesakha"], "note": "Falls at the full moon of the lunar month of Vesakha, usually in May." },
-  { "q": "In which language were the earliest Theravada Buddhist scriptures written?", "answer": "Pali", "accept": ["Pāli", "the Pali language"], "note": "Close to the Magadhi Prakrit spoken in the Buddha's time." },
-  { "q": "What mantra, meaning 'the jewel in the lotus', is inscribed on Tibetan prayer wheels?", "answer": "Om mani padme hum", "accept": ["om mane padme hum", "om mani padme hung", "mantra of compassion"], "note": "Spinning a wheel is held to release the mantra's merit." },
-  { "q": "Who is the king of the gods in Greek mythology?", "answer": "Zeus", "accept": ["the god Zeus"], "note": "Ruler of Olympus, wielding the thunderbolt." },
-  { "q": "Which Greek god rules the sea with his trident?", "answer": "Poseidon", "accept": ["the god Poseidon"], "note": "Also god of earthquakes and horses." },
-  { "q": "Which Greek goddess is associated with wisdom and the owl?", "answer": "Athena", "accept": ["Athene", "Pallas Athena", "Minerva"], "note": "Patron goddess of Athens; the Parthenon is hers." },
-  { "q": "Which Greek god rules the underworld of the dead?", "answer": "Hades", "accept": ["the god Hades", "Aides"], "note": "Also the name of the underworld itself." },
-  { "q": "On which mountain did the ancient Greeks place the home of their gods?", "answer": "Mount Olympus", "accept": ["Olympus", "Mt Olympus", "the Olympus"] },
-  { "q": "Who was the greatest Greek hero of the Trojan War in Homer's Iliad?", "answer": "Achilles", "accept": ["Akhilleus"], "note": "Killed when an arrow struck his one vulnerable heel." },
-  { "q": "Which Greek goddess of love sprang from the sea foam?", "answer": "Aphrodite", "accept": ["the goddess Aphrodite"], "note": "Born, in Hesiod's tale, from the castrated Uranus." },
-  { "q": "Which messenger god wears winged sandals?", "answer": "Hermes", "accept": ["the god Hermes"], "note": "Also god of trade, thieves and travellers; guided souls to the underworld." },
-  { "q": "At which sanctuary in central Greece did Apollo's priestess deliver prophecies?", "answer": "Delphi", "accept": ["the oracle at Delphi", "the Oracle of Delphi", "the Delphic oracle"], "note": "The Pythia spoke from the Temple of Apollo." },
-  { "q": "Who is the king of the gods in Roman mythology?", "answer": "Jupiter", "accept": ["Jove", "the god Jupiter"], "note": "The Roman counterpart of Zeus." },
-  { "q": "Which Roman goddess is the counterpart of Aphrodite?", "answer": "Venus", "accept": ["the goddess Venus"], "note": "Mother of Aeneas, and hence ancestress of the Julian clan." },
-  { "q": "Which Roman god of war gives his name to a planet and a month?", "answer": "Mars", "accept": ["the god Mars"], "note": "March, when the campaigning season opened, was sacred to him." },
-  { "q": "Which two-faced Roman god of beginnings and doorways gives his name to the first month of the year?", "answer": "Janus", "accept": ["the god Janus"], "note": "Looking to past and future at once; his temple gates were shut only in peacetime." },
-  { "q": "Which Roman goddess, the counterpart of Athena, is goddess of wisdom and crafts?", "answer": "Minerva", "accept": ["the goddess Minerva"], "note": "One of the Capitoline Triad, with Jupiter and Juno." },
-  { "q": "The Vestal Virgins tended the sacred hearth of which Roman goddess?", "answer": "Vesta", "accept": ["the goddess Vesta"], "note": "Her round temple stood in the Roman Forum; her fire was never allowed to die." },
-  { "q": "Which Egyptian sun god is often depicted with a falcon's head and sun disc?", "answer": "Ra", "accept": ["Re", "the god Ra", "Amun-Ra", "Amun Re"], "note": "Sailed the sky in a solar barque by day and the underworld by night." },
-  { "q": "Which jackal-headed Egyptian god presided over mummification?", "answer": "Anubis", "accept": ["the god Anubis", "Anoup"], "note": "Guided the dead and weighed their hearts against the feather of truth." },
-  { "q": "Which Egyptian queen was the lover of both Julius Caesar and Mark Antony?", "answer": "Cleopatra", "accept": ["Cleopatra VII", "Queen Cleopatra"], "note": "Died in 30 BC after Antony's defeat at Actium." },
-  { "q": "What is the name of the ancient Egyptian writing system of pictures and symbols?", "answer": "Hieroglyphs", "accept": ["Hieroglyphics", "Egyptian hieroglyphs", "hieroglyphic writing", "hieroglyphic script"], "note": "Deciphered from the Rosetta Stone by Champollion in 1822." },
-  { "q": "Which Egyptian god, husband of Isis, ruled the underworld of the blessed dead?", "answer": "Osiris", "accept": ["the god Osiris"], "note": "Murdered and dismembered by his brother Set, then restored by Isis." },
-  { "q": "Which cat-headed Egyptian goddess was worshipped at Bubastis?", "answer": "Bastet", "accept": ["Bast", "the goddess Bastet"], "note": "Associated with the domestic cat, music and protection." },
-  { "q": "What is the process of preserving a dead body as a mummy called?", "answer": "Embalming", "accept": ["Mummification", "embalmment"], "note": "Took about seventy days; the brain was removed, the organs stored in canopic jars." },
-  { "q": "Who is the one-eyed king of the gods in Norse mythology?", "answer": "Odin", "accept": ["Woden", "Wotan", "the god Odin"], "note": "Traded an eye for a drink from the well of wisdom; Wednesday is his day." },
-  { "q": "Which Norse god of thunder wields a hammer and gives his name to Thursday?", "answer": "Thor", "accept": ["the god Thor", "Þórr"], "note": "His hammer, Mjolnir, returns to his hand when thrown." },
-  { "q": "Which hall in the afterlife receives warriors slain in battle?", "answer": "Valhalla", "accept": ["Valhöll", "the hall of the slain"], "note": "The einherjar fight all day and feast all night until Ragnarok." },
-  { "q": "What is the name of Odin's eight-legged horse?", "answer": "Sleipnir", "accept": ["Sleipner"], "note": "Foaled by the trickster god Loki in the form of a mare." },
-  { "q": "What is the cataclysmic end of the world in Norse mythology called?", "answer": "Ragnarok", "accept": ["Ragnarök", "Ragnarøk", "the Ragnarok", "the twilight of the gods", "Gotterdammerung"], "note": "Odin falls to the wolf Fenrir; the world then rises anew." },
-  { "q": "Which Norse god of mischief and fire fathered the wolf Fenrir and the serpent Jormungandr?", "answer": "Loki", "accept": ["the god Loki"], "note": "Bound until Ragnarok after the death of Baldr." },
-  { "q": "What is the name of Thor's hammer?", "answer": "Mjolnir", "accept": ["Mjölnir", "Mjollnir", "the Mjolnir"] },
-  { "q": "Which immense ash tree connects the nine worlds in Norse mythology?", "answer": "Yggdrasil", "accept": ["Yggdrasill", "the World Tree", "the world tree"], "note": "Its roots reach the wells of fate; an eagle and the dragon Nidhogg feud around it." },
-  { "q": "Which ancient Celtic festival, marking the end of harvest, lies behind Halloween?", "answer": "Samhain", "accept": ["the festival of Samhain", "Samhuinn"], "note": "Held around 31 October, when the veil between worlds was thought thin." },
-  { "q": "Which Celtic god gives his name to the harvest festival of Lughnasadh?", "answer": "Lugh", "accept": ["Lú", "the god Lugh", "Lugh of the Long Arm"], "note": "A many-skilled god; Lughnasadh is still marked as Lammas." },
-  { "q": "The druids were the priestly class of which ancient people?", "answer": "The Celts", "accept": ["Celts", "the Celtic peoples", "Gauls", "the ancient Celts"], "note": "They left no writings; most of what we know comes from Roman observers." },
-  { "q": "The Celtic fire festival of Beltane marks the beginning of which season?", "answer": "Summer", "accept": ["the summer", "the start of summer", "beginning of summer"], "note": "Cattle were driven between two bonfires for luck, around 1 May." },
-  { "q": "According to Irish legend, what gift does kissing the Blarney Stone bestow?", "answer": "The gift of the gab", "accept": ["Eloquence", "the gift of eloquence", "skill in flattery", "persuasive speech"], "note": "Kissed upside down from the parapet of Blarney Castle, County Cork." },
-  { "q": "Which indigenous religion of Japan centres on worship of kami and is sometimes called kami-no-michi?", "answer": "Shinto", "accept": ["Shintoism", "Shinto", "the Way of the Gods", "Kami-no-michi"], "note": "No founder and no single scripture; coexists with Buddhism in Japan." },
-  { "q": "What are Shinto places of worship called?", "answer": "Shrines", "accept": ["Shrine", "Jinja", "a jinja"], "note": "Marked by torii gates; temples, by contrast, belong to Buddhism." },
-  { "q": "Who is the traditional founder of Zoroastrianism?", "answer": "Zoroaster", "accept": ["Zarathustra", "Zarathushtra"], "note": "Probably lived in ancient Persia; dates debated, possibly 1200–600 BC." },
-  { "q": "What are the Indian followers of Zoroastrianism called?", "answer": "Parsis", "accept": ["Parsi", "Parsees", "the Parsis"], "note": "'Parsi' means Persian; their community centres on Mumbai and Gujarat." },
-  { "q": "Which Chinese philosophy, the 'Way', is set out in the Dao De Jing?", "answer": "Taoism", "accept": ["Daoism", "the Tao", "the Dao"], "note": "Emphasises effortless action (wu wei) and living with the natural flow." },
-  { "q": "Who is traditionally credited with writing the Dao De Jing and founding Taoism?", "answer": "Laozi", "accept": ["Lao Tzu", "Lao-Tzu", "Lao Tse", "Lao-Tse", "Lao Zi"], "note": "Said to have been an archivist of the Zhou court; historicity is uncertain." },
-  { "q": "What is the Japanese term for the spirits or deities revered in Shinto?", "answer": "Kami", "accept": ["the kami"], "note": "Gods, nature spirits, ancestors — some eight million are counted." }
+ {
+  "q": "What is the central Jewish prayer declaring the oneness of God, recited morning and evening?",
+  "answer": "Shema",
+  "accept": [
+   "Shema Yisrael",
+   "the Shema"
+  ],
+  "note": "Its first line means 'Hear, O Israel: the Lord our God, the Lord is one'."
+ },
+ {
+  "q": "What is a Jewish place of worship called?",
+  "answer": "Synagogue",
+  "accept": [
+   "Shul",
+   "Temple"
+  ],
+  "note": "Shul is common in Britain; 'temple' in American Reform Judaism."
+ },
+ {
+  "q": "What are the first five books of the Hebrew Bible collectively called?",
+  "answer": "Torah",
+  "accept": [
+   "Pentateuch",
+   "the Five Books of Moses",
+   "Chumash"
+  ]
+ },
+ {
+  "q": "Which festival marks the Jewish New Year?",
+  "answer": "Rosh Hashanah",
+  "accept": [
+   "Rosh Hashana",
+   "Rosh Hashanna"
+  ],
+  "note": "Falling in September or October; shofar blasts and sweet foods such as apple and honey."
+ },
+ {
+  "q": "Which Jewish holy day is known as the Day of Atonement?",
+  "answer": "Yom Kippur",
+  "accept": [
+   "the Day of Atonement"
+  ],
+  "note": "The holiest day of the Jewish year, spent in fasting and prayer."
+ },
+ {
+  "q": "Which Hebrew patriarch was asked by God to sacrifice his son Isaac?",
+  "answer": "Abraham",
+  "accept": [
+   "Avraham"
+  ],
+  "note": "The Akedah, in Genesis 22; a shared story with Islam, where the son is taken as Ishmael."
+ },
+ {
+  "q": "What is the coming-of-age ceremony and celebration for a Jewish boy aged 13?",
+  "answer": "Bar Mitzvah",
+  "accept": [
+   "Barmitzvah"
+  ],
+  "note": "Girls celebrate a Bat Mitzvah, from 12."
+ },
+ {
+  "q": "Which eight-day festival of lights commemorates the rededication of the Temple in Jerusalem?",
+  "answer": "Hanukkah",
+  "accept": [
+   "Chanukah",
+   "Chanukkah",
+   "Hannukah",
+   "Chanuka",
+   "the Festival of Lights"
+  ],
+  "note": "Recalls the oil that burnt for eight days in 165 BC."
+ },
+ {
+  "q": "During which festival are unleavened bread and matzo meal eaten?",
+  "answer": "Passover",
+  "accept": [
+   "Pesach",
+   "Pesah",
+   "the Passover"
+  ],
+  "note": "Commemorating the Exodus from Egypt."
+ },
+ {
+  "q": "What is the nine-branched candelabrum lit during Hanukkah called?",
+  "answer": "Hanukkiah",
+  "accept": [
+   "Menorah",
+   "Chanukiah",
+   "the menorah"
+  ],
+  "note": "Strictly, a hanukkiah has nine branches; a menorah has seven."
+ },
+ {
+  "q": "King David captured which city to make it his capital?",
+  "answer": "Jerusalem",
+  "accept": [
+   "Yerushalayim"
+  ],
+  "note": "From the Jebusites, around 1000 BC."
+ },
+ {
+  "q": "Which queen of Persia is the heroine of the festival of Purim?",
+  "answer": "Esther",
+  "accept": [
+   "Queen Esther",
+   "Hadassah"
+  ],
+  "note": "The Scroll of Esther, the Megillah, is read at Purim."
+ },
+ {
+  "q": "Which vast work of rabbinic commentary and law expounds the Hebrew Bible and Mishnah?",
+  "answer": "Talmud",
+  "accept": [
+   "the Talmud",
+   "the Babylonian Talmud"
+  ],
+  "note": "Exists in Babylonian and Jerusalem versions; the Babylonian is the more studied."
+ },
+ {
+  "q": "The Western Wall in Jerusalem is a surviving retaining wall of which temple?",
+  "answer": "The Second Temple",
+  "accept": [
+   "Second Temple",
+   "Herod's Temple",
+   "the Temple"
+  ],
+  "note": "Destroyed by the Romans in AD 70."
+ },
+ {
+  "q": "Which braided bread is eaten at the Sabbath meal?",
+  "answer": "Challah",
+  "accept": [
+   "Chalah",
+   "Hallah",
+   "Challa"
+  ]
+ },
+ {
+  "q": "What is the first book of the New Testament?",
+  "answer": "Matthew",
+  "accept": [
+   "The Gospel of Matthew",
+   "St Matthew",
+   "the Gospel of Matthew"
+  ],
+  "note": "The Gospels are ordered Matthew, Mark, Luke and John."
+ },
+ {
+  "q": "The four Gospels are Matthew, Mark, Luke and which other?",
+  "answer": "John",
+  "accept": [
+   "The Gospel of John",
+   "St John",
+   "the Gospel of John"
+  ]
+ },
+ {
+  "q": "In which town was Jesus born, according to the Gospels?",
+  "answer": "Bethlehem",
+  "accept": [
+   "Beth-lehem"
+  ],
+  "note": "In Judea, south of Jerusalem."
+ },
+ {
+  "q": "Who baptised Jesus in the River Jordan?",
+  "answer": "John the Baptist",
+  "accept": [
+   "John the Baptizer",
+   "St John the Baptist",
+   "John"
+  ]
+ },
+ {
+  "q": "What name is given to Jesus's final meal with his disciples?",
+  "answer": "The Last Supper",
+  "accept": [
+   "Last Supper"
+  ],
+  "note": "Commemorated on Maundy Thursday; painted by Leonardo in the 1490s."
+ },
+ {
+  "q": "Which apostle betrayed Jesus?",
+  "answer": "Judas Iscariot",
+  "accept": [
+   "Judas"
+  ],
+  "note": "For thirty pieces of silver, according to Matthew."
+ },
+ {
+  "q": "Which Roman governor sentenced Jesus to death?",
+  "answer": "Pontius Pilate",
+  "accept": [
+   "Pilate"
+  ],
+  "note": "Prefect of Judaea from about AD 26 to 36."
+ },
+ {
+  "q": "What is the name of the hill outside Jerusalem where Jesus was crucified?",
+  "answer": "Golgotha",
+  "accept": [
+   "Calvary",
+   "the Place of the Skull"
+  ],
+  "note": "'Golgotha' is Aramaic for 'place of the skull'."
+ },
+ {
+  "q": "Which festival celebrates the Holy Spirit descending on the apostles?",
+  "answer": "Pentecost",
+  "accept": [
+   "Whitsun",
+   "Whit Sunday",
+   "White Sunday"
+  ],
+  "note": "Fifty days after Easter; Whitsun is the traditional British name."
+ },
+ {
+  "q": "Who was the first Roman emperor to convert to Christianity?",
+  "answer": "Constantine",
+  "accept": [
+   "Constantine I",
+   "Constantine the Great"
+  ],
+  "note": "The Edict of Milan of 313 legalised Christian worship."
+ },
+ {
+  "q": "What title is given to the Bishop of Rome?",
+  "answer": "The Pope",
+  "accept": [
+   "Pope",
+   "Pontiff",
+   "the Pontiff",
+   "Holy Father"
+  ],
+  "note": "He is also head of state of Vatican City."
+ },
+ {
+  "q": "Which central Christian doctrine holds that God is three persons in one God?",
+  "answer": "The Trinity",
+  "accept": [
+   "Trinity",
+   "the Holy Trinity"
+  ],
+  "note": "Father, Son and Holy Spirit, defined at Nicaea in 325."
+ },
+ {
+  "q": "Martin Luther's 1517 protest began which movement?",
+  "answer": "The Reformation",
+  "accept": [
+   "Reformation",
+   "the Protestant Reformation"
+  ],
+  "note": "Sparked, tradition holds, by his Ninety-five Theses at Wittenberg."
+ },
+ {
+  "q": "What is the title of the supreme governor of the Church of England?",
+  "answer": "The Monarch",
+  "accept": [
+   "The King",
+   "The Queen",
+   "the British monarch",
+   "the English monarch",
+   "the King or Queen",
+   "the sovereign"
+  ],
+  "note": "Established at the Elizabethan Settlement of 1559."
+ },
+ {
+  "q": "Which liturgical season of preparation and fasting precedes Easter?",
+  "answer": "Lent",
+  "accept": [
+   "the Lent",
+   "the Lenten season"
+  ],
+  "note": "Forty days, beginning on Ash Wednesday."
+ },
+ {
+  "q": "By what other name is Shrove Tuesday known in Britain?",
+  "answer": "Pancake Day",
+  "accept": [
+   "Mardi Gras",
+   "Fat Tuesday",
+   "Shrove Tuesday"
+  ],
+  "note": "Pancakes use up eggs and fat before the Lenten fast."
+ },
+ {
+  "q": "What term covers the Christian service of bread and wine — the Eucharist, Communion or Mass?",
+  "answer": "The Eucharist",
+  "accept": [
+   "Eucharist",
+   "Holy Communion",
+   "Communion",
+   "Mass",
+   "the Mass",
+   "the Lord's Supper",
+   "Breaking of Bread"
+  ]
+ },
+ {
+  "q": "In the Nativity story, which king ordered the massacre of the infants of Bethlehem?",
+  "answer": "Herod",
+  "accept": [
+   "Herod the Great",
+   "King Herod"
+  ],
+  "note": "The Massacre of the Innocents, in Matthew's Gospel."
+ },
+ {
+  "q": "Which apostle wrote many of the New Testament epistles?",
+  "answer": "Paul",
+  "accept": [
+   "St Paul",
+   "Paul the Apostle",
+   "Saul of Tarsus",
+   "Saul"
+  ],
+  "note": "Formerly Saul, a persecutor of Christians, converted on the road to Damascus."
+ },
+ {
+  "q": "Which king is traditionally credited with writing many of the Psalms?",
+  "answer": "David",
+  "accept": [
+   "King David"
+  ],
+  "note": "The superscriptions of about half the psalms name him."
+ },
+ {
+  "q": "What is the Islamic declaration of faith called?",
+  "answer": "Shahada",
+  "accept": [
+   "Shahadah",
+   "the Shahada"
+  ],
+  "note": "There is no god but God, and Muhammad is the messenger of God."
+ },
+ {
+  "q": "What are the five daily ritual prayers of Islam called?",
+  "answer": "Salat",
+  "accept": [
+   "Salah",
+   "Salaat",
+   "Namaz",
+   "the Salat"
+  ],
+  "note": "Performed at dawn, noon, mid-afternoon, sunset and night."
+ },
+ {
+  "q": "During which month do Muslims fast from dawn to sunset?",
+  "answer": "Ramadan",
+  "accept": [
+   "Ramadhan",
+   "Ramazan"
+  ],
+  "note": "The ninth month of the Islamic calendar."
+ },
+ {
+  "q": "What is the Islamic pillar of almsgiving called?",
+  "answer": "Zakat",
+  "accept": [
+   "Zakah",
+   "Zakaat",
+   "the Zakat"
+  ],
+  "note": "Usually calculated as 2.5 per cent of qualifying wealth."
+ },
+ {
+  "q": "What is the pilgrimage to Mecca called?",
+  "answer": "Hajj",
+  "accept": [
+   "Haj",
+   "the Hajj",
+   "the Haj"
+  ],
+  "note": "Obligatory once for Muslims able to undertake it; performed in Dhu al-Hijjah."
+ },
+ {
+  "q": "What is the holy book of Islam called?",
+  "answer": "The Quran",
+  "accept": [
+   "Quran",
+   "Koran",
+   "Qur'an",
+   "Al-Quran",
+   "the Koran"
+  ]
+ },
+ {
+  "q": "In which city is the Kaaba?",
+  "answer": "Mecca",
+  "accept": [
+   "Makkah"
+  ],
+  "note": "Muslims face the Kaaba in prayer, wherever they are."
+ },
+ {
+  "q": "Who is regarded as the final prophet of Islam?",
+  "answer": "Muhammad",
+  "accept": [
+   "Mohammed",
+   "Mohammad",
+   "Muhammed",
+   "the Prophet Muhammad",
+   "the Prophet"
+  ]
+ },
+ {
+  "q": "Who was Muhammad's first wife and the first convert to Islam?",
+  "answer": "Khadija",
+  "accept": [
+   "Khadijah",
+   "Khadeeja",
+   "Khadija"
+  ],
+  "note": "A successful merchant who employed Muhammad; they married around 595."
+ },
+ {
+  "q": "What name is given to Muhammad's night journey from Mecca to Jerusalem?",
+  "answer": "Isra",
+  "accept": [
+   "Al-Isra",
+   "the Isra",
+   "the Night Journey",
+   "Isra and Miraj",
+   "the Isra and Mi'raj"
+  ],
+  "note": "Followed by the Mi'raj, the ascension through the heavens."
+ },
+ {
+  "q": "Who became the first caliph after Muhammad's death?",
+  "answer": "Abu Bakr",
+  "accept": [
+   "Abubakr",
+   "Abu-Bakr"
+  ],
+  "note": "Muhammad's father-in-law and close companion; ruled 632–634."
+ },
+ {
+  "q": "Islam's largest branch is Sunni; what is the other main branch?",
+  "answer": "Shia",
+  "accept": [
+   "Shi'a",
+   "Shiite",
+   "Shi'ite",
+   "Shia Islam",
+   "Shi'ah"
+  ],
+  "note": "The split arose over the succession to Ali, Muhammad's cousin and son-in-law."
+ },
+ {
+  "q": "Which festival marks the end of Ramadan?",
+  "answer": "Eid al-Fitr",
+  "accept": [
+   "Eid-ul-Fitr",
+   "Id-ul-Fitr",
+   "Eid ul Fitr",
+   "Eid",
+   "the Lesser Eid"
+  ],
+  "note": "A day of prayer, feasting and gifts; 'Eid Mubarak' is the greeting."
+ },
+ {
+  "q": "What is the Arabic term for the direction of prayer, towards the Kaaba?",
+  "answer": "Qibla",
+  "accept": [
+   "Qiblah",
+   "Kibla"
+  ]
+ },
+ {
+  "q": "What is the name of Muhammad's migration from Mecca to Medina in 622?",
+  "answer": "Hijra",
+  "accept": [
+   "Hegira",
+   "Hijrah",
+   "the Hijra"
+  ],
+  "note": "Year 1 of the Islamic calendar."
+ },
+ {
+  "q": "What is Islamic religious law collectively called?",
+  "answer": "Sharia",
+  "accept": [
+   "Shariah",
+   "Sharia law",
+   "the Sharia"
+  ]
+ },
+ {
+  "q": "Which angel is said to have revealed the Quran to Muhammad?",
+  "answer": "Jibril",
+  "accept": [
+   "Gabriel",
+   "Jibreel",
+   "the angel Gabriel"
+  ],
+  "note": "The same angel as the biblical Gabriel."
+ },
+ {
+  "q": "Which golden-domed shrine stands on the Temple Mount in Jerusalem?",
+  "answer": "The Dome of the Rock",
+  "accept": [
+   "Dome of the Rock",
+   "Qubbat al-Sakhra"
+  ],
+  "note": "Completed in 691–92; not to be confused with the Al-Aqsa Mosque beside it."
+ },
+ {
+  "q": "What is the most sacred syllable and mantra in Hinduism?",
+  "answer": "Om",
+  "accept": [
+   "Aum",
+   "the Om"
+  ],
+  "note": "Chanted at the start and end of prayers and readings."
+ },
+ {
+  "q": "The Bhagavad Gita, Krishna's discourse to Arjuna, forms part of which epic?",
+  "answer": "Mahabharata",
+  "accept": [
+   "Mahabharatam",
+   "the Mahabharata",
+   "the Mahabharat"
+  ],
+  "note": "The world's longest epic poem, attributed to Vyasa."
+ },
+ {
+  "q": "Which is the Hindu festival of lights?",
+  "answer": "Diwali",
+  "accept": [
+   "Deepavali",
+   "Divali",
+   "the Festival of Lights"
+  ],
+  "note": "Row of lamps lit to celebrate light over darkness, variously linked to Rama, Krishna or Lakshmi."
+ },
+ {
+  "q": "Which Hindu god is known as the destroyer or transformer?",
+  "answer": "Shiva",
+  "accept": [
+   "Siva",
+   "Lord Shiva"
+  ],
+  "note": "Part of the Trimurti with Brahma and Vishnu."
+ },
+ {
+  "q": "Which Hindu god is the preserver of the universe?",
+  "answer": "Vishnu",
+  "accept": [
+   "Lord Vishnu"
+  ],
+  "note": "His avatars include Rama and Krishna."
+ },
+ {
+  "q": "Which Hindu god is the creator?",
+  "answer": "Brahma",
+  "accept": [
+   "Lord Brahma"
+  ],
+  "note": "Distinct from Brahman, the ultimate reality, and from the priests called brahmins."
+ },
+ {
+  "q": "Which wife of Rama was abducted by the demon king Ravana?",
+  "answer": "Sita",
+  "accept": [
+   "Sita Devi"
+  ],
+  "note": "Rescued after Ravana's defeat in Lanka."
+ },
+ {
+  "q": "Which epic poem recounts Rama's rescue of Sita?",
+  "answer": "Ramayana",
+  "accept": [
+   "the Ramayana",
+   "Ramayan"
+  ]
+ },
+ {
+  "q": "Which exuberant spring festival is known as the festival of colours?",
+  "answer": "Holi",
+  "accept": [
+   "the Holi",
+   "the festival of colours"
+  ],
+  "note": "Celebrated with coloured powders called gulal."
+ },
+ {
+  "q": "Which sacred river is worshipped as a goddess in Hinduism?",
+  "answer": "The Ganges",
+  "accept": [
+   "Ganges",
+   "Ganga",
+   "the Ganga"
+  ],
+  "note": "Bathing in it is believed to cleanse sins."
+ },
+ {
+  "q": "Which animal is sacred in Hinduism and commonly not eaten?",
+  "answer": "The cow",
+  "accept": [
+   "Cow",
+   "cattle"
+  ],
+  "note": "Twenty-two of India's states restrict cow slaughter."
+ },
+ {
+  "q": "Which Sanskrit word means righteous duty, law or virtue?",
+  "answer": "Dharma",
+  "accept": [
+   "the dharma",
+   "Sanatana Dharma"
+  ],
+  "note": "Also central to Buddhism and Jainism, with differing shades of meaning."
+ },
+ {
+  "q": "What is the Hindu term for the endless cycle of birth, death and rebirth?",
+  "answer": "Samsara",
+  "accept": [
+   "Samsara",
+   "the cycle of rebirth",
+   "transmigration"
+  ],
+  "note": "Escape from it is the goal of the spiritual life."
+ },
+ {
+  "q": "What is the liberation from samsara called in Hindu thought?",
+  "answer": "Moksha",
+  "accept": [
+   "Mukti",
+   "the Moksha"
+  ],
+  "note": "Realised through paths of knowledge, devotion or action."
+ },
+ {
+  "q": "Which monkey god is Rama's devoted helper?",
+  "answer": "Hanuman",
+  "accept": [
+   "Lord Hanuman",
+   "Hanuman ji"
+  ],
+  "note": "Hero of the Ramayana; Tuesday is a popular day for his worship."
+ },
+ {
+  "q": "Who founded Sikhism in the Punjab in the late 15th century?",
+  "answer": "Guru Nanak",
+  "accept": [
+   "Guru Nanak Dev",
+   "Guru Nanak Dev Ji",
+   "Nanak"
+  ],
+  "note": "Born in 1469 at Talwandi, now Nankana Sahib in Pakistan."
+ },
+ {
+  "q": "What is the Sikh holy scripture called?",
+  "answer": "Guru Granth Sahib",
+  "accept": [
+   "Adi Granth",
+   "the Guru Granth Sahib",
+   "Sri Guru Granth Sahib"
+  ],
+  "note": "Treated as the living Guru; installed by Guru Gobind Singh in 1708."
+ },
+ {
+  "q": "What is a Sikh place of worship called?",
+  "answer": "Gurdwara",
+  "accept": [
+   "Gurudwara",
+   "the gurdwara"
+  ],
+  "note": "Literally 'the door to the Guru'."
+ },
+ {
+  "q": "Which of the Five Ks is the cotton undergarment worn by initiated Sikhs?",
+  "answer": "Kachera",
+  "accept": [
+   "Kachh",
+   "Kachhera",
+   "Kaccha",
+   "Kachera"
+  ]
+ },
+ {
+  "q": "What is the community kitchen found in every gurdwara called?",
+  "answer": "Langar",
+  "accept": [
+   "the langar",
+   "Langar Hall"
+  ],
+  "note": "Free vegetarian meals served to all, seated together regardless of caste."
+ },
+ {
+  "q": "Who was the tenth and last human Guru of the Sikhs?",
+  "answer": "Guru Gobind Singh",
+  "accept": [
+   "Gobind Singh",
+   "Guru Gobind Rai"
+  ],
+  "note": "Founded the Khalsa in 1699 and declared the scripture his successor."
+ },
+ {
+  "q": "Which of the Five Ks is a ceremonial sword or dagger?",
+  "answer": "Kirpan",
+  "accept": [
+   "the kirpan"
+  ],
+  "note": "The others are kesh (uncut hair), kanga (comb), kara (steel bracelet) and kachera."
+ },
+ {
+  "q": "What is the community of initiated Sikhs, founded in 1699, called?",
+  "answer": "Khalsa",
+  "accept": [
+   "the Khalsa"
+  ],
+  "note": "Its members take the names Singh (lion) or Kaur (princess)."
+ },
+ {
+  "q": "In which Indian city is the Golden Temple?",
+  "answer": "Amritsar",
+  "accept": [
+   "Shri Amritsar"
+  ],
+  "note": "The Harmandir Sahib, founded in 1577 and gilded under Ranjit Singh."
+ },
+ {
+  "q": "Sikhs form the majority population of which Indian state?",
+  "answer": "Punjab",
+  "accept": [
+   "the Punjab",
+   "Indian Punjab",
+   "Punjab, India"
+  ],
+  "note": "Around 58 per cent of the state's population."
+ },
+ {
+  "q": "What is the Sikh term for the turban, worn to cover uncut hair?",
+  "answer": "Dastar",
+  "accept": [
+   "Pagri",
+   "Pagg",
+   "Turban"
+  ],
+  "note": "A visible mark of Sikh identity and sovereignty."
+ },
+ {
+  "q": "The word 'Sikh' derives from a Sanskrit term meaning what?",
+  "answer": "Disciple",
+  "accept": [
+   "Learner",
+   "Student",
+   "a disciple",
+   "discipleship"
+  ],
+  "note": "Via the Sanskrit shishya; a Sikh is a disciple of the Guru."
+ },
+ {
+  "q": "Who is the founder of Buddhism, born a prince named Siddhartha?",
+  "answer": "Siddhartha Gautama",
+  "accept": [
+   "Gautama Buddha",
+   "the Buddha",
+   "Buddha",
+   "Sakyamuni",
+   "Shakyamuni",
+   "Gautama"
+  ],
+  "note": "Born at Lumbini, in modern Nepal, around the 6th–5th century BC."
+ },
+ {
+  "q": "In which modern country was the Buddha born?",
+  "answer": "Nepal",
+  "accept": [
+   "Modern Nepal"
+  ],
+  "note": "Lumbini, near the Indian border; a UNESCO World Heritage Site."
+ },
+ {
+  "q": "Under which tree did the Buddha attain enlightenment?",
+  "answer": "The Bodhi tree",
+  "accept": [
+   "Bodhi tree",
+   "the Bodhi Tree",
+   "peepal tree",
+   "pipal tree",
+   "a fig tree",
+   "the sacred fig"
+  ],
+  "note": "At Bodh Gaya; its descendant still draws pilgrims."
+ },
+ {
+  "q": "What is the state of liberation from suffering and rebirth in Buddhism called?",
+  "answer": "Nirvana",
+  "accept": [
+   "Nibbana",
+   "the nirvana"
+  ],
+  "note": "Literally 'blowing out', as of a flame."
+ },
+ {
+  "q": "Complete the phrase: the Four ______ Truths.",
+  "answer": "Noble",
+  "accept": [
+   "the noble"
+  ],
+  "note": "Suffering, its cause, its cessation, and the path to that cessation."
+ },
+ {
+  "q": "How many steps make up the Buddhist Eightfold Path?",
+  "answer": "Eight",
+  "accept": [
+   "8"
+  ],
+  "note": "Right view, intention, speech, action, livelihood, effort, mindfulness and concentration."
+ },
+ {
+  "q": "What is the Buddhist monastic community called?",
+  "answer": "Sangha",
+  "accept": [
+   "the Sangha",
+   "the sangha"
+  ],
+  "note": "One of Buddhism's Three Jewels, with the Buddha and the dharma."
+ },
+ {
+  "q": "What is the law of moral cause and effect called in Buddhism and Hinduism?",
+  "answer": "Karma",
+  "accept": [
+   "Kamma",
+   "the karma"
+  ],
+  "note": "Kamma is the Pali form used in Theravada texts."
+ },
+ {
+  "q": "Who is the spiritual leader of Tibetan Buddhism, based in Dharamshala since 1959?",
+  "answer": "Dalai Lama",
+  "accept": [
+   "the Dalai Lama",
+   "His Holiness the Dalai Lama"
+  ],
+  "note": "Tenzin Gyatso is the 14th Dalai Lama; awarded the Nobel Peace Prize in 1989."
+ },
+ {
+  "q": "Theravada is one main branch of Buddhism; what is the other major branch?",
+  "answer": "Mahayana",
+  "accept": [
+   "Mahayana Buddhism",
+   "the Mahayana"
+  ],
+  "note": "'The Great Vehicle'; dominant in China, Japan, Korea and Vietnam."
+ },
+ {
+  "q": "Which Buddhist festival commemorates the Buddha's birth, enlightenment and death?",
+  "answer": "Vesak",
+  "accept": [
+   "Wesak",
+   "Visakha Puja",
+   "Buddha Day",
+   "Vesakha"
+  ],
+  "note": "Falls at the full moon of the lunar month of Vesakha, usually in May."
+ },
+ {
+  "q": "In which language were the earliest Theravada Buddhist scriptures written?",
+  "answer": "Pali",
+  "accept": [
+   "Pāli",
+   "the Pali language"
+  ],
+  "note": "Close to the Magadhi Prakrit spoken in the Buddha's time."
+ },
+ {
+  "q": "What mantra, meaning 'the jewel in the lotus', is inscribed on Tibetan prayer wheels?",
+  "answer": "Om mani padme hum",
+  "accept": [
+   "om mane padme hum",
+   "om mani padme hung",
+   "mantra of compassion"
+  ],
+  "note": "Spinning a wheel is held to release the mantra's merit."
+ },
+ {
+  "q": "Who is the king of the gods in Greek mythology?",
+  "answer": "Zeus",
+  "accept": [
+   "the god Zeus"
+  ],
+  "note": "Ruler of Olympus, wielding the thunderbolt."
+ },
+ {
+  "q": "Which Greek god rules the sea with his trident?",
+  "answer": "Poseidon",
+  "accept": [
+   "the god Poseidon"
+  ],
+  "note": "Also god of earthquakes and horses."
+ },
+ {
+  "q": "Which Greek goddess is associated with wisdom and the owl?",
+  "answer": "Athena",
+  "accept": [
+   "Athene",
+   "Pallas Athena",
+   "Minerva"
+  ],
+  "note": "Patron goddess of Athens; the Parthenon is hers."
+ },
+ {
+  "q": "Which Greek god rules the underworld of the dead?",
+  "answer": "Hades",
+  "accept": [
+   "the god Hades",
+   "Aides"
+  ],
+  "note": "Also the name of the underworld itself."
+ },
+ {
+  "q": "On which mountain did the ancient Greeks place the home of their gods?",
+  "answer": "Mount Olympus",
+  "accept": [
+   "Olympus",
+   "Mt Olympus",
+   "the Olympus"
+  ]
+ },
+ {
+  "q": "Who was the greatest Greek hero of the Trojan War in Homer's Iliad?",
+  "answer": "Achilles",
+  "accept": [
+   "Akhilleus"
+  ],
+  "note": "Killed when an arrow struck his one vulnerable heel."
+ },
+ {
+  "q": "Which Greek goddess of love sprang from the sea foam?",
+  "answer": "Aphrodite",
+  "accept": [
+   "the goddess Aphrodite"
+  ],
+  "note": "Born, in Hesiod's tale, from the castrated Uranus."
+ },
+ {
+  "q": "Which messenger god wears winged sandals?",
+  "answer": "Hermes",
+  "accept": [
+   "the god Hermes"
+  ],
+  "note": "Also god of trade, thieves and travellers; guided souls to the underworld."
+ },
+ {
+  "q": "At which sanctuary in central Greece did Apollo's priestess deliver prophecies?",
+  "answer": "Delphi",
+  "accept": [
+   "the oracle at Delphi",
+   "the Oracle of Delphi",
+   "the Delphic oracle"
+  ],
+  "note": "The Pythia spoke from the Temple of Apollo."
+ },
+ {
+  "q": "Who is the king of the gods in Roman mythology?",
+  "answer": "Jupiter",
+  "accept": [
+   "Jove",
+   "the god Jupiter"
+  ],
+  "note": "The Roman counterpart of Zeus."
+ },
+ {
+  "q": "Which Roman goddess is the counterpart of Aphrodite?",
+  "answer": "Venus",
+  "accept": [
+   "the goddess Venus"
+  ],
+  "note": "Mother of Aeneas, and hence ancestress of the Julian clan."
+ },
+ {
+  "q": "Which Roman god of war gives his name to a planet and a month?",
+  "answer": "Mars",
+  "accept": [
+   "the god Mars"
+  ],
+  "note": "March, when the campaigning season opened, was sacred to him."
+ },
+ {
+  "q": "Which two-faced Roman god of beginnings and doorways gives his name to the first month of the year?",
+  "answer": "Janus",
+  "accept": [
+   "the god Janus"
+  ],
+  "note": "Looking to past and future at once; his temple gates were shut only in peacetime."
+ },
+ {
+  "q": "Which Roman goddess, the counterpart of Athena, is goddess of wisdom and crafts?",
+  "answer": "Minerva",
+  "accept": [
+   "the goddess Minerva"
+  ],
+  "note": "One of the Capitoline Triad, with Jupiter and Juno."
+ },
+ {
+  "q": "The Vestal Virgins tended the sacred hearth of which Roman goddess?",
+  "answer": "Vesta",
+  "accept": [
+   "the goddess Vesta"
+  ],
+  "note": "Her round temple stood in the Roman Forum; her fire was never allowed to die."
+ },
+ {
+  "q": "Which Egyptian sun god is often depicted with a falcon's head and sun disc?",
+  "answer": "Ra",
+  "accept": [
+   "Re",
+   "the god Ra",
+   "Amun-Ra",
+   "Amun Re"
+  ],
+  "note": "Sailed the sky in a solar barque by day and the underworld by night."
+ },
+ {
+  "q": "Which jackal-headed Egyptian god presided over mummification?",
+  "answer": "Anubis",
+  "accept": [
+   "the god Anubis",
+   "Anoup"
+  ],
+  "note": "Guided the dead and weighed their hearts against the feather of truth."
+ },
+ {
+  "q": "Which Egyptian queen was the lover of both Julius Caesar and Mark Antony?",
+  "answer": "Cleopatra",
+  "accept": [
+   "Cleopatra VII",
+   "Queen Cleopatra"
+  ],
+  "note": "Died in 30 BC after Antony's defeat at Actium."
+ },
+ {
+  "q": "What is the name of the ancient Egyptian writing system of pictures and symbols?",
+  "answer": "Hieroglyphs",
+  "accept": [
+   "Hieroglyphics",
+   "Egyptian hieroglyphs",
+   "hieroglyphic writing",
+   "hieroglyphic script"
+  ],
+  "note": "Deciphered from the Rosetta Stone by Champollion in 1822."
+ },
+ {
+  "q": "Which Egyptian god, husband of Isis, ruled the underworld of the blessed dead?",
+  "answer": "Osiris",
+  "accept": [
+   "the god Osiris"
+  ],
+  "note": "Murdered and dismembered by his brother Set, then restored by Isis."
+ },
+ {
+  "q": "Which cat-headed Egyptian goddess was worshipped at Bubastis?",
+  "answer": "Bastet",
+  "accept": [
+   "Bast",
+   "the goddess Bastet"
+  ],
+  "note": "Associated with the domestic cat, music and protection."
+ },
+ {
+  "q": "What is the process of preserving a dead body as a mummy called?",
+  "answer": "Embalming",
+  "accept": [
+   "Mummification",
+   "embalmment"
+  ],
+  "note": "Took about seventy days; the brain was removed, the organs stored in canopic jars."
+ },
+ {
+  "q": "Who is the one-eyed king of the gods in Norse mythology?",
+  "answer": "Odin",
+  "accept": [
+   "Woden",
+   "Wotan",
+   "the god Odin"
+  ],
+  "note": "Traded an eye for a drink from the well of wisdom; Wednesday is his day."
+ },
+ {
+  "q": "Which Norse god of thunder wields a hammer and gives his name to Thursday?",
+  "answer": "Thor",
+  "accept": [
+   "the god Thor",
+   "Þórr"
+  ],
+  "note": "His hammer, Mjolnir, returns to his hand when thrown."
+ },
+ {
+  "q": "Which hall in the afterlife receives warriors slain in battle?",
+  "answer": "Valhalla",
+  "accept": [
+   "Valhöll",
+   "the hall of the slain"
+  ],
+  "note": "The einherjar fight all day and feast all night until Ragnarok."
+ },
+ {
+  "q": "What is the name of Odin's eight-legged horse?",
+  "answer": "Sleipnir",
+  "accept": [
+   "Sleipner"
+  ],
+  "note": "Foaled by the trickster god Loki in the form of a mare."
+ },
+ {
+  "q": "What is the cataclysmic end of the world in Norse mythology called?",
+  "answer": "Ragnarok",
+  "accept": [
+   "Ragnarök",
+   "Ragnarøk",
+   "the Ragnarok",
+   "the twilight of the gods",
+   "Gotterdammerung"
+  ],
+  "note": "Odin falls to the wolf Fenrir; the world then rises anew."
+ },
+ {
+  "q": "Which Norse god of mischief and fire fathered the wolf Fenrir and the serpent Jormungandr?",
+  "answer": "Loki",
+  "accept": [
+   "the god Loki"
+  ],
+  "note": "Bound until Ragnarok after the death of Baldr."
+ },
+ {
+  "q": "What is the name of Thor's hammer?",
+  "answer": "Mjolnir",
+  "accept": [
+   "Mjölnir",
+   "Mjollnir",
+   "the Mjolnir"
+  ]
+ },
+ {
+  "q": "Which immense ash tree connects the nine worlds in Norse mythology?",
+  "answer": "Yggdrasil",
+  "accept": [
+   "Yggdrasill",
+   "the World Tree",
+   "the world tree"
+  ],
+  "note": "Its roots reach the wells of fate; an eagle and the dragon Nidhogg feud around it."
+ },
+ {
+  "q": "Which ancient Celtic festival, marking the end of harvest, lies behind Halloween?",
+  "answer": "Samhain",
+  "accept": [
+   "the festival of Samhain",
+   "Samhuinn"
+  ],
+  "note": "Held around 31 October, when the veil between worlds was thought thin."
+ },
+ {
+  "q": "Which Celtic god gives his name to the harvest festival of Lughnasadh?",
+  "answer": "Lugh",
+  "accept": [
+   "Lú",
+   "the god Lugh",
+   "Lugh of the Long Arm"
+  ],
+  "note": "A many-skilled god; Lughnasadh is still marked as Lammas."
+ },
+ {
+  "q": "The druids were the priestly class of which ancient people?",
+  "answer": "The Celts",
+  "accept": [
+   "Celts",
+   "the Celtic peoples",
+   "Gauls",
+   "the ancient Celts"
+  ],
+  "note": "They left no writings; most of what we know comes from Roman observers."
+ },
+ {
+  "q": "The Celtic fire festival of Beltane marks the beginning of which season?",
+  "answer": "Summer",
+  "accept": [
+   "the summer",
+   "the start of summer",
+   "beginning of summer"
+  ],
+  "note": "Cattle were driven between two bonfires for luck, around 1 May."
+ },
+ {
+  "q": "According to Irish legend, what gift does kissing the Blarney Stone bestow?",
+  "answer": "The gift of the gab",
+  "accept": [
+   "Eloquence",
+   "the gift of eloquence",
+   "skill in flattery",
+   "persuasive speech"
+  ],
+  "note": "Kissed upside down from the parapet of Blarney Castle, County Cork."
+ },
+ {
+  "q": "Which indigenous religion of Japan centres on worship of kami and is sometimes called kami-no-michi?",
+  "answer": "Shinto",
+  "accept": [
+   "Shintoism",
+   "Shinto",
+   "the Way of the Gods",
+   "Kami-no-michi"
+  ],
+  "note": "No founder and no single scripture; coexists with Buddhism in Japan."
+ },
+ {
+  "q": "What are Shinto places of worship called?",
+  "answer": "Shrines",
+  "accept": [
+   "Shrine",
+   "Jinja",
+   "a jinja"
+  ],
+  "note": "Marked by torii gates; temples, by contrast, belong to Buddhism."
+ },
+ {
+  "q": "Who is the traditional founder of Zoroastrianism?",
+  "answer": "Zoroaster",
+  "accept": [
+   "Zarathustra",
+   "Zarathushtra"
+  ],
+  "note": "Probably lived in ancient Persia; dates debated, possibly 1200–600 BC."
+ },
+ {
+  "q": "What are the Indian followers of Zoroastrianism called?",
+  "answer": "Parsis",
+  "accept": [
+   "Parsi",
+   "Parsees",
+   "the Parsis"
+  ],
+  "note": "'Parsi' means Persian; their community centres on Mumbai and Gujarat."
+ },
+ {
+  "q": "Which Chinese philosophy, the 'Way', is set out in the Dao De Jing?",
+  "answer": "Taoism",
+  "accept": [
+   "Daoism",
+   "the Tao",
+   "the Dao"
+  ],
+  "note": "Emphasises effortless action (wu wei) and living with the natural flow."
+ },
+ {
+  "q": "Who is traditionally credited with writing the Dao De Jing and founding Taoism?",
+  "answer": "Laozi",
+  "accept": [
+   "Lao Tzu",
+   "Lao-Tzu",
+   "Lao Tse",
+   "Lao-Tse",
+   "Lao Zi"
+  ],
+  "note": "Said to have been an archivist of the Zhou court; historicity is uncertain."
+ },
+ {
+  "q": "What is the Japanese term for the spirits or deities revered in Shinto?",
+  "answer": "Kami",
+  "accept": [
+   "the kami"
+  ],
+  "note": "Gods, nature spirits, ancestors — some eight million are counted."
+ }
 ]
