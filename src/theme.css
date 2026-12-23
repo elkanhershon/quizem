@@ -197,11 +197,15 @@ button { font-family: var(--font-ui); cursor: pointer; }
   gap: 12px;
 }
 .home .section-label::after { content: ''; flex: 1; height: 1px; background: var(--line-strong); }
-.tile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.tile-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; grid-auto-rows: 1fr; /* all rows equal: every card always the same height */ }
 @media (min-width: 620px) { .tile-grid { grid-template-columns: 1fr 1fr 1fr; } }
+.tile-grid > div { display: flex; flex-direction: column; } /* wrapper stretches to the row height; the tile fills it */
+.tile-grid .tile { flex: 1; }
 
 .tile {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* everything centred, including as flex items (stats cat) */
   width: 100%;
   text-align: left;
   background: var(--paper);
@@ -232,6 +236,10 @@ button { font-family: var(--font-ui); cursor: pointer; }
 }
 .tile p { margin: 6px 0 14px; font-size: 13px; line-height: 1.5; color: var(--ink-soft); }
 .tile .tile-status {
+  align-self: center;
+  margin-top: auto; /* pin the pill to the card bottom: tagline/status length never changes card layout */
+  max-width: 100%; /* long status text wraps inside the pill, never overflows the card */
+  text-align: center;
   font-family: var(--font-ui);
   font-size: 10.5px;
   font-weight: 700;
@@ -390,6 +398,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .reveal-row .r-a { font-weight: 700; }
 .tag {
   display: inline-block;
+
   font-family: var(--font-ui);
   font-size: 10.5px;
   font-weight: 700;
@@ -398,7 +407,6 @@ button { font-family: var(--font-ui); cursor: pointer; }
   padding: 3px 10px;
   border-radius: 999px;
   background: var(--burgundy-wash);
-
   color: var(--burgundy);
 }
 
