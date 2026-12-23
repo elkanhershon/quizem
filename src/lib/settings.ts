@@ -11,6 +11,26 @@ export interface SiteSettings {
   seasonal?: boolean;
 }
 
+// Per-device holiday-mode override, toggled in the app (Statistics page).
+// When set it wins over the published settings; the change is broadcast so
+// open mastheads update immediately.
+const OVERRIDE_KEY = 'quizem.seasonal.override';
+export const SEASONAL_EVENT = 'quizem:seasonal';
+
+export function getSeasonalOverride(): boolean | null {
+  try {
+    const v = localStorage.getItem(OVERRIDE_KEY);
+    return v === null ? null : v === '1';
+  } catch {
+    return null;
+  }
+}
+
+export function setSeasonalOverride(value: boolean) {
+  try { localStorage.setItem(OVERRIDE_KEY, value ? '1' : '0'); } catch { /* ignore */ }
+  window.dispatchEvent(new Event(SEASONAL_EVENT));
+}
+
 interface CacheEntry { t: number; v: SiteSettings }
 
 export async function fetchSettings(): Promise<SiteSettings> {

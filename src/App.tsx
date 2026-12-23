@@ -8,6 +8,7 @@ import { getResult, getResults, getStreak, getPlayedCount, getBest, exportBackup
 import { prewarmOverrides } from './lib/content';
 import { loadSyncConfig, saveSyncConfig, syncNow, type SyncConfig } from './lib/sync';
 import { isMuted, playJingle, setMuted } from './lib/sounds';
+import { fetchSettings, getSeasonalOverride, setSeasonalOverride } from './lib/settings';
 import { formatDate, todayKey } from './lib/dates';
 
 type View =
@@ -190,6 +191,14 @@ function Stats({ onBack }: { onBack: () => void }) {
   const [cfg, setCfg] = useState<SyncConfig>(() => loadSyncConfig());
   const [msg, setMsg] = useState<string | null>(null);
   const [soundOn, setSoundOn] = useState(() => !isMuted());
+  const [holidayOn, setHolidayOn] = useState(() => getSeasonalOverride() ?? false);
+
+  // Reflect the published default until this device has its own override.
+  useEffect(() => {
+    if (getSeasonalOverride() === null) {
+      fetchSettings().then((s) => setHolidayOn(!!s.seasonal));
+    }
+  }, []);
 
   const downloadBackup = () => {
     const blob = new Blob([exportBackup()], { type: 'application/json' });
@@ -247,6 +256,21 @@ function Stats({ onBack }: { onBack: () => void }) {
             />
             Sound effects (meows, purrs and jingles)
           </label>
+        </div>
+
+        <div className="card" style={{ marginTop: 8 }}>
+          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 20, margin: '0 0 6px', color: 'var(--ink)' }}>Holiday mode</h3>
+          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 14.5, cursor: 'pointer' }}>
+            <input
+              type="checkbox"
+              checked={holidayOn}
+              onChange={(e) => { setHolidayOn(e.target.checked); setSeasonalOverride(e.target.checked); }}
+            />
+            Seasonal cat (Santa hat + festive quotes)
+          </label>
+          <p style={{ fontSize: 12.5, color: 'var(--ink-soft)', margin: '6px 0 0' }}>
+            Applies to this device only - handy for Christmas, Halloween, birthdays and other occasions.
+          </p>
         </div>
 
         <div className="card" style={{ marginTop: 8 }}>

@@ -4,7 +4,7 @@ import { HEADER_IMAGE, HEADER_EYES } from '../cats/catImages';
 import { SEASONAL_HEADER_IMAGE, SEASONAL_EYES } from '../cats/seasonal';
 import { QUOTES, SEASONAL_QUOTES } from '../cats/quotes';
 import { resultLine } from '../cats/resultLines';
-import { fetchSettings, type SiteSettings } from '../lib/settings';
+import { fetchSettings, getSeasonalOverride, SEASONAL_EVENT, type SiteSettings } from '../lib/settings';
 import { Cat } from './Cats';
 import { hasUsedHint, hintPenalty, markHintUsed } from '../lib/storage';
 import { playMeow } from '../lib/sounds';
@@ -60,13 +60,22 @@ function nextQuote(deck: string[]): string {
 
 export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; showBack?: boolean; onBack?: () => void }) {
   const [settings, setSettings] = useState<SiteSettings>({});
+  const [override, setOverride] = useState<boolean | null>(() => getSeasonalOverride());
   const [quote, setQuote] = useState(() => nextQuote(QUOTES));
   const [tapCount, setTapCount] = useState(0);
   const [blinkKey, setBlinkKey] = useState(0);
   const [twitch, setTwitch] = useState(false);
   const [hearts, setHearts] = useState<{ id: number; x: number }[]>([]);
 
-  const seasonal = !!settings.seasonal;
+  // The in-app holiday-mode toggle (Statistics page) overrides the published
+  // setting on this device and broadcasts changes to open mastheads.
+  useEffect(() => {
+    const onChange = () => setOverride(getSeasonalOverride());
+    window.addEventListener(SEASONAL_EVENT, onChange);
+    return () => window.removeEventListener(SEASONAL_EVENT, onChange);
+  }, []);
+
+  const seasonal = override ?? !!settings.seasonal;
   const deck = seasonal ? SEASONAL_QUOTES : QUOTES;
   const eyes = seasonal ? SEASONAL_EYES : HEADER_EYES;
 

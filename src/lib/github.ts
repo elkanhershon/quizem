@@ -28,8 +28,9 @@ export async function publishFile(path: string, content: string, message: string
   };
   try {
     // fetch existing file SHA so we can update rather than conflict
+    // (no-store: a cached response would carry a stale SHA and fail the PUT)
     let sha: string | undefined;
-    const existing = await fetch(`${api}?ref=${REPO_BRANCH}`, { headers });
+    const existing = await fetch(`${api}?ref=${REPO_BRANCH}`, { headers, cache: 'no-store' });
     if (existing.ok) {
       const j = await existing.json();
       sha = j.sha;
