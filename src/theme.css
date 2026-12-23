@@ -1,7 +1,9 @@
-/* Quiz'Em – design system v7
-   White paper, ink black, bold black outlines, Cooper everywhere (400/600/700/900).
-   Burgundy as a faint accent (hairlines, links, focus washes). Inter is kept
-   only as a fallback for symbols Cooper lacks (✓, →). */
+/* Quiz'Em – design system v8
+   White paper, ink black, bold black outlines. Cooper (400/600/700/900) is the
+   display voice - masthead, section labels, game titles, big scores, buttons
+   and the cat's speech bubble. Inter (loaded above) is the reading voice -
+   questions, answers, labels and body text - a clean neutral sans that lets
+   the Cooper moments stand out instead of competing with them. */
 
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
@@ -24,8 +26,8 @@
   --bad-wash: #fdf1f0;
 
   --font-display: 'Cooper', Georgia, 'Times New Roman', serif;
-  --font-reading: 'Cooper', Georgia, 'Times New Roman', serif;
-  --font-ui: 'Cooper', 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-reading: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-ui: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
 
   --radius: 10px;
   --radius-sm: 7px;
@@ -100,8 +102,8 @@ button { font-family: var(--font-ui); cursor: pointer; }
 
 /* Settings button at the bottom of each page (in the normal flow). */
 .settings-footer { display: flex; justify-content: center; margin: 26px 0 12px; }
-.settings-footer-btn { display: inline-flex; align-items: center; gap: 8px; }
-.settings-footer-icon { width: 18px; height: 18px; }
+.btn.settings-footer-btn { display: inline-flex; align-items: center; gap: 8px; line-height: 1.2; }
+.settings-footer-icon { width: 18px; height: 18px; display: block; flex: none; }
 .masthead .wordmark { text-align: center; flex: 1; min-width: 0; }
 .logo-cat-wrap { position: relative; display: flex; justify-content: center; align-items: stretch; }
 .logo-bubble-slot { position: relative; flex: none; width: 0; align-self: stretch; }
@@ -377,7 +379,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
   color: #fff;
   border: 2px solid var(--ink);
   border-radius: 999px;
-  font-family: var(--font-ui);
+  font-family: var(--font-display); /* buttons keep the Cooper sticker voice */
   font-size: 15px;
   font-weight: 700;
   padding: 11px 24px;
@@ -396,9 +398,9 @@ button { font-family: var(--font-ui); cursor: pointer; }
   font-family: var(--font-ui);
   font-size: 16px;
   font-weight: 500;
+
   padding: 12px 14px;
   border: 2px solid #000;
-
   border-radius: var(--radius-sm);
   background: #fff;
   color: var(--ink);
