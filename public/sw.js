@@ -2,7 +2,7 @@
 // Network-first for same-origin GETs (so updates appear when online), falling
 // back to the cache when offline. Cross-origin requests (fonts, puzzle
 // overrides) are left to the network - the app caches those itself.
-const CACHE = 'quizem-shell-v1';
+const CACHE = 'quizem-shell-v2';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
@@ -18,7 +18,11 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('activate', (event) => {
-  event.waitUntil(self.clients.claim());
+  event.waitUntil(
+    caches.keys()
+      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+      .then(() => self.clients.claim())
+  );
 });
 
 self.addEventListener('fetch', (event) => {

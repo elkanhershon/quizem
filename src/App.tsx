@@ -94,9 +94,9 @@ function TileStatus({ id, maxScore, today }: { id: GameId; maxScore: number; tod
   const r = getResult(id, today);
   const streak = getStreak(id);
   const played = getPlayedCount(id);
-  if (r) return <div className="tile-status done">Played âœ“ {r.score}/{maxScore}</div>;
-  if (played > 0) return <div className="tile-status">Streak {streak} Â· {played} played</div>;
-  return <div className="tile-status">New Â· Play now</div>;
+  if (r) return <div className="tile-status done">Played ✓ {r.score}/{maxScore}</div>;
+  if (played > 0) return <div className="tile-status">Streak {streak} · {played} played</div>;
+  return <div className="tile-status">New · Play now</div>;
 }
 
 function Home({ today, onOpen, onArchive, onStats, tick }: {
@@ -114,7 +114,7 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
       </button>
       <a href="#" className="archive-link"
         onClick={(e) => { e.preventDefault(); onArchive(g.id); }}>
-        Archive â†’
+        Archive →
       </a>
     </div>
   );
@@ -123,7 +123,7 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
     <>
       <Masthead dateLine={formatDate(today)} />
       <div className="home">
-        <p className="section-label">Todayâ€™s Puzzles <Cat pose="strut" size={20} anim="strut" /></p>
+        <p className="section-label">Today’s Puzzles <Cat pose="strut" size={20} anim="strut" /></p>
         <div className="tile-grid">{dailies.map(tile)}</div>
         <div className="home-cat-row"><Cat pose="loaf" size={120} anim="bob" /></div>
         <p className="section-label">More</p>
@@ -158,11 +158,11 @@ function Preview({ id, today, onBack, onPlay, onArchive }: {
           {result && (
             <p className="preview-played">
               Already played today: <b>{result.score} / {meta.maxScore}</b>
-              {streak > 1 && <> Â· {streak}-day streak</>}
+              {streak > 1 && <> · {streak}-day streak</>}
             </p>
           )}
           <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 22, flexWrap: 'wrap' }}>
-            <button className="btn" onClick={onPlay}>{result ? 'View todayâ€™s result' : 'Play now'}</button>
+            <button className="btn" onClick={onPlay}>{result ? 'View today’s result' : 'Play now'}</button>
             <button className="btn ghost" onClick={onArchive}>Archive</button>
           </div>
         </div>
@@ -180,7 +180,7 @@ function Archive({ id, onBack }: { id: GameId; onBack: () => void }) {
     <>
       <Masthead showBack onBack={onBack} />
       <div className="game">
-        <h2 className="game-title">{meta.name} â€“ Archive</h2>
+        <h2 className="game-title">{meta.name} – Archive</h2>
         <hr className="game-rule" />
         {keys.length === 0 && <p style={{ fontStyle: 'italic', color: 'var(--ink-soft)' }}>No plays yet. The archive fills as you go.</p>}
         <div className="archive-list">
