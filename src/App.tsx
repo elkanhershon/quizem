@@ -7,6 +7,7 @@ import { Cat } from './components/Cats';
 import { getResult, getResults, getStreak, getPlayedCount, getBest, exportBackup, importBackup } from './lib/storage';
 import { prewarmOverrides } from './lib/content';
 import { loadSyncConfig, saveSyncConfig, syncNow, type SyncConfig } from './lib/sync';
+import { isMuted, playJingle, setMuted } from './lib/sounds';
 import { formatDate, todayKey } from './lib/dates';
 
 type View =
@@ -20,7 +21,20 @@ export function App() {
   const [view, setView] = useState<View>({ page: 'home' });
   const [tick, setTick] = useState(0);
   const today = todayKey();
-  const refresh = () => setTick((t) => t + 1);
+  const refresh = () => {
+    setTick((t) => t + 1);
+    // All nine dailies done? Celebrate once per day with a jingle.
+    const allDone = GAMES.filter((g) => g.schedule === 'daily').every((g) => getResult(g.id, today));
+    if (allDone) {
+      try {
+        const key = 'quizem.jingle.' + today;
+        if (!localStorage.getItem(key)) {
+          localStorage.setItem(key, '1');
+          playJingle();
+        }
+      } catch { /* ignore */ }
+    }
+  };
 
   // Cache today's puzzles on the device so the app works with no connection.
   useEffect(() => {
@@ -175,6 +189,7 @@ function Stats({ onBack }: { onBack: () => void }) {
   const [tick, setTick] = useState(0);
   const [cfg, setCfg] = useState<SyncConfig>(() => loadSyncConfig());
   const [msg, setMsg] = useState<string | null>(null);
+  const [soundOn, setSoundOn] = useState(() => !isMuted());
 
   const downloadBackup = () => {
     const blob = new Blob([exportBackup()], { type: 'application/json' });
@@ -221,6 +236,18 @@ function Stats({ onBack }: { onBack: () => void }) {
             ]} />
           </div>
         ))}
+
+        <div className="card" style={{ marginTop: 8 }}>
+          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 20, margin: '0 0 6px', color: 'var(--ink)' }}>Sound</h3>
+          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 14.5, cursor: 'pointer' }}>
+            <input
+              type="checkbox"
+              checked={soundOn}
+              onChange={(e) => { setSoundOn(e.target.checked); setMuted(!e.target.checked); }}
+            />
+            Sound effects (meows, purrs and jingles)
+          </label>
+        </div>
 
         <div className="card" style={{ marginTop: 8 }}>
           <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 20, margin: '0 0 6px', color: 'var(--ink)' }}>Backup &amp; restore</h3>

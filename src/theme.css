@@ -117,6 +117,51 @@ button { font-family: var(--font-ui); cursor: pointer; }
   0%, 91%, 98%, 100% { transform: translate(-50%, -50%) scaleY(0); }
   93%, 95.5% { transform: translate(-50%, -50%) scaleY(1); }
 }
+
+/* ---- cat character: tapping, idle twitches, hearts, result commentary ---- */
+.masthead-img { pointer-events: auto; cursor: pointer; animation: catIdle 17s infinite; }
+.masthead-img.twitch { animation: catTwitch 0.45s ease; }
+@keyframes catIdle {
+  0%, 91%, 100% { transform: rotate(0deg); }
+  93% { transform: rotate(-1.6deg); }
+  95% { transform: rotate(1.6deg); }
+  97% { transform: rotate(0deg); }
+}
+@keyframes catTwitch {
+  0%, 100% { transform: rotate(0deg); }
+  30% { transform: rotate(-2.5deg); }
+  70% { transform: rotate(2.5deg); }
+}
+.eyelid.tap-blink { animation: tapBlink 0.4s ease forwards; }
+@keyframes tapBlink {
+  0% { transform: translate(-50%, -50%) scaleY(0); }
+  40% { transform: translate(-50%, -50%) scaleY(1); }
+  100% { transform: translate(-50%, -50%) scaleY(0); }
+}
+.cat-heart {
+  position: absolute;
+  top: 8%;
+  color: var(--burgundy);
+  font-size: 20px;
+  pointer-events: none;
+  animation: heartFloat 1.3s ease-out forwards;
+}
+@keyframes heartFloat {
+  from { transform: translateY(0) scale(0.8); opacity: 1; }
+  to { transform: translateY(-70px) scale(1.15); opacity: 0; }
+}
+.result-cat-says {
+  display: inline-block;
+  background: #fff;
+  border: 2px solid #000;
+  border-radius: 12px;
+  padding: 6px 14px;
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--ink);
+}
 /* Callout perched in the banner's left padding at the cat's mouth height,
    tail pointing right at his mouth. Quotes swap via opacity transition. */
 .meow-bubble {
@@ -143,6 +188,8 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .meow-bubble.len-m { font-size: 12px; }
 .meow-bubble.len-l { font-size: 11px; }
 .meow-bubble.len-xl { font-size: 9.5px; }
+/* Seasonal header sits on a taller canvas - the mouth line moves down. */
+.masthead.seasonal .meow-bubble { top: 48.1%; }
 .meow-bubble.meow-hidden { opacity: 0; transform: translateY(-50%) scale(0.85); }
 .meow-bubble::after {
   content: '';
@@ -352,6 +399,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .choice-btn.wrong { background: var(--bad-wash); border-color: var(--bad); color: var(--bad); animation: shakeX 0.3s ease; }
 .choice-btn:disabled { cursor: default; }
 
+
 .question-text {
   font-family: var(--font-reading);
   font-size: 21px;
@@ -398,7 +446,6 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .reveal-row .r-a { font-weight: 700; }
 .tag {
   display: inline-block;
-
   font-family: var(--font-ui);
   font-size: 10.5px;
   font-weight: 700;

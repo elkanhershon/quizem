@@ -1,6 +1,24 @@
 // The cat's rotating speech-bubble quotes.
-// Shown SHUFFLED, 10 seconds each (logic lives in Masthead, Chrome.tsx).
+// Shown SHUFFLED, changing on page navigation and cat taps (logic in Masthead, Chrome.tsx).
 // To add more: just append strings to this array - nothing else to change.
+/*
+ * SEASONAL QUOTES
+ * Shown instead of the main deck when the seasonal cat is switched on
+ * in the Puzzle Builder (site settings). Festive by default - edit freely.
+ */
+export const SEASONAL_QUOTES: string[] = [
+  "Merry Meow-mas!",
+  "Ho ho ho!",
+  "All I want is treats.",
+  "Festive whiskers!",
+  "Sleighing it!",
+  "Tinsel tangles!",
+  "Mince pie o'clock.",
+  "Jingle all the way.",
+  "Santa paws are coming.",
+  "Very merry puzzlemas!",
+];
+
 export const QUOTES: string[] = [
   "meow!",
   "Feed me!",

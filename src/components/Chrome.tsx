@@ -1,9 +1,13 @@
-import { useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { GameId, GameMeta } from '../types';
 import { HEADER_IMAGE, HEADER_EYES } from '../cats/catImages';
-import { QUOTES } from '../cats/quotes';
+import { SEASONAL_HEADER_IMAGE, SEASONAL_EYES } from '../cats/seasonal';
+import { QUOTES, SEASONAL_QUOTES } from '../cats/quotes';
+import { resultLine } from '../cats/resultLines';
+import { fetchSettings, type SiteSettings } from '../lib/settings';
 import { Cat } from './Cats';
 import { hasUsedHint, hintPenalty, markHintUsed } from '../lib/storage';
+import { playMeow } from '../lib/sounds';
 
 // Cooper Black advance widths in em units, measured from Cooper-Black.otf
 // (scripts/quote-metrics.cjs). Used to size the phone callout font per quote:
@@ -41,21 +45,69 @@ function shuffledIndices(n: number): number[] {
 // Module-level shuffled deck: each page view or app open draws the next quote
 // (reshuffling when the deck runs out), so the callout only changes on
 // navigation - never on a timer - and never repeats until the deck cycles.
+// The deck identity is tracked so switching decks (e.g. seasonal) reshuffles.
 let quoteDeck: number[] = [];
 let quoteDeckPos = 0;
-function nextQuote(): string {
-  if (quoteDeckPos >= quoteDeck.length) {
-    quoteDeck = shuffledIndices(QUOTES.length);
+let quoteDeckSrc: string[] | null = null;
+function nextQuote(deck: string[]): string {
+  if (quoteDeckSrc !== deck || quoteDeckPos >= quoteDeck.length) {
+    quoteDeck = shuffledIndices(deck.length);
     quoteDeckPos = 0;
+    quoteDeckSrc = deck;
   }
-  return QUOTES[quoteDeck[quoteDeckPos++]];
+  return deck[quoteDeck[quoteDeckPos++]];
 }
 
 export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; showBack?: boolean; onBack?: () => void }) {
-  const [quote] = useState(nextQuote);
+  const [settings, setSettings] = useState<SiteSettings>({});
+  const [quote, setQuote] = useState(() => nextQuote(QUOTES));
+  const [tapCount, setTapCount] = useState(0);
+  const [blinkKey, setBlinkKey] = useState(0);
+  const [twitch, setTwitch] = useState(false);
+  const [hearts, setHearts] = useState<{ id: number; x: number }[]>([]);
+
+  const seasonal = !!settings.seasonal;
+  const deck = seasonal ? SEASONAL_QUOTES : QUOTES;
+  const eyes = seasonal ? SEASONAL_EYES : HEADER_EYES;
+
+  // Site settings (e.g. the seasonal cat) are published from the builder and
+  // fetched from the repo after mount.
+  useEffect(() => {
+    let live = true;
+    fetchSettings().then((s) => { if (live) setSettings(s); });
+    return () => { live = false; };
+  }, []);
+
+  // Re-pick the quote only when the deck actually changes (seasonal on/off).
+  const prevSeasonal = useRef(seasonal);
+  useEffect(() => {
+    if (prevSeasonal.current !== seasonal) {
+      prevSeasonal.current = seasonal;
+      setQuote(nextQuote(deck));
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [seasonal]);
+
+  // Tapping the cat: new quote, a blink, an ear twitch, a meow - and every
+  // third tap releases hearts. The tenth tap reveals a secret.
+  const onCatTap = () => {
+    const n = tapCount + 1;
+    setTapCount(n);
+    setQuote(n === 10 ? 'You found me!' : nextQuote(deck));
+    setBlinkKey((k) => k + 1);
+    setTwitch(true);
+    setTimeout(() => setTwitch(false), 450);
+    playMeow();
+    if (n % 3 === 0) {
+      const id = Date.now() + Math.random();
+      setHearts((h) => [...h, { id, x: 15 + Math.random() * 55 }]);
+      setTimeout(() => setHearts((h) => h.filter((x) => x.id !== id)), 1300);
+    }
+  };
+
   const lenClass = quote.length > 60 ? ' len-xl' : quote.length > 40 ? ' len-l' : quote.length > 24 ? ' len-m' : '';
   return (
-    <header className="masthead">
+    <header className={'masthead' + (seasonal ? ' seasonal' : '')}>
       <div className="masthead-row">
         <span className="masthead-spacer" />
         {showBack && (
@@ -77,12 +129,14 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
             <span className="logo-img-box">
               <span className="logo-img-inner">
               <img
-                className="masthead-img"
-                src={HEADER_IMAGE}
+                className={'masthead-img' + (twitch ? ' twitch' : '')}
+                src={seasonal ? SEASONAL_HEADER_IMAGE : HEADER_IMAGE}
                 alt="Quiz'Em – Quizzes for Em."
                 draggable={false}
+                onClick={onCatTap}
+                title="Meow!"
               />
-              {HEADER_EYES.map((e, i) => (
+              {eyes.map((e, i) => (
                 <span
                   key={i}
                   className="eyelid"
@@ -94,6 +148,21 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
                     animationDelay: `${i * 0.08}s`,
                   }}
                 />
+              ))}
+              {blinkKey > 0 && eyes.map((e, i) => (
+                <span
+                  key={'tap' + blinkKey + '-' + i}
+                  className="eyelid tap-blink"
+                  style={{
+                    left: `${e.x}%`,
+                    top: `${e.y}%`,
+                    width: `${e.rx * 2}%`,
+                    height: `${e.ry * 2}%`,
+                  }}
+                />
+              ))}
+              {hearts.map((h) => (
+                <span key={h.id} className="cat-heart" style={{ left: `${h.x}%` }}>♥</span>
               ))}
               </span>
             </span>
@@ -137,7 +206,7 @@ export function HintButton({ game, dateKey, maxScore, onHint }: {
       <button
         className="btn ghost"
         style={{ fontSize: 13, padding: '6px 16px' }}
-        onClick={() => { markHintUsed(game, dateKey); setUsed(true); onHint(); }}
+        onClick={() => { playMeow(); markHintUsed(game, dateKey); setUsed(true); onHint(); }}
       >
         Hint (−{penalty} pts)
       </button>
@@ -152,9 +221,11 @@ export function ResultCard({ meta, verdict, score, maxScore, sub, children }: {
   const ratio = maxScore > 0 ? score / maxScore : 0;
   const pose = ratio >= 0.7 ? 'sitFront' : ratio >= 0.4 ? 'loaf' : 'bellyUp';
   const anim = ratio >= 0.7 ? 'bob' : ratio >= 0.4 ? 'sway' : 'flop';
+  const says = useMemo(() => resultLine(meta.id), [meta.id]);
   return (
     <div className="result-card">
       <Cat pose={pose} size={96} anim={anim} className="result-cat" />
+      <p className="result-cat-says">{says}</p>
       <p className="result-verdict">{verdict}</p>
       <p className="result-score">{score}<span className="of"> / {maxScore}</span></p>
       {sub && <p className="result-sub">{sub}</p>}

@@ -5,6 +5,7 @@ import type { GameMeta } from '../types';
 import { HintButton, ResultCard } from './Chrome';
 import { answerMatches } from '../lib/dates';
 import { getStreak } from '../lib/storage';
+import { playPurr } from '../lib/sounds';
 
 type Mixed = ChoiceQuestion | FreeQuestion;
 export function isChoice(q: Mixed): q is ChoiceQuestion {
@@ -36,14 +37,14 @@ export function MixedQuestionFlow({ meta, questions, onDone, dateKey }: {
     setPicked(i);
     setAnswered(true);
     setWasRight(ok);
-    if (ok) setCorrect((c) => c + 1);
+    if (ok) { setCorrect((c) => c + 1); playPurr(); }
   };
 
   const submitTyped = () => {
     const ok = answerMatches(typed, fq.answer, fq.accept || []);
     setAnswered(true);
     setWasRight(ok);
-    if (ok) setCorrect((c) => c + 1);
+    if (ok) { setCorrect((c) => c + 1); playPurr(); }
   };
 
   const next = () => {

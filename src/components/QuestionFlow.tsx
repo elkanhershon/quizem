@@ -4,6 +4,7 @@ import type { ChoiceQuestion } from '../types';
 import type { GameMeta } from '../types';
 import { HintButton, ResultCard } from './Chrome';
 import { getStreak } from '../lib/storage';
+import { playPurr } from '../lib/sounds';
 
 export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone, dateKey }: {
   meta: GameMeta;
@@ -42,7 +43,7 @@ export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone, date
 
   const answer = (i: number | null) => {
     const isCorrect = i !== null && i === q.answerIndex;
-    if (isCorrect) setCorrect((c) => c + 1);
+    if (isCorrect) { setCorrect((c) => c + 1); playPurr(); }
     setPicked(i ?? -1);
   };
 

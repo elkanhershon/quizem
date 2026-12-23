@@ -1,9 +1,10 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import type { GameId } from '../types';
 import { Masthead } from '../components/Chrome';
 import { GAMES } from '../games/registry';
 import { REPO_OWNER, REPO_NAME, REPO_BRANCH } from '../lib/content';
 import { getToken, saveToken, publishFile } from '../lib/github';
+import { fetchSettings } from '../lib/settings';
 /* ---------- small form helpers ---------- */
 
 function Field({ label, value, onChange, placeholder, hint }: {
@@ -397,6 +398,7 @@ function validate(game: GameId, data: any): string[] {
     case 'chartem':
       push(Array.isArray(data.questions) && data.questions.length === 10, 'Exactly 10 questions are needed for a daily puzzle');
       (data.questions || []).forEach((q: any, i: number) => {
+
         push(!!q.q?.trim(), `Question ${i + 1}: text is empty`);
         if (Array.isArray(q.choices)) {
           push(q.choices.every((c: string) => c.trim()), `Question ${i + 1}: all four choices need text`);
@@ -484,6 +486,30 @@ export function Builder() {
   const [hasToken, setHasToken] = useState(!!getToken());
   const [publishStatus, setPublishStatus] = useState<{ ok: boolean; text: string; url?: string } | null>(null);
   const [publishing, setPublishing] = useState(false);
+  const [seasonal, setSeasonal] = useState(false);
+  const [settingsStatus, setSettingsStatus] = useState<string | null>(null);
+  const [publishingSettings, setPublishingSettings] = useState(false);
+
+  // Load the currently published site settings (e.g. the seasonal cat).
+  useEffect(() => {
+    let live = true;
+    fetchSettings().then((s) => { if (live) setSeasonal(!!s.seasonal); });
+    return () => { live = false; };
+  }, []);
+
+  const doPublishSettings = async () => {
+    setPublishingSettings(true);
+    setSettingsStatus(null);
+    const res = await publishFile(
+      'content/settings.json',
+      JSON.stringify({ seasonal }, null, 2),
+      `settings: seasonal cat ${seasonal ? 'on' : 'off'} (via Puzzle Builder)`
+    );
+    setPublishingSettings(false);
+    setSettingsStatus(res.ok
+      ? `Published! The seasonal cat is now ${seasonal ? 'ON' : 'OFF'} in the app (devices pick it up within a few minutes).`
+      : `Publish failed: ${res.error}`);
+  };
 
   const meta = GAMES.find((g) => g.id === game)!;
   const Editor = EDITORS[game];
@@ -640,6 +666,31 @@ export function Builder() {
         </div>
 
         {showJson && <textarea value={exported} readOnly spellCheck={false} />}
+
+        {/* Site-wide settings, published like a puzzle */}
+        <div className="field-card" style={{ marginTop: 22 }}>
+          <h4><span>Site settings</span></h4>
+          <label style={{ display: 'flex', alignItems: 'center', gap: 8, fontFamily: 'var(--font-ui)', fontSize: 14.5, cursor: 'pointer', marginTop: 4 }}>
+            <input type="checkbox" checked={seasonal} onChange={(e) => setSeasonal(e.target.checked)} />
+            Seasonal cat (Santa hat on the header cat + festive quotes)
+          </label>
+          <p className="hint">
+            Applies to the whole app on every device. Publish to switch it on or off - handy for Christmas,
+            Halloween, birthdays and other occasions.
+          </p>
+          {hasToken ? (
+            <button className="mini-btn" onClick={doPublishSettings} disabled={publishingSettings}>
+              {publishingSettings ? 'Publishing…' : 'Publish settings'}
+            </button>
+          ) : (
+            <p className="hint">Connect GitHub below to publish settings with one click.</p>
+          )}
+          {settingsStatus && (
+            <p className="hint" style={{ color: settingsStatus.startsWith('Published') ? 'var(--good)' : 'var(--bad)', fontWeight: 600 }}>
+              {settingsStatus}
+            </p>
+          )}
+        </div>
 
         {downloaded && (
           <div className="field-card" style={{ borderColor: 'var(--good)' }}>
