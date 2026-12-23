@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { GAMES, GAME_COMPONENTS } from './games/registry';
 import type { GameId } from './types';
-import { Masthead, SETTINGS_EVENT, StatChips } from './components/Chrome';
+import { Masthead, SETTINGS_EVENT, SettingsFooter, StatChips } from './components/Chrome';
 import { GameIcon } from './components/Icons';
 import { Cat } from './components/Cats';
 import { SoundCard, HolidayCard, BackupCard } from './components/SettingsCards';
@@ -85,6 +85,7 @@ export function App() {
           View the archive
         </a>
       </p>
+      <SettingsFooter />
     </>
   );
 }
@@ -131,6 +132,7 @@ function Home({ today, onOpen, onArchive, onStats, tick }: {
           <p>Streaks, bests and games played across every puzzle.</p>
           <Cat pose="stretch" size={110} anim="stretch" className="tile-cat" />
         </button>
+        <SettingsFooter />
       </div>
     </>
   );
@@ -164,6 +166,7 @@ function Preview({ id, today, onBack, onPlay, onArchive }: {
             <button className="btn ghost" onClick={onArchive}>Archive</button>
           </div>
         </div>
+        <SettingsFooter />
       </div>
     </>
   );
@@ -189,6 +192,7 @@ function Archive({ id, onBack }: { id: GameId; onBack: () => void }) {
           ))}
         </div>
         <div className="page-cat"><Cat pose="sitSide" size={90} anim="sway" /></div>
+        <SettingsFooter />
       </div>
     </>
   );
@@ -219,6 +223,7 @@ function Stats({ onBack }: { onBack: () => void }) {
         <BackupCard onRestored={() => setTick((t) => t + 1)} />
 
         <div className="page-cat"><Cat pose="tailUp" size={110} anim="bob" /></div>
+        <SettingsFooter />
       </div>
     </>
   );

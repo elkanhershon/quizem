@@ -61,7 +61,7 @@ function nextQuote(seasonal: boolean): string {
 
 export const SETTINGS_EVENT = 'quizem:settings';
 
-export function Masthead({ dateLine, showBack, onBack, showSettings = true }: { dateLine?: string; showBack?: boolean; onBack?: () => void; showSettings?: boolean }) {
+export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; showBack?: boolean; onBack?: () => void }) {
   const seasonal = useSeasonal();
   const [quote, setQuote] = useState(() => nextQuote(false));
   const [tapCount, setTapCount] = useState(0);
@@ -109,22 +109,6 @@ export function Masthead({ dateLine, showBack, onBack, showSettings = true }: { 
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M14.5 4.5 L7 12 L14.5 19.5" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
               <path d="M7.5 12 H20" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" />
-            </svg>
-          </button>
-        )}
-        {showSettings && (
-          <button
-            className="settings-link"
-            onClick={() => window.dispatchEvent(new Event(SETTINGS_EVENT))}
-            aria-label="Settings"
-            title="Settings"
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <g stroke="currentColor" strokeWidth="2.4" fill="none" strokeLinecap="round">
-                <path d="M4 7 H20" /><circle cx="9" cy="7" r="2.8" />
-                <path d="M4 12 H20" /><circle cx="15" cy="12" r="2.8" />
-                <path d="M4 17 H20" /><circle cx="7" cy="17" r="2.8" />
-              </g>
             </svg>
           </button>
         )}
@@ -183,6 +167,30 @@ export function Masthead({ dateLine, showBack, onBack, showSettings = true }: { 
       </div>
       <hr className="rule-thin" />
     </header>
+  );
+}
+
+/** Settings button for the bottom of each page (in the normal flow, not
+ *  floating). Dispatches SETTINGS_EVENT, which the App listens for. */
+export function SettingsFooter() {
+  return (
+    <div className="settings-footer">
+      <button
+        className="btn ghost settings-footer-btn"
+        onClick={() => window.dispatchEvent(new Event(SETTINGS_EVENT))}
+        aria-label="Settings"
+        title="Settings"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true" className="settings-footer-icon">
+          <g stroke="currentColor" strokeWidth="2.4" fill="none" strokeLinecap="round">
+            <path d="M4 7 H20" /><circle cx="9" cy="7" r="2.8" />
+            <path d="M4 12 H20" /><circle cx="15" cy="12" r="2.8" />
+            <path d="M4 17 H20" /><circle cx="7" cy="17" r="2.8" />
+          </g>
+        </svg>
+        Settings
+      </button>
+    </div>
   );
 }
 

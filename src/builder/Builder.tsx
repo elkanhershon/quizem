@@ -534,7 +534,7 @@ export function Builder() {
 
   return (
     <>
-      <Masthead dateLine="Puzzle Builder" showSettings={false} />
+      <Masthead dateLine="Puzzle Builder" />
       <div className="builder">
         <h2 className="game-title" style={{ color: 'var(--burgundy)' }}>Set a Puzzle</h2>
         <p className="game-byline">
