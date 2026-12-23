@@ -101,7 +101,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 /* Settings button at the bottom of each page (in the normal flow). */
 .settings-footer { display: flex; justify-content: center; margin: 26px 0 12px; }
 .settings-footer-btn { display: inline-flex; align-items: center; gap: 8px; }
-.settings-footer-icon { width: 16px; height: 16px; }
+.settings-footer-icon { width: 18px; height: 18px; }
 .masthead .wordmark { text-align: center; flex: 1; min-width: 0; }
 .logo-cat-wrap { position: relative; display: flex; justify-content: center; align-items: stretch; }
 .logo-bubble-slot { position: relative; flex: none; width: 0; align-self: stretch; }
