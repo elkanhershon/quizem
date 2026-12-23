@@ -165,7 +165,8 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
   const GROUP_COLORS = ['#c9a227', '#2e9e6b', '#2f7fd6', '#7c5cd6'];
   const colorFor = (theme: string) => {
     const idx = puzzle.groups.findIndex((g) => g.theme === theme);
-    return GROUP_COLORS[idx >= 0 ? idx : 0];
+    const c = GROUP_COLORS[idx >= 0 ? idx : 0];
+    return `color-mix(in srgb, ${c} 75%, #000)`; // deepened like the home tiles
   };
 
   return (
