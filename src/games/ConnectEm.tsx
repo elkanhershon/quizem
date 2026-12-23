@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { ConnectPuzzle, GameMeta } from '../types';
 import { GameShell, ResultCard } from '../components/Chrome';
 import { seededRandom, shuffle, hashStr, daysSinceEpoch } from '../lib/dates';
@@ -8,6 +8,45 @@ import { useOverride } from '../lib/content';
 
 type Phase = 'play' | 'done';
 const MISTAKES_ALLOWED = 4;
+
+// A wall tile whose label always fits inside the tile and the page:
+// two-word items wrap at the space, a single long word shrinks (measured
+// with the real font via canvas), and as a last resort the word breaks
+// rather than overflowing. Re-fits on resize and once webfonts have loaded.
+function WallTile({ word, selected, shake, onClick }: { word: string; selected: boolean; shake: boolean; onClick: () => void }) {
+  const ref = useRef<HTMLButtonElement | null>(null);
+  const [fontSize, setFontSize] = useState(13);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const fit = () => {
+      const cs = getComputedStyle(el);
+      const avail = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+        - parseFloat(cs.borderLeftWidth) - parseFloat(cs.borderRightWidth);
+      if (avail <= 0) return;
+      const ctx = document.createElement('canvas').getContext('2d');
+      if (!ctx) return;
+      ctx.font = `${cs.fontWeight} 13px ${cs.fontFamily}`;
+      let maxWord = 0;
+      for (const w of word.toUpperCase().split(/\s+/)) { // tiles display uppercase
+        maxWord = Math.max(maxWord, ctx.measureText(w).width);
+      }
+      setFontSize(maxWord > avail ? Math.max(8.5, Math.floor((avail / maxWord) * 13 * 10) / 10) : 13);
+    };
+    fit();
+    document.fonts?.ready.then(fit).catch(() => {});
+    window.addEventListener('resize', fit);
+    return () => window.removeEventListener('resize', fit);
+  }, [word]);
+  return (
+    <button
+      ref={ref}
+      className={'wall-tile' + (selected ? ' sel' : '') + (shake ? ' hint' : '')}
+      style={{ fontSize }}
+      onClick={onClick}
+    >{word}</button>
+  );
+}
 
 export function ConnectEm({ meta, dateKey, onFinish, result }: {
   meta: GameMeta; dateKey: string; onFinish: () => void; result?: { score: number; maxScore: number } | null;
@@ -148,11 +187,13 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
           </div>
         ))}
         {!allSolvedOrFailed && remainingTiles.map((w) => (
-          <button
+          <WallTile
             key={w}
-            className={'wall-tile' + (selected.includes(w) ? ' sel' : '') + (shake && selected.length === 0 ? ' hint' : '')}
+            word={w}
+            selected={selected.includes(w)}
+            shake={shake && selected.length === 0}
             onClick={() => toggle(w)}
-          >{w}</button>
+          />
         ))}
       </div>
       {!allSolvedOrFailed ? (

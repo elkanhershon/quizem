@@ -80,19 +80,22 @@ button { font-family: var(--font-ui); cursor: pointer; }
   position: absolute; /* floats over the spacer so every page's banner lays out identically */
   right: 16px;
   bottom: 10px;
-  font-family: var(--font-ui);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  color: var(--burgundy);
-  background: none;
-  border: none;
-  padding: 4px 0;
-  border-bottom: 1px solid var(--burgundy-hair);
-  white-space: nowrap;
-  transition: border-color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--ink); /* black pill button, like Play now */
+  color: #fff;
+  border: 2px solid var(--ink);
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.12s ease, border-color 0.12s ease;
 }
-.masthead .back-link:hover { border-bottom-color: var(--burgundy); }
+.masthead .back-link svg { width: 55%; height: 55%; }
+.masthead .back-link:hover { background: var(--burgundy); border-color: var(--burgundy); transform: scale(1.08); }
+.masthead .back-link:active { transform: scale(0.92); }
 .masthead .wordmark { text-align: center; flex: 1; min-width: 0; }
 .logo-cat-wrap { position: relative; display: flex; justify-content: center; align-items: stretch; }
 .logo-bubble-slot { position: relative; flex: none; width: 0; align-self: stretch; }
@@ -158,7 +161,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
   .masthead { padding: 22px 8px 0; } /* top room so tall callouts grow upward, never over the date */
   .masthead-row { position: relative; gap: 6px; }
   .masthead .masthead-spacer { width: 10px; }
-  .masthead .back-link { position: absolute; right: 6px; bottom: 6px; font-size: 11px; }
+  .masthead .back-link { right: 6px; bottom: 6px; width: 30px; height: 30px; }
   /* Symmetric padding keeps the logo perfectly centred. At 216px content
      width a 70px callout still fits on-screen to its left (360px geometry);
      the callout font is sized per quote (--qsize) so long words always fit. */
@@ -395,10 +398,10 @@ button { font-family: var(--font-ui); cursor: pointer; }
   border-radius: 999px;
   background: var(--burgundy-wash);
   color: var(--burgundy);
+
 }
 
 /* ---- archive + stats ---- */
-
 .archive-list { display: grid; gap: 8px; }
 .archive-row {
   display: flex; justify-content: space-between; align-items: center;
@@ -412,7 +415,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .stat-chip .lbl { font-family: var(--font-ui); font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); margin-top: 3px; }
 
 /* ---- wall / connections ---- */
-.wall-grid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 8px; }
+.wall-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; } /* minmax(0,1fr): tracks can never be forced wider than the page by long words */
 .wall-tile {
   aspect-ratio: 1.4;
   background: #f0efeC;
@@ -425,6 +428,12 @@ button { font-family: var(--font-ui); cursor: pointer; }
   text-transform: uppercase; /* Connect'Em items always display fully capitalised */
   padding: 6px;
   line-height: 1.2;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow-wrap: break-word; /* last resort: break rather than overflow the page */
   transition: background 0.12s ease, transform 0.1s ease;
 }
 .wall-tile:hover { background: #e6e4df; }
@@ -432,8 +441,8 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .wall-tile.sel { background: var(--ink); color: #fff; border-color: var(--ink); animation: popIn 0.15s ease; }
 .wall-tile.hint { animation: shakeX 0.35s ease; background: var(--bad-wash); }
 .wall-solved { grid-column: 1 / -1; border-radius: var(--radius-sm); padding: 13px 16px; text-align: center; animation: slideDown 0.3s ease both; color: #fff; }
-.wall-solved .ws-theme { font-family: var(--font-ui); font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; display: block; margin-bottom: 4px; }
-.wall-solved .ws-words { font-family: var(--font-ui); font-size: 14px; font-weight: 600; text-transform: uppercase; }
+.wall-solved .ws-theme { font-family: var(--font-ui); font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; display: block; margin-bottom: 4px; overflow-wrap: break-word; }
+.wall-solved .ws-words { font-family: var(--font-ui); font-size: 14px; font-weight: 600; text-transform: uppercase; overflow-wrap: break-word; }
 .mistakes-dots { display: flex; gap: 7px; justify-content: center; margin: 14px 0; }
 .mistakes-dots .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--ink); transition: background 0.2s ease; }
 .mistakes-dots .dot.used { background: var(--line-strong); }

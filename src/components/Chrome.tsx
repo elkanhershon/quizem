@@ -57,7 +57,14 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
     <header className="masthead">
       <div className="masthead-row">
         <span className="masthead-spacer" />
-        {showBack && <button className="back-link" onClick={onBack}>← All games</button>}
+        {showBack && (
+          <button className="back-link" onClick={onBack} aria-label="Back to all games" title="All games">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M14.5 4.5 L7 12 L14.5 19.5" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M7.5 12 H20" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" />
+            </svg>
+          </button>
+        )}
         <div className="wordmark">
           <div className="logo-cat-wrap">
             <span className="logo-bubble-slot">
