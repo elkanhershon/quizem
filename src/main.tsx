@@ -11,3 +11,10 @@ loadCooperFonts().finally(() => {
     </React.StrictMode>
   );
 });
+
+// Offline support: cache the app shell so it opens with no connection.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => { /* offline cache unavailable */ });
+  });
+}

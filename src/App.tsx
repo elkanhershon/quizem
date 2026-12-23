@@ -1,10 +1,12 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { GAMES, GAME_COMPONENTS } from './games/registry';
 import type { GameId } from './types';
 import { Masthead, StatChips } from './components/Chrome';
 import { GameIcon } from './components/Icons';
 import { Cat } from './components/Cats';
-import { getResult, getResults, getStreak, getPlayedCount, getBest } from './lib/storage';
+import { getResult, getResults, getStreak, getPlayedCount, getBest, exportBackup, importBackup } from './lib/storage';
+import { prewarmOverrides } from './lib/content';
+import { loadSyncConfig, saveSyncConfig, syncNow, type SyncConfig } from './lib/sync';
 import { formatDate, todayKey } from './lib/dates';
 
 type View =
@@ -19,6 +21,11 @@ export function App() {
   const [tick, setTick] = useState(0);
   const today = todayKey();
   const refresh = () => setTick((t) => t + 1);
+
+  // Cache today's puzzles on the device so the app works with no connection.
+  useEffect(() => {
+    prewarmOverrides(GAMES.map((g) => g.id), todayKey());
+  }, []);
 
   if (view.page === 'home') {
     return (
@@ -165,10 +172,43 @@ function Archive({ id, onBack }: { id: GameId; onBack: () => void }) {
 }
 
 function Stats({ onBack }: { onBack: () => void }) {
+  const [tick, setTick] = useState(0);
+  const [cfg, setCfg] = useState<SyncConfig>(() => loadSyncConfig());
+  const [msg, setMsg] = useState<string | null>(null);
+
+  const downloadBackup = () => {
+    const blob = new Blob([exportBackup()], { type: 'application/json' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `quizem-backup-${todayKey()}.json`;
+    a.click();
+    URL.revokeObjectURL(a.href);
+    setMsg('Backup downloaded.');
+  };
+
+  const restoreFile = (file: File | undefined) => {
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      const r = importBackup(String(reader.result || ''));
+      setMsg(r.ok ? 'Backup restored.' : r.error || 'Restore failed.');
+      if (r.ok) setTick((t) => t + 1);
+    };
+    reader.readAsText(file);
+  };
+
+  const doSync = async () => {
+    saveSyncConfig(cfg);
+    setMsg('Syncing…');
+    const result = await syncNow(cfg);
+    setMsg(result);
+    setTick((t) => t + 1);
+  };
+
   return (
     <>
       <Masthead showBack onBack={onBack} />
-      <div className="game">
+      <div className="game" key={tick}>
         <h2 className="game-title">Your Statistics</h2>
         <hr className="game-rule" />
         {GAMES.map((g) => (
@@ -181,6 +221,62 @@ function Stats({ onBack }: { onBack: () => void }) {
             ]} />
           </div>
         ))}
+
+        <div className="card" style={{ marginTop: 8 }}>
+          <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 20, margin: '0 0 6px', color: 'var(--ink)' }}>Backup &amp; restore</h3>
+          <p style={{ fontSize: 13.5, color: 'var(--ink-soft)', margin: '0 0 12px' }}>
+            Save your streaks and statistics to a file, or sync them to your own server, and restore them on any device.
+          </p>
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+            <button className="btn" onClick={downloadBackup}>Download backup</button>
+            <label className="btn ghost" style={{ cursor: 'pointer', display: 'inline-flex', alignItems: 'center' }}>
+              Restore from file
+              <input
+                type="file"
+                accept="application/json,.json"
+                style={{ display: 'none' }}
+                onChange={(e) => { restoreFile(e.target.files?.[0]); e.target.value = ''; }}
+              />
+            </label>
+          </div>
+          <details style={{ marginTop: 14 }}>
+            <summary style={{ cursor: 'pointer', fontWeight: 600, fontSize: 14, color: 'var(--ink)' }}>
+              Sync to your own server (advanced)
+            </summary>
+            <div style={{ marginTop: 10, display: 'grid', gap: 8 }}>
+              <input
+                className="text-input"
+                placeholder="Server address (web file URL)"
+                value={cfg.url}
+                onChange={(e) => setCfg({ ...cfg, url: e.target.value })}
+              />
+              <input
+                className="text-input"
+                placeholder="Username"
+                value={cfg.username}
+                onChange={(e) => setCfg({ ...cfg, username: e.target.value })}
+              />
+              <input
+                className="text-input"
+                type="password"
+                placeholder="Password"
+                value={cfg.password}
+                onChange={(e) => setCfg({ ...cfg, password: e.target.value })}
+              />
+              <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+                <button className="btn secondary" onClick={() => { saveSyncConfig(cfg); setMsg('Sync details saved on this device.'); }}>
+                  Save details
+                </button>
+                <button className="btn" onClick={doSync}>Sync now</button>
+              </div>
+              <p style={{ fontSize: 12, color: 'var(--ink-soft)', margin: 0 }}>
+                Your login details stay on this device. The server must allow connections from the app.
+              </p>
+            </div>
+          </details>
+          {msg && <p style={{ fontSize: 13.5, fontStyle: 'italic', color: 'var(--burgundy)', margin: '12px 0 0' }}>{msg}</p>}
+        </div>
+
         <div className="page-cat"><Cat pose="tailUp" size={110} anim="bob" /></div>
       </div>
     </>

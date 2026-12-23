@@ -2,20 +2,22 @@
 import { useEffect, useRef, useState } from 'react';
 import type { ChoiceQuestion } from '../types';
 import type { GameMeta } from '../types';
-import { ResultCard } from './Chrome';
+import { HintButton, ResultCard } from './Chrome';
 import { getStreak } from '../lib/storage';
 
-export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone }: {
+export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone, dateKey }: {
   meta: GameMeta;
   questions: ChoiceQuestion[];
   secondsPerQuestion?: number;
   onDone: (correct: number) => void;
+  dateKey?: string;
 }) {
   const [idx, setIdx] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [correct, setCorrect] = useState(0);
   const [timedOut, setTimedOut] = useState(false);
   const [remaining, setRemaining] = useState(secondsPerQuestion ?? 0);
+  const [eliminated, setEliminated] = useState<number | null>(null);
   const deadline = useRef(0);
 
   const q = questions[idx];
@@ -51,6 +53,7 @@ export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone }: {
       setIdx(idx + 1);
       setPicked(null);
       setTimedOut(false);
+      setEliminated(null);
     }
   };
 
@@ -81,8 +84,15 @@ export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone }: {
             if (i === q.answerIndex) cls += ' correct';
             else if (i === picked) cls += ' wrong';
           }
+          const isEliminated = i === eliminated && picked === null && !timedOut;
           return (
-            <button key={i} className={cls} disabled={picked !== null || timedOut} onClick={() => answer(i)}>
+            <button
+              key={i}
+              className={cls}
+              disabled={picked !== null || timedOut || isEliminated}
+              style={isEliminated ? { opacity: 0.4, textDecoration: 'line-through' } : undefined}
+              onClick={() => answer(i)}
+            >
               {c}
             </button>
           );
@@ -96,6 +106,17 @@ export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone }: {
           </div>
         )}
       </div>
+      {dateKey && picked === null && !timedOut && (
+        <HintButton
+          game={meta.id}
+          dateKey={dateKey}
+          maxScore={meta.maxScore}
+          onHint={() => {
+            const wrong = q.choices.findIndex((_, i) => i !== q.answerIndex && i !== eliminated);
+            if (wrong >= 0) setEliminated(wrong);
+          }}
+        />
+      )}
     </div>
   );
 }

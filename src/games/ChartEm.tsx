@@ -37,6 +37,7 @@ export function ChartEm({ meta, dateKey, onFinish, result }: {
         <MixedQuestionFlow
           meta={meta}
           questions={puzzle.questions}
+          dateKey={dateKey}
           onDone={(c) => {
             setCorrect(c);
             saveResult(meta.id, { dateKey, score: c, maxScore: puzzle.questions.length, completedAt: Date.now() });

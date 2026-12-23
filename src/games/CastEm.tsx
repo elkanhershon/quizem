@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import type { GameMeta } from '../types';
-import { GameShell, ResultCard } from '../components/Chrome';
+import { GameShell, HintButton, ResultCard } from '../components/Chrome';
 import { answerMatches, dailyRotation } from '../lib/dates';
 import { saveResult } from '../lib/storage';
 import bank from '../../content/banks/castem.json';
 import { useOverride } from '../lib/content';
 
-// Cast'Em v2 — Vulture Castmaster style: one film, name one actor.
+// Cast'Em v2 – Vulture Castmaster style: one film, name one actor.
 // Points decay from 200 to 100 over a 10-second window; after the window
 // each correct guess is worth a flat 100. Pass moves to the next film.
 
@@ -35,6 +35,7 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
   const [score, setScore] = useState(0);
   const [elapsed, setElapsed] = useState(0); // ms since film shown
   const [solved, setSolved] = useState(false);
+  const [hintText, setHintText] = useState<string | null>(null);
   const startRef = useRef(0);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
 
@@ -168,6 +169,15 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
             <button className="btn" onClick={submit} disabled={!typed.trim()}>Submit name</button>
             <button className="btn ghost" onClick={pass}>Pass</button>
           </div>
+          <HintButton
+            game={meta.id}
+            dateKey={dateKey}
+            maxScore={films.length * 200}
+            onHint={() => setHintText(`One cast member's name starts with \u201C${film.cast[0].trim()[0]}\u201D`)}
+          />
+          {hintText && (
+            <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontSize: 14, margin: '8px 0 0' }}>{hintText}</p>
+          )}
         </div>
       ) : (
         <p className={'cast-feedback ' + (feedback?.good ? 'good' : 'bad')}>{feedback?.text}</p>

@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import type { ChoiceQuestion, FreeQuestion } from '../types';
 import type { GameMeta } from '../types';
-import { ResultCard } from './Chrome';
+import { HintButton, ResultCard } from './Chrome';
 import { answerMatches } from '../lib/dates';
 import { getStreak } from '../lib/storage';
 
@@ -11,10 +11,11 @@ export function isChoice(q: Mixed): q is ChoiceQuestion {
   return Array.isArray((q as ChoiceQuestion).choices);
 }
 
-export function MixedQuestionFlow({ meta, questions, onDone }: {
+export function MixedQuestionFlow({ meta, questions, onDone, dateKey }: {
   meta: GameMeta;
   questions: Mixed[];
   onDone: (correct: number) => void;
+  dateKey?: string;
 }) {
   const [idx, setIdx] = useState(0);
   const [typed, setTyped] = useState('');
@@ -22,6 +23,8 @@ export function MixedQuestionFlow({ meta, questions, onDone }: {
   const [answered, setAnswered] = useState(false);
   const [wasRight, setWasRight] = useState(false);
   const [correct, setCorrect] = useState(0);
+  const [eliminated, setEliminated] = useState<number | null>(null);
+  const [hintText, setHintText] = useState<string | null>(null);
 
   const q = questions[idx];
   if (!q) return null;
@@ -45,7 +48,10 @@ export function MixedQuestionFlow({ meta, questions, onDone }: {
 
   const next = () => {
     if (idx + 1 >= questions.length) onDone(correct);
-    else { setIdx(idx + 1); setTyped(''); setPicked(null); setAnswered(false); }
+    else {
+      setIdx(idx + 1); setTyped(''); setPicked(null); setAnswered(false);
+      setEliminated(null); setHintText(null);
+    }
   };
 
   return (
@@ -63,8 +69,15 @@ export function MixedQuestionFlow({ meta, questions, onDone }: {
               if (i === (q as ChoiceQuestion).answerIndex) cls += ' correct';
               else if (i === picked) cls += ' wrong';
             }
+            const isEliminated = i === eliminated && !answered;
             return (
-              <button key={i} className={cls} disabled={answered} onClick={() => submitChoice(i)}>{c}</button>
+              <button
+                key={i}
+                className={cls}
+                disabled={answered || isEliminated}
+                style={isEliminated ? { opacity: 0.4, textDecoration: 'line-through' } : undefined}
+                onClick={() => submitChoice(i)}
+              >{c}</button>
             );
           })
         ) : (
@@ -96,7 +109,28 @@ export function MixedQuestionFlow({ meta, questions, onDone }: {
             <button className="btn" onClick={submitTyped} disabled={!typed.trim()}>Submit</button>
           </div>
         )}
+        {hintText && !answered && (
+          <p style={{ fontSize: 13.5, color: 'var(--burgundy)', fontStyle: 'italic', margin: '10px 0 0' }}>{hintText}</p>
+        )}
       </div>
+      {dateKey && !answered && (
+        <HintButton
+          game={meta.id}
+          dateKey={dateKey}
+          maxScore={meta.maxScore}
+          onHint={() => {
+            if (choice) {
+              const cq = q as ChoiceQuestion;
+              const wrong = cq.choices.findIndex((_, i) => i !== cq.answerIndex && i !== eliminated);
+              if (wrong >= 0) setEliminated(wrong);
+            } else {
+              const fq2 = q as FreeQuestion;
+              const letters = fq2.answer.replace(/[^A-Za-z]/g, '');
+              setHintText(`Starts with \u201C${fq2.answer.trim()[0]}\u201D · ${letters.length} letters`);
+            }
+          }}
+        />
+      )}
     </div>
   );
 }

@@ -42,6 +42,7 @@ export function SpeedEm({ meta, dateKey, onFinish, result }: {
           meta={meta}
           questions={puzzle.questions}
           secondsPerQuestion={10}
+          dateKey={dateKey}
           onDone={(c) => {
             setCorrect(c);
             saveResult(meta.id, { dateKey, score: c, maxScore: puzzle.questions.length, completedAt: Date.now() });

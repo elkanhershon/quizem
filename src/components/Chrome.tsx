@@ -1,8 +1,9 @@
 import { useState, type CSSProperties, type ReactNode } from 'react';
-import type { GameMeta } from '../types';
+import type { GameId, GameMeta } from '../types';
 import { HEADER_IMAGE, HEADER_EYES } from '../cats/catImages';
 import { QUOTES } from '../cats/quotes';
 import { Cat } from './Cats';
+import { hasUsedHint, hintPenalty, markHintUsed } from '../lib/storage';
 
 // Cooper Black advance widths in em units, measured from Cooper-Black.otf
 // (scripts/quote-metrics.cjs). Used to size the phone callout font per quote:
@@ -113,6 +114,33 @@ export function GameShell({ meta, children }: { meta: GameMeta; children: ReactN
       <p className="game-byline">{meta.byline}</p>
       <hr className="game-rule" />
       {children}
+    </div>
+  );
+}
+
+/** One hint per game per day. Using it costs a slice of the day's max score
+ *  (applied centrally in saveResult). onHint applies the game-specific help. */
+export function HintButton({ game, dateKey, maxScore, onHint }: {
+  game: GameId; dateKey: string; maxScore: number; onHint: () => void;
+}) {
+  const [used, setUsed] = useState(() => hasUsedHint(game, dateKey));
+  const penalty = hintPenalty(maxScore);
+  if (used) {
+    return (
+      <p style={{ textAlign: 'center', fontStyle: 'italic', fontSize: 13, color: 'var(--ink-soft)', margin: '10px 0 0' }}>
+        Hint used today (−{penalty} pts)
+      </p>
+    );
+  }
+  return (
+    <div style={{ textAlign: 'center', marginTop: 10 }}>
+      <button
+        className="btn ghost"
+        style={{ fontSize: 13, padding: '6px 16px' }}
+        onClick={() => { markHintUsed(game, dateKey); setUsed(true); onHint(); }}
+      >
+        Hint (−{penalty} pts)
+      </button>
     </div>
   );
 }

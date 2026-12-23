@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { GameMeta } from '../types';
-import { GameShell, ResultCard } from '../components/Chrome';
+import { GameShell, HintButton, ResultCard } from '../components/Chrome';
 import { answerMatches, dailyPick } from '../lib/dates';
 import { saveResult } from '../lib/storage';
 import bank from '../../content/banks/filmem.json';
@@ -27,6 +27,7 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
   const [active, setActive] = useState(0);
   const [lives, setLives] = useState(LIVES);
   const [message, setMessage] = useState<string | null>(null);
+  const [hintText, setHintText] = useState<string | null>(null);
   const [over, setOver] = useState(false);
 
   useEffect(() => {
@@ -168,6 +169,24 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
           <button className="btn" onClick={() => submit(active)} disabled={!values[active].trim()}>Submit</button>
           <button className="btn ghost" onClick={giveUp}>Give up on this cell</button>
         </div>
+      )}
+      {!over && (
+        <>
+          <HintButton
+            game={meta.id}
+            dateKey={dateKey}
+            maxScore={MAX_SCORE}
+            onHint={() => {
+              const row = Math.floor(active / 3);
+              const col = active % 3;
+              const title = puzzle.answers[row][col][0];
+              setHintText(`This cell's film starts with \u201C${title.trim()[0]}\u201D`);
+            }}
+          />
+          {hintText && (
+            <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontSize: 14, margin: '8px 0 0' }}>{hintText}</p>
+          )}
+        </>
       )}
       {over && (
         <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--ink-soft)', marginTop: 12 }}>

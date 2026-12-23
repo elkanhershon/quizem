@@ -53,3 +53,11 @@ export function clearOverrideCache() {
 export function useOverride<T>(game: GameId, dateKey: string): Promise<T | null> {
   return fetchOverride<T>(game, dateKey || todayKey());
 }
+
+/** Fetch today's overrides for every game in the background so they are
+ *  cached on the device and the app keeps working with no connection. */
+export function prewarmOverrides(games: GameId[], dateKey: string) {
+  for (const g of games) {
+    fetchOverride(g, dateKey).catch(() => { /* offline: cache fallback already handles it */ });
+  }
+}

@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { ConnectPuzzle, GameMeta } from '../types';
-import { GameShell, ResultCard } from '../components/Chrome';
+import { GameShell, HintButton, ResultCard } from '../components/Chrome';
 import { seededRandom, shuffle, hashStr, daysSinceEpoch } from '../lib/dates';
 import { saveResult, saveState, loadState, clearState } from '../lib/storage';
 import bank from '../../content/banks/connectem.json';
@@ -58,6 +58,7 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
   const [mistakes, setMistakes] = useState(0);
   const [message, setMessage] = useState<string | null>(null);
   const [shake, setShake] = useState(false);
+  const [showThemes, setShowThemes] = useState(false);
   const [phase, setPhase] = useState<Phase>('play');
   const stateKey = `connectem.${dateKey}`;
 
@@ -179,6 +180,14 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
         ))}
       </div>
       {message && <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontFamily: 'var(--font-ui)', fontSize: 14 }}>{message}</p>}
+      {!allSolvedOrFailed && (
+        <HintButton game={meta.id} dateKey={dateKey} maxScore={100} onHint={() => setShowThemes(true)} />
+      )}
+      {showThemes && !allSolvedOrFailed && (
+        <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontFamily: 'var(--font-ui)', fontSize: 14, margin: '8px 0 0' }}>
+          The four themes: {puzzle.groups.map((g) => g.theme).join(' · ')}
+        </p>
+      )}
       <div className="wall-grid">
         {solved.map((g) => (
           <div className="wall-solved" key={g.theme} style={{ background: colorFor(g.theme) }}>

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { GameMeta, PointlessPuzzle, PointlessRound } from '../types';
-import { GameShell, ResultCard } from '../components/Chrome';
+import { GameShell, HintButton, ResultCard } from '../components/Chrome';
 import { answerMatches, dailyPick } from '../lib/dates';
 import { saveResult, saveState, loadState, clearState } from '../lib/storage';
 import bank from '../../content/banks/nameem.json';
@@ -51,14 +51,15 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
   const [msg, setMsg] = useState<string | null>(null);
   const [done, setDone] = useState(false);
   const [finalScore, setFinalScore] = useState<number | null>(null);
+  const [hintText, setHintText] = useState<string | null>(null);
 
   const finishWith = (g: Given[][]) => {
     const total = g.reduce((s, r) => s + (r || []).reduce((t, a) => t + a.points, 0), 0);
     const score = Math.max(0, 100 - total);
     clearState(stateKey);
-    saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: score >= WIN_TARGET });
+    const stored = saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: score >= WIN_TARGET });
     setGiven(g);
-    setFinalScore(score);
+    setFinalScore(stored.score);
     setDone(true);
     onFinish();
   };
@@ -289,6 +290,26 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
 
       {msg && (
         <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', marginTop: 10 }}>{msg}</p>
+      )}
+
+      {list && slotsLeft > 0 && (
+        <>
+          <HintButton
+            game={meta.id}
+            dateKey={dateKey}
+            maxScore={100}
+            onHint={() => {
+              const remaining = (round as ListRound).answers
+                .filter((a) => !roundGiven.some((g) => g.answer === a.answer))
+                .sort((a, b) => a.points - b.points);
+              const best = remaining[0];
+              if (best) setHintText(`An answer on the board starts with \u201C${best.answer.trim()[0]}\u201D (${best.points} pts)`);
+            }}
+          />
+          {hintText && (
+            <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontSize: 14, margin: '8px 0 0' }}>{hintText}</p>
+          )}
+        </>
       )}
 
       <div style={{ display: 'flex', gap: 10, justifyContent: 'center', marginTop: 16 }}>

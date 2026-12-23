@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { GameMeta, VersePuzzle } from '../types';
-import { GameShell, ResultCard } from '../components/Chrome';
+import { GameShell, HintButton, ResultCard } from '../components/Chrome';
 import { answerMatches, dailyRotation } from '../lib/dates';
 import { saveResult } from '../lib/storage';
 import bank from '../../content/banks/verseem.json';
@@ -19,6 +19,7 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
   const [lineOk, setLineOk] = useState(false);
   const [poetOk, setPoetOk] = useState(false);
   const [score, setScore] = useState(0);
+  const [hintText, setHintText] = useState<string | null>(null);
 
   useEffect(() => {
     let live = true;
@@ -68,7 +69,7 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
       saveResult(meta.id, { dateKey, score, maxScore: puzzle.passages.length * 2, completedAt: Date.now() });
       onFinish();
     } else {
-      setIdx(idx + 1); setLine(''); setPoet(''); setStage('line'); setLineOk(false); setPoetOk(false);
+      setIdx(idx + 1); setLine(''); setPoet(''); setStage('line'); setLineOk(false); setPoetOk(false); setHintText(null);
     }
   };
 
@@ -129,6 +130,25 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
               {idx + 1 >= puzzle.passages.length ? 'See results' : 'Next passage'}
             </button>
           </div>
+        )}
+        {stage !== 'revealed' && (
+          <>
+            <HintButton
+              game={meta.id}
+              dateKey={dateKey}
+              maxScore={puzzle.passages.length * 2}
+              onHint={() => {
+                if (stage === 'line') {
+                  setHintText(`The missing word starts with \u201C${p.answer.trim()[0]}\u201D`);
+                } else {
+                  setHintText(`The writer's name starts with \u201C${p.poet.trim()[0]}\u201D`);
+                }
+              }}
+            />
+            {hintText && (
+              <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontSize: 14, margin: '8px 0 0' }}>{hintText}</p>
+            )}
+          </>
         )}
       </div>
     </GameShell>

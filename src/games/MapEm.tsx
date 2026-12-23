@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { GameMeta, MapPuzzle } from '../types';
-import { GameShell, ResultCard } from '../components/Chrome';
+import { GameShell, HintButton, ResultCard } from '../components/Chrome';
 import { answerMatches, dailyPick } from '../lib/dates';
 import { saveResult } from '../lib/storage';
 import bank from '../../content/banks/mapem.json';
@@ -17,6 +17,8 @@ export function MapEm({ meta, dateKey, onFinish, result }: {
   const [wrong, setWrong] = useState<string[]>([]);
   const [solved, setSolved] = useState<number | null>(null); // clue index it was solved on
   const [failed, setFailed] = useState(false);
+  const [hintText, setHintText] = useState<string | null>(null);
+  const [finalScore, setFinalScore] = useState<number | null>(null);
 
   useEffect(() => {
     let live = true;
@@ -47,7 +49,8 @@ export function MapEm({ meta, dateKey, onFinish, result }: {
     if (answerMatches(guess, puzzle.country)) {
       const score = CLUE_SCORES[clueCount - 1];
       setSolved(clueCount - 1);
-      saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: true });
+      const stored = saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: true });
+      setFinalScore(stored.score);
       onFinish();
     } else if (clueCount >= 5) {
       setFailed(true);
@@ -93,13 +96,25 @@ export function MapEm({ meta, dateKey, onFinish, result }: {
           <div style={{ marginTop: 12 }}>
             <button className="btn" onClick={submit} disabled={!guess.trim()}>Submit guess</button>
           </div>
+          <HintButton
+            game={meta.id}
+            dateKey={dateKey}
+            maxScore={100}
+            onHint={() => {
+              const letters = puzzle.country.replace(/[^A-Za-z]/g, '');
+              setHintText(`Starts with \u201C${puzzle.country.trim()[0]}\u201D · ${letters.length} letters`);
+            }}
+          />
+          {hintText && (
+            <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontSize: 14, margin: '8px 0 0' }}>{hintText}</p>
+          )}
         </div>
       )}
       {isOver && (
         <ResultCard
           meta={meta}
           verdict={failed ? 'Out of clues.' : ['Astonishing.', 'Impressive.', 'Well travelled.', 'A fair guess.', 'Down to the wire.'][solved!]}
-          score={failed ? 0 : CLUE_SCORES[solved!]}
+          score={failed ? 0 : (finalScore ?? CLUE_SCORES[solved!])}
           maxScore={100}
           sub={`The answer was ${puzzle.country}.`}
         />
