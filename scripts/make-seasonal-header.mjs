@@ -23,16 +23,16 @@ const W = meta.width;
 const H = meta.height;
 const NH = H + TOP;
 
-// Santa hat in new-canvas coordinates: white fill, black ink outline,
-// matching the artwork's style. Cat head top is at y = TOP.
+// Santa hat in new-canvas coordinates: red cone, white brim and pompom,
+// black ink outlines matching the artwork's style. Cat head top is at y = TOP.
 const hatSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${NH}">
-  <g fill="#ffffff" stroke="#000000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
-    <!-- cone, leaning right, seated on the brim -->
-    <path d="M 28 ${TOP + 28} L 98 ${TOP - 54} Q 132 ${TOP - 66} 162 ${TOP - 40} L 152 ${TOP + 28} Z" />
+  <g stroke="#000000" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <!-- cone, leaning right -->
+    <path d="M 28 ${TOP + 28} L 98 ${TOP - 54} Q 132 ${TOP - 66} 162 ${TOP - 40} L 152 ${TOP + 28} Z" fill="#d9482b" />
     <!-- pompom at the flopped tip -->
-    <circle cx="182" cy="${TOP - 24}" r="22" />
+    <circle cx="182" cy="${TOP - 24}" r="22" fill="#ffffff" />
     <!-- brim across the forehead, over the ear tops -->
-    <rect x="10" y="${TOP + 16}" width="152" height="34" rx="17" />
+    <rect x="10" y="${TOP + 16}" width="152" height="34" rx="17" fill="#ffffff" />
   </g>
 </svg>`;
 

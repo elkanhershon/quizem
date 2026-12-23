@@ -162,6 +162,28 @@ button { font-family: var(--font-ui); cursor: pointer; }
   font-size: 15px;
   color: var(--ink);
 }
+
+/* ---- holiday mode snowfall (rendered by Snowfall.tsx) ---- */
+.snowfall {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  overflow: hidden;
+}
+.snowflake {
+  position: absolute;
+  top: -5vh;
+  border-radius: 50%;
+  background: #b7cde0;
+  animation-name: snowFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes snowFall {
+  from { transform: translate3d(0, -5vh, 0); }
+  to { transform: translate3d(var(--drift, 20px), 105vh, 0); }
+}
 /* Callout perched in the banner's left padding at the cat's mouth height,
    tail pointing right at his mouth. Quotes swap via opacity transition. */
 .meow-bubble {
@@ -377,6 +399,7 @@ button { font-family: var(--font-ui); cursor: pointer; }
 }
 .text-input:focus { outline: none; border-color: var(--burgundy-hair); box-shadow: 0 0 0 3px var(--burgundy-wash); }
 
+
 /* ---- questions ---- */
 .choice-btn {
   display: block;
@@ -398,7 +421,6 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .choice-btn.correct { background: var(--good-wash); border-color: var(--good); color: var(--good); font-weight: 700; animation: popIn 0.25s ease; }
 .choice-btn.wrong { background: var(--bad-wash); border-color: var(--bad); color: var(--bad); animation: shakeX 0.3s ease; }
 .choice-btn:disabled { cursor: default; }
-
 
 .question-text {
   font-family: var(--font-reading);

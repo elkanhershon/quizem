@@ -4,8 +4,9 @@ import { HEADER_IMAGE, HEADER_EYES } from '../cats/catImages';
 import { SEASONAL_HEADER_IMAGE, SEASONAL_EYES } from '../cats/seasonal';
 import { QUOTES, SEASONAL_QUOTES } from '../cats/quotes';
 import { resultLine } from '../cats/resultLines';
-import { fetchSettings, getSeasonalOverride, SEASONAL_EVENT, type SiteSettings } from '../lib/settings';
+import { useSeasonal } from '../lib/useSeasonal';
 import { Cat } from './Cats';
+import { Snowfall } from './Snowfall';
 import { hasUsedHint, hintPenalty, markHintUsed } from '../lib/storage';
 import { playMeow } from '../lib/sounds';
 
@@ -33,8 +34,8 @@ function phoneQuoteSize(quote: string): number {
   return Math.min(lenCap, fit);
 }
 
-function shuffledIndices(n: number): number[] {
-  const a = [...Array(n).keys()];
+function shuffled<T>(arr: T[]): T[] {
+  const a = [...arr];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [a[i], a[j]] = [a[j], a[i]];
@@ -42,57 +43,38 @@ function shuffledIndices(n: number): number[] {
   return a;
 }
 
-// Module-level shuffled deck: each page view or app open draws the next quote
-// (reshuffling when the deck runs out), so the callout only changes on
-// navigation - never on a timer - and never repeats until the deck cycles.
-// The deck identity is tracked so switching decks (e.g. seasonal) reshuffles.
-let quoteDeck: number[] = [];
-let quoteDeckPos = 0;
-let quoteDeckSrc: string[] | null = null;
-function nextQuote(deck: string[]): string {
-  if (quoteDeckSrc !== deck || quoteDeckPos >= quoteDeck.length) {
-    quoteDeck = shuffledIndices(deck.length);
-    quoteDeckPos = 0;
-    quoteDeckSrc = deck;
+// Module-level quote queue: each page view, app open or cat tap draws the next
+// quote - never on a timer. In holiday mode the festive deck plays through
+// first, then the original set takes over and cycles forever; in normal mode
+// the original set cycles alone. Switching mode rebuilds the queue.
+let quoteQueue: string[] = [];
+let quoteMode: boolean | null = null;
+
+function nextQuote(seasonal: boolean): string {
+  if (quoteMode !== seasonal) {
+    quoteMode = seasonal;
+    quoteQueue = seasonal ? [...shuffled(SEASONAL_QUOTES), ...shuffled(QUOTES)] : shuffled(QUOTES);
   }
-  return deck[quoteDeck[quoteDeckPos++]];
+  if (quoteQueue.length === 0) quoteQueue = shuffled(QUOTES); // original set cycles forever
+  return quoteQueue.shift()!;
 }
 
 export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; showBack?: boolean; onBack?: () => void }) {
-  const [settings, setSettings] = useState<SiteSettings>({});
-  const [override, setOverride] = useState<boolean | null>(() => getSeasonalOverride());
-  const [quote, setQuote] = useState(() => nextQuote(QUOTES));
+  const seasonal = useSeasonal();
+  const [quote, setQuote] = useState(() => nextQuote(false));
   const [tapCount, setTapCount] = useState(0);
   const [blinkKey, setBlinkKey] = useState(0);
   const [twitch, setTwitch] = useState(false);
   const [hearts, setHearts] = useState<{ id: number; x: number }[]>([]);
 
-  // The in-app holiday-mode toggle (Statistics page) overrides the published
-  // setting on this device and broadcasts changes to open mastheads.
-  useEffect(() => {
-    const onChange = () => setOverride(getSeasonalOverride());
-    window.addEventListener(SEASONAL_EVENT, onChange);
-    return () => window.removeEventListener(SEASONAL_EVENT, onChange);
-  }, []);
-
-  const seasonal = override ?? !!settings.seasonal;
-  const deck = seasonal ? SEASONAL_QUOTES : QUOTES;
   const eyes = seasonal ? SEASONAL_EYES : HEADER_EYES;
 
-  // Site settings (e.g. the seasonal cat) are published from the builder and
-  // fetched from the repo after mount.
-  useEffect(() => {
-    let live = true;
-    fetchSettings().then((s) => { if (live) setSettings(s); });
-    return () => { live = false; };
-  }, []);
-
-  // Re-pick the quote only when the deck actually changes (seasonal on/off).
+  // Re-pick the quote only when holiday mode actually changes.
   const prevSeasonal = useRef(seasonal);
   useEffect(() => {
     if (prevSeasonal.current !== seasonal) {
       prevSeasonal.current = seasonal;
-      setQuote(nextQuote(deck));
+      setQuote(nextQuote(seasonal));
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [seasonal]);
@@ -102,7 +84,7 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
   const onCatTap = () => {
     const n = tapCount + 1;
     setTapCount(n);
-    setQuote(n === 10 ? 'You found me!' : nextQuote(deck));
+    setQuote(n === 10 ? 'You found me!' : nextQuote(seasonal));
     setBlinkKey((k) => k + 1);
     setTwitch(true);
     setTimeout(() => setTwitch(false), 450);
@@ -117,6 +99,7 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
   const lenClass = quote.length > 60 ? ' len-xl' : quote.length > 40 ? ' len-l' : quote.length > 24 ? ' len-m' : '';
   return (
     <header className={'masthead' + (seasonal ? ' seasonal' : '')}>
+      {seasonal && <Snowfall />}
       <div className="masthead-row">
         <span className="masthead-spacer" />
         {showBack && (
