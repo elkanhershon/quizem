@@ -1,0 +1,81 @@
+{
+  "films": [
+    {
+      "title": "Eternity",
+      "year": 2025,
+      "cast": [
+        "Elizabeth Olsen",
+        "Miles Teller",
+        "Callum Turner",
+        "Da'Vine Joy Randolph",
+        "John Early",
+        "Barry Primus",
+        "Betty Buckley",
+        "Darryl Scheelar",
+        "Danny Mac",
+        "Damon Johnson"
+      ]
+    },
+    {
+      "title": "Thunderbolts*",
+      "year": 2025,
+      "cast": [
+        "Florence Pugh",
+        "Sebastian Stan",
+        "Julia Louis-Dreyfus",
+        "Lewis Pullman",
+        "David Harbour",
+        "Wyatt Russell",
+        "Hannah John-Kamen",
+        "Olga Kurylenko",
+        "Geraldine Viswanathan"
+      ]
+    },
+    {
+      "title": "Klaus",
+      "year": 2019,
+      "cast": [
+        "Jason Schwartzman J.K. Simmons",
+        "JK Simmons",
+        "Rashida Jones",
+        "Joan Cusack",
+        "Norm Macdonald"
+      ]
+    },
+    {
+      "title": "The Social Reckoning",
+      "year": 2026,
+      "cast": [
+        "Mikey Madison",
+        "Jeremy Allen White",
+        "Jeremy Strong",
+        "Betty Gilpin",
+        "Wunmi Mosaku",
+        "Billy Magnussen",
+        "Bill Burr"
+      ]
+    },
+    {
+      "title": "Hannah and Her Sisters",
+      "year": 1986,
+      "cast": [
+        "Mia Farrow",
+        "Barbara Hershey",
+        "Dianne Wiest",
+        "Woody Allen",
+        "Michael Caine",
+        "Lloyd Nolan",
+        "Maureen O'Sullivan",
+        "Carrie Fisher",
+        "Julie Kavner",
+        "Max von Sydow",
+        "Julia Louis-Dreyfus",
+        "Sam Waterston",
+        "Tony Roberts",
+        "J.T. Walsh",
+        "Daniel Stern",
+        "John Turturro"
+      ]
+    }
+  ]
+}
