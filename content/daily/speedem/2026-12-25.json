@@ -1,0 +1,106 @@
+{
+  "questions": [
+    {
+      "q": "Christmas only became a public holiday in 1958 in which nation?",
+      "choices": [
+        "Ireland",
+        "East Germany",
+        "Scotland",
+        "Catalonia"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "q": "Since 1947, the Trafalgar Square Christmas Tree is erected every year. But which country was it a gift from as a thank you for Britain's support during World War II?",
+      "choices": [
+        "Belgium",
+        "Norway",
+        "Finland",
+        "Russia"
+      ],
+      "answerIndex": 1,
+      "note": "Finland was an Axis power, Belgium don't grow Christmas trees and Russia was under deep Soviet rule."
+    },
+    {
+      "q": "What is the name for the final night of the twelve days of Christmas?",
+      "choices": [
+        "Eucharist",
+        "Advent Eve",
+        "Lourdes Night",
+        "Epiphany"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "q": "And when is the final night of Christmas?",
+      "choices": [
+        "25th December",
+        "31st December",
+        "6th January",
+        "3rd January"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "q": "Which Christmas song was the first to be played in outer space?",
+      "choices": [
+        "Jingle Bells",
+        "All I Want For Christmas",
+        "Silent Night",
+        "Auld Lang Syne"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "q": "What town is cited as Santa's official address?",
+      "choices": [
+        "Lapland",
+        "Reindeerland",
+        "Svalbard",
+        "Ogre"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "q": "What is the town the official Santa ACTUALLY lives in?",
+      "choices": [
+        "Lapland",
+        "Winterswijk",
+        "Rovaniemi",
+        "Bodø"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "q": "Doctor Who is known for its recurring Christmas specials - but which Christmas special is the most watched Doctor Who episode ever?",
+      "choices": [
+        "The Christmas Invasion",
+        "The Runaway Bride",
+        "A Christmas Carol",
+        "Voyage of the Damned"
+      ],
+      "answerIndex": 3,
+      "note": "Voyage of the Damned features a replica of the Titanic in space, Kylie Minogue and a chestnut-resembling cyborg alien."
+    },
+    {
+      "q": "What is the highest-grossing Christmas film of all time?",
+      "choices": [
+        "Red One (2024)",
+        "The Grinch (2018)",
+        "A Christmas Carol (2009)",
+        "Home Alone (1990)"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "q": "In which country is Santa called Kanakaloka in which country?",
+      "choices": [
+        "Hawaii",
+        "Iceland",
+        "Croatia",
+        "South Africa"
+      ],
+      "answerIndex": 0
+    }
+  ]
+}
