@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
-import type { GameMeta } from '../types';
+import type { GameMeta, GameResult } from '../types';
 import { GameShell, HintButton, ResultCard } from '../components/Chrome';
+import { ReviewPanel } from '../components/ReviewPanel';
 import { answerMatches, dailyRotation } from '../lib/dates';
 import { saveResult } from '../lib/storage';
 import bank from '../../content/banks/castem.json';
@@ -26,7 +27,7 @@ const isValidFilm = (f: any): f is Film =>
   f && typeof f.title === 'string' && f.title.trim() && Array.isArray(f.cast) && f.cast.length > 0;
 
 export function CastEm({ meta, dateKey, onFinish, result }: {
-  meta: GameMeta; dateKey: string; onFinish: () => void; result: { score: number; maxScore: number } | null;
+  meta: GameMeta; dateKey: string; onFinish: () => void; result: GameResult | null;
 }) {
   const [films, setFilms] = useState<Film[] | null>(null);
   const [idx, setIdx] = useState(0);
@@ -38,6 +39,7 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
   const [hintText, setHintText] = useState<string | null>(null);
   const startRef = useRef(0);
   const timerRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const namedRef = useRef<Record<number, string>>({});
 
   useEffect(() => {
     let live = true;
@@ -73,6 +75,7 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
       <GameShell meta={meta}>
         <ResultCard meta={meta} verdict={verdict} score={result.score} maxScore={result.maxScore}
           sub="200 points for a lightning-fast name, 100 minimum – the clock is always running." />
+        {result.review && <ReviewPanel doc={result.review} />}
       </GameShell>
     );
   }
@@ -84,7 +87,8 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
   const potential = solved ? 0 : pointsFor(elapsed);
 
   const finishGame = (finalScore: number) => {
-    saveResult(meta.id, { dateKey, score: finalScore, maxScore: MAX_SCORE, completedAt: Date.now(), won: finalScore >= MAX_SCORE * 0.6 });
+    saveResult(meta.id, { dateKey, score: finalScore, maxScore: MAX_SCORE, completedAt: Date.now(), won: finalScore >= MAX_SCORE * 0.6,
+      review: { kind: 'cast', items: films.map((f, i) => ({ film: f.title, year: f.year, cast: f.cast, named: namedRef.current[i] })) } });
     onFinish();
   };
 
@@ -107,6 +111,7 @@ export function CastEm({ meta, dateKey, onFinish, result }: {
     if (!q || solved) return;
     const hit = film.cast.find((c) => answerMatches(q, c));
     if (hit) {
+      namedRef.current[idx] = hit;
       const pts = pointsFor(Date.now() - startRef.current);
       const newScore = score + pts;
       setSolved(true);

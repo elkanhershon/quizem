@@ -1,5 +1,5 @@
 import type { ComponentType } from 'react';
-import type { GameId, GameMeta } from '../types';
+import type { GameId, GameMeta, GameResult } from '../types';
 import { SpeedEm } from './SpeedEm';
 import { ConnectEm } from './ConnectEm';
 import { MapEm } from './MapEm';
@@ -14,7 +14,7 @@ export interface GameProps {
   meta: GameMeta;
   dateKey: string;
   onFinish: () => void;
-  result: { score: number; maxScore: number } | null;
+  result: GameResult | null;
 }
 
 export const GAMES: GameMeta[] = [

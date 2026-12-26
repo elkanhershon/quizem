@@ -5,6 +5,7 @@ import { Masthead, SETTINGS_EVENT, SettingsFooter, StatChips } from './component
 import { GameIcon } from './components/Icons';
 import { Cat } from './components/Cats';
 import { SoundCard, HolidayCard, BackupCard } from './components/SettingsCards';
+import { ReviewBody } from './components/ReviewPanel';
 import { getResult, getResults, getStreak, getPlayedCount, getBest } from './lib/storage';
 import { prewarmOverrides } from './lib/content';
 import { playJingle } from './lib/sounds';
@@ -183,12 +184,20 @@ function Archive({ id, onBack }: { id: GameId; onBack: () => void }) {
         <h2 className="game-title">{meta.name} – Archive</h2>
         <hr className="game-rule" />
         {keys.length === 0 && <p style={{ fontStyle: 'italic', color: 'var(--ink-soft)' }}>No plays yet. The archive fills as you go.</p>}
+        {keys.length > 0 && <p className="review-note">Tap a day to see your answers and the finished puzzle.</p>}
         <div className="archive-list">
           {keys.map((k) => (
-            <div className="archive-row" key={k}>
-              <span>{/^-W\w|^.{4}-W\d{2}$/.test(k) ? `Week ${k.split('-W')[1]}, ${k.split('-W')[0]}` : formatDate(k)}</span>
-              <span className="score">{results[k].score} / {results[k].maxScore}</span>
-            </div>
+            <details className="archive-row archive-details" key={k}>
+              <summary>
+                <span>{/^-W\w|^.{4}-W\d{2}$/.test(k) ? `Week ${k.split('-W')[1]}, ${k.split('-W')[0]}` : formatDate(k)}</span>
+                <span className="score">{results[k].score} / {results[k].maxScore}</span>
+              </summary>
+              <div className="archive-review-wrap">
+                {results[k].review
+                  ? <ReviewBody doc={results[k].review} />
+                  : <p className="review-empty">No answer review was saved for this day.</p>}
+              </div>
+            </details>
           ))}
         </div>
         <div className="page-cat"><Cat pose="sitSide" size={90} anim="sway" /></div>

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
-import type { GameMeta, PointlessPuzzle, PointlessRound } from '../types';
+import type { GameMeta, GameResult, PointlessPuzzle, PointlessRound } from '../types';
 import { GameShell, HintButton, ResultCard } from '../components/Chrome';
+import { ReviewPanel } from '../components/ReviewPanel';
 import { answerMatches, dailyPick } from '../lib/dates';
 import { saveResult, saveState, loadState, clearState } from '../lib/storage';
 import bank from '../../content/banks/nameem.json';
@@ -41,7 +42,7 @@ function verdictFor(score: number): string {
 const FOOTNOTE = 'Points are our estimate of how many out of 100 people surveyed would give each answer.';
 
 export function NameEm({ meta, dateKey, onFinish, result }: {
-  meta: GameMeta; dateKey: string; onFinish: () => void; result: { score: number; maxScore: number } | null;
+  meta: GameMeta; dateKey: string; onFinish: () => void; result: GameResult | null;
 }) {
   const stateKey = `nameem.${dateKey}`;
   const [puzzle, setPuzzle] = useState<PointlessPuzzle | null>(null);
@@ -53,11 +54,21 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
   const [finalScore, setFinalScore] = useState<number | null>(null);
   const [hintText, setHintText] = useState<string | null>(null);
 
-  const finishWith = (g: Given[][]) => {
+  const finishWith = (g: Given[][], p?: PointlessPuzzle | null) => {
     const total = g.reduce((s, r) => s + (r || []).reduce((t, a) => t + a.points, 0), 0);
     const score = Math.max(0, 100 - total);
     clearState(stateKey);
-    const stored = saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: score >= WIN_TARGET });
+    const pz = p ?? puzzle;
+    const review: GameResult['review'] = pz ? {
+      kind: 'pointless',
+      rounds: pz.rounds.map((r, i) => ({
+        category: r.category,
+        prompt: r.kind === 'list' ? r.prompt : undefined,
+        board: r.answers.map((a) => ({ answer: a.answer, points: a.points })),
+        given: (g[i] || []).map((x) => ({ answer: x.answer, points: x.points, incorrect: x.incorrect })),
+      })),
+    } : undefined;
+    const stored = saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: score >= WIN_TARGET, review });
     setGiven(g);
     setFinalScore(stored.score);
     setDone(true);
@@ -82,7 +93,7 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
       if (saved && sigOk && idxOk && isValidGiven(saved.given)) {
         if (saved.roundIdx >= ROUNDS) {
           setPuzzle(p);
-          finishWith(saved.given);
+          finishWith(saved.given, p);
           return;
         }
         setPuzzle(p);
@@ -197,6 +208,7 @@ export function NameEm({ meta, dateKey, onFinish, result }: {
         >
           <p className="pp-foot">{FOOTNOTE}</p>
         </ResultCard>
+        {result.review && <ReviewPanel doc={result.review} />}
       </GameShell>
     );
   }

@@ -10,7 +10,42 @@ export interface GameResult {
   maxScore: number;
   completedAt: number;
   won?: boolean;
+  review?: ReviewDoc;
 }
+
+// ---- archive review payloads (saved with each result) ----
+
+export interface ReviewItem {
+  q: string; // the question or prompt
+  answer: string; // the correct answer
+  given?: string | null; // what the player answered, if anything
+  correct?: boolean;
+}
+
+export type ReviewDoc =
+  | { kind: 'questions'; items: ReviewItem[] }
+  | { kind: 'wall'; groups: { theme: string; words: string[] }[]; solvedByPlayer: number }
+  | {
+      kind: 'matrix';
+      rows: string[];
+      cols: string[];
+      cells: { title: string; given: string; status: 'solved' | 'miss' }[][];
+    }
+  | { kind: 'country'; country: string; clues: string[]; given: string[] }
+  | { kind: 'cast'; items: { film: string; year: number; cast: string[]; named?: string }[] }
+  | {
+      kind: 'verse';
+      items: { passage: string; answer: string; poet: string; work?: string; lineGiven?: string; poetGiven?: string }[];
+    }
+  | {
+      kind: 'pointless';
+      rounds: {
+        category: string;
+        prompt?: string;
+        board: { answer: string; points: number }[];
+        given: { answer: string; points: number; incorrect?: boolean }[];
+      }[];
+    };
 
 export interface GameMeta {
   id: GameId;
@@ -82,7 +117,7 @@ export interface CastPuzzle { films: CastFilm[] }
 export interface FilmMatrixPuzzle {
   rows: { label: string }[];
   cols: { label: string }[];
-  answers: string[][]; // [row][col] accepted titles (first is canonical)
+  answers: string[][][]; // [row][col] -> accepted titles (first is canonical)
 }
 
 export type PointlessRound =

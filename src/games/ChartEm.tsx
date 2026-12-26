@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
-import type { ChartPuzzle, GameMeta } from '../types';
+import type { ChartPuzzle, GameMeta, GameResult } from '../types';
 import { GameShell } from '../components/Chrome';
+import { ReviewPanel } from '../components/ReviewPanel';
 import { MixedQuestionFlow, TypedResults } from '../components/MixedFlow';
 import { dailyRotation } from '../lib/dates';
 import { saveResult } from '../lib/storage';
@@ -10,7 +11,7 @@ import { useOverride } from '../lib/content';
 const PER_DAY = 10;
 
 export function ChartEm({ meta, dateKey, onFinish, result }: {
-  meta: GameMeta; dateKey: string; onFinish: () => void; result?: { score: number; maxScore: number } | null;
+  meta: GameMeta; dateKey: string; onFinish: () => void; result?: GameResult | null;
 }) {
   const [puzzle, setPuzzle] = useState<ChartPuzzle | null>(null);
   const [correct, setCorrect] = useState<number | null>(null);
@@ -27,7 +28,7 @@ export function ChartEm({ meta, dateKey, onFinish, result }: {
   }, [dateKey]);
 
   if (result) {
-    return <GameShell meta={meta}><TypedResults meta={meta} correct={result.score} total={result.maxScore} /></GameShell>;
+    return <GameShell meta={meta}><TypedResults meta={meta} correct={result.score} total={result.maxScore} />{result.review && <ReviewPanel doc={result.review} />}</GameShell>;
   }
   if (!puzzle) return <GameShell meta={meta}><p>Loading…</p></GameShell>;
 
@@ -38,9 +39,9 @@ export function ChartEm({ meta, dateKey, onFinish, result }: {
           meta={meta}
           questions={puzzle.questions}
           dateKey={dateKey}
-          onDone={(c) => {
+          onDone={(c, items) => {
             setCorrect(c);
-            saveResult(meta.id, { dateKey, score: c, maxScore: puzzle.questions.length, completedAt: Date.now() });
+            saveResult(meta.id, { dateKey, score: c, maxScore: puzzle.questions.length, completedAt: Date.now(), review: { kind: 'questions', items } });
             onFinish();
           }}
         />

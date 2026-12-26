@@ -1,6 +1,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import type { ConnectPuzzle, GameMeta } from '../types';
+import type { ConnectPuzzle, GameMeta, GameResult } from '../types';
 import { GameShell, HintButton, ResultCard } from '../components/Chrome';
+import { ReviewPanel } from '../components/ReviewPanel';
 import { seededRandom, shuffle, hashStr, daysSinceEpoch } from '../lib/dates';
 import { saveResult, saveState, loadState, clearState } from '../lib/storage';
 import bank from '../../content/banks/connectem.json';
@@ -49,7 +50,7 @@ function WallTile({ word, selected, shake, onClick }: { word: string; selected: 
 }
 
 export function ConnectEm({ meta, dateKey, onFinish, result }: {
-  meta: GameMeta; dateKey: string; onFinish: () => void; result?: { score: number; maxScore: number } | null;
+  meta: GameMeta; dateKey: string; onFinish: () => void; result?: GameResult | null;
 }) {
   const [puzzle, setPuzzle] = useState<ConnectPuzzle | null>(null);
   const [tiles, setTiles] = useState<string[]>([]);
@@ -100,6 +101,7 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
       <GameShell meta={meta}>
         <ResultCard meta={meta} verdict={result.score > 0 ? 'Wall conquered.' : 'The wall won today.'}
           score={result.score} maxScore={result.maxScore} />
+        {result.review && <ReviewPanel doc={result.review} />}
       </GameShell>
     );
   }
@@ -123,7 +125,8 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
         setPhase('done');
         clearState(stateKey);
         const score = Math.max(0, 100 - mistakes * 10);
-        saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: true });
+        saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: true,
+          review: { kind: 'wall', groups: puzzle.groups, solvedByPlayer: next.length } });
         onFinish();
       } else {
         saveState(stateKey, { tiles, solved: next, mistakes, sig: puzzle.groups.map((g) => g.theme).join('|') });
@@ -152,7 +155,8 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
     setPhase('done');
     clearState(stateKey);
     setMessage(null);
-    saveResult(meta.id, { dateKey, score: 0, maxScore: 100, completedAt: Date.now(), won: false });
+    saveResult(meta.id, { dateKey, score: 0, maxScore: 100, completedAt: Date.now(), won: false,
+      review: { kind: 'wall', groups: puzzle.groups, solvedByPlayer: solved.length } });
     onFinish();
   };
 
@@ -171,21 +175,25 @@ export function ConnectEm({ meta, dateKey, onFinish, result }: {
 
   return (
     <GameShell meta={meta}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <span className="progress-note">Create four groups of four</span>
-        <span className="progress-note">Mistakes remaining: {MISTAKES_ALLOWED - mistakes}</span>
+      <div className="wall-status">
+        <span className="progress-note">Groups {solved.length}/4</span>
+        <span className="wall-mistakes">
+          <span className="progress-note">Mistakes left: {MISTAKES_ALLOWED - mistakes}</span>
+          <span className="mistakes-dots">
+            {Array.from({ length: MISTAKES_ALLOWED }).map((_, i) => (
+              <span key={i} className={'dot' + (i < MISTAKES_ALLOWED - mistakes ? '' : ' used')} />
+            ))}
+          </span>
+        </span>
       </div>
-      <div className="mistakes-dots">
-        {Array.from({ length: MISTAKES_ALLOWED }).map((_, i) => (
-          <span key={i} className={'dot' + (i < MISTAKES_ALLOWED - mistakes ? '' : ' used')} />
-        ))}
-      </div>
-      {message && <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontFamily: 'var(--font-ui)', fontSize: 14 }}>{message}</p>}
+      {message && <p className="wall-message">{message}</p>}
       {!allSolvedOrFailed && (
-        <HintButton game={meta.id} dateKey={dateKey} maxScore={100} onHint={() => setShowThemes(true)} />
+        <div className="wall-hint-row">
+          <HintButton game={meta.id} dateKey={dateKey} maxScore={100} onHint={() => setShowThemes(true)} />
+        </div>
       )}
       {showThemes && !allSolvedOrFailed && (
-        <p style={{ textAlign: 'center', fontStyle: 'italic', color: 'var(--burgundy)', fontFamily: 'var(--font-ui)', fontSize: 14, margin: '8px 0 0' }}>
+        <p className="wall-message">
           The four themes: {puzzle.groups.map((g) => g.theme).join(' · ')}
         </p>
       )}

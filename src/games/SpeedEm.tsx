@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
-import type { GameMeta, SpeedPuzzle } from '../types';
+import type { GameMeta, GameResult, SpeedPuzzle } from '../types';
 import { GameShell } from '../components/Chrome';
+import { ReviewPanel } from '../components/ReviewPanel';
 import { QuestionFlow, QuizResults } from '../components/QuestionFlow';
 import { dailyRotation } from '../lib/dates';
 import { saveResult } from '../lib/storage';
@@ -10,7 +11,7 @@ import { useOverride } from '../lib/content';
 const QUESTIONS_PER_DAY = 10;
 
 export function SpeedEm({ meta, dateKey, onFinish, result }: {
-  meta: GameMeta; dateKey: string; onFinish: () => void; result?: { score: number; maxScore: number } | null;
+  meta: GameMeta; dateKey: string; onFinish: () => void; result?: GameResult | null;
 }) {
   const [puzzle, setPuzzle] = useState<SpeedPuzzle | null>(null);
   const [correct, setCorrect] = useState<number | null>(null);
@@ -30,6 +31,7 @@ export function SpeedEm({ meta, dateKey, onFinish, result }: {
     return (
       <GameShell meta={meta}>
         <QuizResults meta={meta} correct={result.score} total={result.maxScore} />
+        {result.review && <ReviewPanel doc={result.review} />}
       </GameShell>
     );
   }
@@ -43,9 +45,9 @@ export function SpeedEm({ meta, dateKey, onFinish, result }: {
           questions={puzzle.questions}
           secondsPerQuestion={10}
           dateKey={dateKey}
-          onDone={(c) => {
+          onDone={(c, items) => {
             setCorrect(c);
-            saveResult(meta.id, { dateKey, score: c, maxScore: puzzle.questions.length, completedAt: Date.now() });
+            saveResult(meta.id, { dateKey, score: c, maxScore: puzzle.questions.length, completedAt: Date.now(), review: { kind: 'questions', items } });
             onFinish();
           }}
         />

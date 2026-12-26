@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
-import type { GameMeta } from '../types';
+import type { GameMeta, GameResult } from '../types';
 import { GameShell, HintButton, ResultCard } from '../components/Chrome';
+import { ReviewPanel } from '../components/ReviewPanel';
 import { answerMatches, dailyPick } from '../lib/dates';
 import { saveResult } from '../lib/storage';
 import bank from '../../content/banks/filmem.json';
@@ -19,7 +20,7 @@ interface MatrixPuzzle {
 }
 
 export function FilmEm({ meta, dateKey, onFinish, result }: {
-  meta: GameMeta; dateKey: string; onFinish: () => void; result: { score: number; maxScore: number } | null;
+  meta: GameMeta; dateKey: string; onFinish: () => void; result: GameResult | null;
 }) {
   const [puzzle, setPuzzle] = useState<MatrixPuzzle | null>(null);
   const [status, setStatus] = useState<CellStatus[]>(Array(9).fill('open') as CellStatus[]);
@@ -45,8 +46,24 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
   }, [dateKey]);
 
   const finish = (finalStatus: CellStatus[], finalValues: string[]) => {
+    if (!puzzle) return;
     const score = finalStatus.filter((s) => s === 'solved').length;
-    saveResult(meta.id, { dateKey, score, maxScore: MAX_SCORE, completedAt: Date.now(), won: score >= 7 });
+    const review: GameResult['review'] = {
+      kind: 'matrix',
+      rows: puzzle.rows.map((r) => r.label),
+      cols: puzzle.cols.map((c) => c.label),
+      cells: puzzle.answers.map((row, ri) =>
+        row.map((cell, ci) => {
+          const idx = ri * 3 + ci;
+          return {
+            title: cell[0],
+            given: finalValues[idx] || '',
+            status: finalStatus[idx] === 'solved' ? ('solved' as const) : ('miss' as const),
+          };
+        })
+      ),
+    };
+    saveResult(meta.id, { dateKey, score, maxScore: MAX_SCORE, completedAt: Date.now(), won: score >= 7, review });
     setStatus(finalStatus);
     setValues(finalValues);
     setOver(true);
@@ -103,6 +120,7 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
     return (
       <GameShell meta={meta}>
         <ResultCard meta={meta} verdict={verdict} score={result.score} maxScore={result.maxScore} />
+        {result.review && <ReviewPanel doc={result.review} />}
       </GameShell>
     );
   }
@@ -110,8 +128,8 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
 
   return (
     <GameShell meta={meta}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <span className="progress-note">Name a film for each cell</span>
+      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
+        <span className="progress-note">A film matching its row + column</span>
         <span className="progress-note">Lives: {lives}</span>
       </div>
       <div className="mistakes-dots">
@@ -144,6 +162,7 @@ export function FilmEm({ meta, dateKey, onFinish, result }: {
                 >
                   {st === 'open' ? (
                     <input
+                      ref={(el) => { if (el && idx === active) el.focus(); }}
                       value={values[idx]}
                       onChange={(e) => setValues(values.map((v, i) => (i === idx ? e.target.value : v)))}
                       onFocus={() => setActive(idx)}

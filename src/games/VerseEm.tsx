@@ -1,6 +1,7 @@
-import { useEffect, useState } from 'react';
-import type { GameMeta, VersePuzzle } from '../types';
+import { useEffect, useRef, useState } from 'react';
+import type { GameMeta, GameResult, VersePuzzle } from '../types';
 import { GameShell, HintButton, ResultCard } from '../components/Chrome';
+import { ReviewPanel } from '../components/ReviewPanel';
 import { answerMatches, dailyRotation } from '../lib/dates';
 import { saveResult } from '../lib/storage';
 import bank from '../../content/banks/verseem.json';
@@ -9,7 +10,7 @@ import { useOverride } from '../lib/content';
 const PER_DAY = 5;
 
 export function VerseEm({ meta, dateKey, onFinish, result }: {
-  meta: GameMeta; dateKey: string; onFinish: () => void; result?: { score: number; maxScore: number } | null;
+  meta: GameMeta; dateKey: string; onFinish: () => void; result?: GameResult | null;
 }) {
   const [puzzle, setPuzzle] = useState<VersePuzzle | null>(null);
   const [idx, setIdx] = useState(0);
@@ -20,6 +21,8 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
   const [poetOk, setPoetOk] = useState(false);
   const [score, setScore] = useState(0);
   const [hintText, setHintText] = useState<string | null>(null);
+  const lineGivenRef = useRef<(string | undefined)[]>([]);
+  const poetGivenRef = useRef<(string | undefined)[]>([]);
 
   useEffect(() => {
     let live = true;
@@ -37,6 +40,7 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
       <GameShell meta={meta}>
         <ResultCard meta={meta} verdict={result.score >= 9 ? 'The bard bows to you.' : result.score >= 6 ? 'Well versed.' : result.score >= 3 ? 'A respectable reading.' : 'Prose has its merits too.'}
           score={result.score} maxScore={result.maxScore} />
+        {result.review && <ReviewPanel doc={result.review} />}
       </GameShell>
     );
   }
@@ -47,6 +51,7 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
 
   const checkLine = () => {
     const ok = answerMatches(line, p.answer, p.accept || []);
+    lineGivenRef.current[idx] = line.trim();
     setLineOk(ok);
     if (ok) setScore((s) => s + 1);
     setStage('poet');
@@ -54,6 +59,7 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
 
   const checkPoet = () => {
     const ok = poet.trim() && answerMatches(poet, p.poet, p.poetAccept || []);
+    poetGivenRef.current[idx] = poet.trim();
     setPoetOk(!!ok);
     if (ok) setScore((s) => s + 1);
     setStage('revealed');
@@ -66,7 +72,11 @@ export function VerseEm({ meta, dateKey, onFinish, result }: {
 
   const next = () => {
     if (idx + 1 >= puzzle.passages.length) {
-      saveResult(meta.id, { dateKey, score, maxScore: puzzle.passages.length * 2, completedAt: Date.now() });
+      saveResult(meta.id, { dateKey, score, maxScore: puzzle.passages.length * 2, completedAt: Date.now(),
+        review: { kind: 'verse', items: puzzle.passages.map((ps, i) => ({
+          passage: ps.passage, answer: ps.answer, poet: ps.poet, work: ps.work,
+          lineGiven: lineGivenRef.current[i], poetGiven: poetGivenRef.current[i],
+        })) } });
       onFinish();
     } else {
       setIdx(idx + 1); setLine(''); setPoet(''); setStage('line'); setLineOk(false); setPoetOk(false); setHintText(null);

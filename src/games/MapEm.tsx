@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
-import type { GameMeta, MapPuzzle } from '../types';
+import type { GameMeta, GameResult, MapPuzzle } from '../types';
 import { GameShell, HintButton, ResultCard } from '../components/Chrome';
+import { ReviewPanel } from '../components/ReviewPanel';
 import { answerMatches, dailyPick } from '../lib/dates';
 import { saveResult } from '../lib/storage';
 import bank from '../../content/banks/mapem.json';
@@ -9,7 +10,7 @@ import { useOverride } from '../lib/content';
 const CLUE_SCORES = [100, 75, 50, 30, 15];
 
 export function MapEm({ meta, dateKey, onFinish, result }: {
-  meta: GameMeta; dateKey: string; onFinish: () => void; result?: { score: number; maxScore: number } | null;
+  meta: GameMeta; dateKey: string; onFinish: () => void; result?: GameResult | null;
 }) {
   const [puzzle, setPuzzle] = useState<MapPuzzle | null>(null);
   const [clueCount, setClueCount] = useState(1);
@@ -39,6 +40,7 @@ export function MapEm({ meta, dateKey, onFinish, result }: {
         <ResultCard meta={meta} verdict={result.score >= 75 ? 'Cartographer extraordinaire.' : result.score > 0 ? 'Found it – eventually.' : 'Lost at sea.'}
           score={result.score} maxScore={result.maxScore}
           sub={result.score > 0 ? undefined : undefined} />
+        {result.review && <ReviewPanel doc={result.review} />}
       </GameShell>
     );
   }
@@ -49,12 +51,14 @@ export function MapEm({ meta, dateKey, onFinish, result }: {
     if (answerMatches(guess, puzzle.country)) {
       const score = CLUE_SCORES[clueCount - 1];
       setSolved(clueCount - 1);
-      const stored = saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: true });
+      const stored = saveResult(meta.id, { dateKey, score, maxScore: 100, completedAt: Date.now(), won: true,
+        review: { kind: 'country', country: puzzle.country, clues: puzzle.clues, given: [...wrong, guess.trim()] } });
       setFinalScore(stored.score);
       onFinish();
     } else if (clueCount >= 5) {
       setFailed(true);
-      saveResult(meta.id, { dateKey, score: 0, maxScore: 100, completedAt: Date.now(), won: false });
+      saveResult(meta.id, { dateKey, score: 0, maxScore: 100, completedAt: Date.now(), won: false,
+        review: { kind: 'country', country: puzzle.country, clues: puzzle.clues, given: wrong } });
       onFinish();
     } else {
       setWrong((w) => [...w, guess.trim()]);

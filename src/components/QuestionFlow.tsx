@@ -1,6 +1,6 @@
 // Shared choice-question flow with optional per-question timer.
 import { useEffect, useRef, useState } from 'react';
-import type { ChoiceQuestion } from '../types';
+import type { ChoiceQuestion, ReviewItem } from '../types';
 import type { GameMeta } from '../types';
 import { HintButton, ResultCard } from './Chrome';
 import { getStreak } from '../lib/storage';
@@ -10,7 +10,7 @@ export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone, date
   meta: GameMeta;
   questions: ChoiceQuestion[];
   secondsPerQuestion?: number;
-  onDone: (correct: number) => void;
+  onDone: (correct: number, items: ReviewItem[]) => void;
   dateKey?: string;
 }) {
   const [idx, setIdx] = useState(0);
@@ -22,6 +22,11 @@ export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone, date
   const deadline = useRef(0);
 
   const q = questions[idx];
+  const itemsRef = useRef<ReviewItem[]>([]);
+  const recordItem = (given: string | null, ok: boolean) => {
+    if (!q) return;
+    itemsRef.current.push({ q: q.q, answer: q.choices[q.answerIndex], given, correct: ok });
+  };
 
   // timer
   useEffect(() => {
@@ -33,6 +38,7 @@ export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone, date
       setRemaining(left);
       if (left <= 0) {
         clearInterval(iv);
+        recordItem(null, false);
         setTimedOut(true);
       }
     }, 100);
@@ -43,13 +49,14 @@ export function QuestionFlow({ meta, questions, secondsPerQuestion, onDone, date
 
   const answer = (i: number | null) => {
     const isCorrect = i !== null && i === q.answerIndex;
+    recordItem(i !== null ? q.choices[i] : null, isCorrect);
     if (isCorrect) { setCorrect((c) => c + 1); playPurr(); }
     setPicked(i ?? -1);
   };
 
   const next = () => {
     if (idx + 1 >= questions.length) {
-      onDone(correct);
+      onDone(correct, itemsRef.current);
     } else {
       setIdx(idx + 1);
       setPicked(null);

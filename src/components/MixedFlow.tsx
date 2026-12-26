@@ -1,6 +1,6 @@
 // Flow for typed-answer questions (with optional multiple-choice mixed in).
-import { useState } from 'react';
-import type { ChoiceQuestion, FreeQuestion } from '../types';
+import { useRef, useState } from 'react';
+import type { ChoiceQuestion, FreeQuestion, ReviewItem } from '../types';
 import type { GameMeta } from '../types';
 import { HintButton, ResultCard } from './Chrome';
 import { answerMatches } from '../lib/dates';
@@ -15,7 +15,7 @@ export function isChoice(q: Mixed): q is ChoiceQuestion {
 export function MixedQuestionFlow({ meta, questions, onDone, dateKey }: {
   meta: GameMeta;
   questions: Mixed[];
-  onDone: (correct: number) => void;
+  onDone: (correct: number, items: ReviewItem[]) => void;
   dateKey?: string;
 }) {
   const [idx, setIdx] = useState(0);
@@ -26,14 +26,25 @@ export function MixedQuestionFlow({ meta, questions, onDone, dateKey }: {
   const [correct, setCorrect] = useState(0);
   const [eliminated, setEliminated] = useState<number | null>(null);
   const [hintText, setHintText] = useState<string | null>(null);
+  const itemsRef = useRef<ReviewItem[]>([]);
 
   const q = questions[idx];
   if (!q) return null;
   const choice = isChoice(q);
   const fq = q as FreeQuestion;
 
+  const recordItem = (given: string | null, ok: boolean) => {
+    itemsRef.current.push({
+      q: q.q,
+      answer: choice ? (q as ChoiceQuestion).choices[(q as ChoiceQuestion).answerIndex] : fq.answer,
+      given,
+      correct: ok,
+    });
+  };
+
   const submitChoice = (i: number) => {
     const ok = i === (q as ChoiceQuestion).answerIndex;
+    recordItem((q as ChoiceQuestion).choices[i], ok);
     setPicked(i);
     setAnswered(true);
     setWasRight(ok);
@@ -42,13 +53,14 @@ export function MixedQuestionFlow({ meta, questions, onDone, dateKey }: {
 
   const submitTyped = () => {
     const ok = answerMatches(typed, fq.answer, fq.accept || []);
+    recordItem(typed.trim(), ok);
     setAnswered(true);
     setWasRight(ok);
     if (ok) { setCorrect((c) => c + 1); playPurr(); }
   };
 
   const next = () => {
-    if (idx + 1 >= questions.length) onDone(correct);
+    if (idx + 1 >= questions.length) onDone(correct, itemsRef.current);
     else {
       setIdx(idx + 1); setTyped(''); setPicked(null); setAnswered(false);
       setEliminated(null); setHintText(null);

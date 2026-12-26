@@ -82,12 +82,40 @@ export function shuffle<T>(arr: T[], rand: () => number): T[] {
   return a;
 }
 
-/** Fuzzy answer check for typed answers. */
+/** Levenshtein edit distance, for the spell-check fallback in answerMatches. */
+function editDistance(a: string, b: string): number {
+  const m = a.length;
+  const n = b.length;
+  if (m === 0) return n;
+  if (n === 0) return m;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i++) {
+    const cur = [i];
+    for (let j = 1; j <= n; j++) {
+      cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    }
+    prev = cur;
+  }
+  return prev[n];
+}
+
+/** Fuzzy answer check for typed answers: case/punctuation/article-insensitive,
+ *  substring-tolerant, and now spell-check tolerant too - a near-misspelling
+ *  of an accepted answer still counts (e.g. "Captain America the winter
+ *  solder" for "Captain America: The Winter Soldier"). The edit-distance
+ *  allowance is deliberately tight so genuinely different answers never
+ *  slip through. */
 export function answerMatches(input: string, answer: string, accept: string[] = []): boolean {
   const norm = (s: string) =>
     s.toLowerCase().replace(/[’'"«»“”]/g, '').replace(/^(the|a|an)\s+/, '').replace(/[^a-z0-9]/g, '').trim();
   const i = norm(input);
   if (!i) return false;
   const targets = [answer, ...accept].map(norm);
-  return targets.some((t) => t === i || (t.length > 4 && i.length > 4 && (t.includes(i) || i.includes(t))));
+  if (targets.some((t) => t === i || (t.length > 4 && i.length > 4 && (t.includes(i) || i.includes(t))))) return true;
+  if (i.length < 4) return false;
+  return targets.some((t) => {
+    if (t.length < 4) return false;
+    const maxDist = Math.max(t.length, i.length) <= 12 ? 1 : 2;
+    return editDistance(i, t) <= maxDist;
+  });
 }

@@ -487,6 +487,44 @@ button { font-family: var(--font-ui); cursor: pointer; }
   padding: 13px 16px; font-family: var(--font-ui); font-size: 14.5px;
 }
 .archive-row .score { font-family: var(--font-display); font-weight: 800; font-size: 17px; color: var(--ink); }
+/* Archive rows expand to reveal the saved answer review. */
+.archive-details { display: block; padding: 0; }
+.archive-details > summary {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 13px 16px; cursor: pointer; list-style: none;
+}
+.archive-details > summary::-webkit-details-marker { display: none; }
+.archive-details[open] > summary { border-bottom: 1px solid var(--line); }
+.archive-details .archive-review-wrap { padding: 12px 16px 14px; }
+
+/* ---- answer review (result screens + archive) ---- */
+.review-panel {
+  margin-top: 18px; background: var(--paper); border: 2px solid #000;
+  border-radius: var(--radius-sm); padding: 12px 16px;
+}
+.review-panel > summary {
+  cursor: pointer; font-weight: 700; font-size: 14.5px; list-style: none;
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+}
+.review-panel > summary::-webkit-details-marker { display: none; }
+.review-panel > summary::after { content: '+'; font-weight: 400; }
+.review-panel[open] > summary::after { content: '–'; }
+.review-body { margin-top: 12px; }
+.review-item { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.review-item:last-child { border-bottom: none; }
+.review-q { margin: 0 0 4px; font-size: 14px; }
+.review-a { margin: 0; font-size: 14px; }
+.review-a .ok { color: var(--good); font-weight: 700; }
+.review-a .no { color: var(--bad); font-weight: 700; }
+.review-given { color: var(--ink-soft); font-style: italic; font-size: 13.5px; margin: 4px 0 0; }
+.review-note { font-size: 13px; color: var(--ink-soft); font-style: italic; margin: 8px 0 0; }
+.review-clues { margin: 6px 0 0; padding-left: 20px; font-size: 13.5px; }
+.review-clues li { margin-bottom: 4px; }
+.review-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.review-table th, .review-table td { border: 1px solid var(--line-strong); padding: 6px 8px; text-align: left; vertical-align: top; }
+.review-table th { background: #f5f2ea; }
+.review-miss { color: var(--bad); }
+.review-empty { font-size: 13.5px; color: var(--ink-soft); font-style: italic; margin: 0; }
 .stat-chips { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
 .stat-chip { background: var(--paper); border: 2px solid #000; border-radius: var(--radius-sm); padding: 12px 16px; text-align: center; flex: 1; min-width: 90px; box-shadow: var(--shadow); }
 .stat-chip .num { font-family: var(--font-display); font-size: 24px; font-weight: 800; color: var(--ink); }
@@ -524,6 +562,14 @@ button { font-family: var(--font-ui); cursor: pointer; }
 .mistakes-dots { display: flex; gap: 7px; justify-content: center; margin: 14px 0; }
 .mistakes-dots .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--ink); transition: background 0.2s ease; }
 .mistakes-dots .dot.used { background: var(--line-strong); }
+/* Connect'Em status bar: one tidy row, dots inline with the mistakes count,
+   and the hint button on its own spaced row so it never crowds the wall. */
+.wall-status { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.wall-mistakes { display: inline-flex; align-items: center; gap: 8px; }
+.wall-mistakes .mistakes-dots { margin: 0; }
+.wall-message { text-align: center; font-style: italic; color: var(--burgundy); font-family: var(--font-ui); font-size: 14px; margin: 10px 0 0; }
+.wall-hint-row { text-align: center; margin: 16px 0; }
+.wall-hint-row p { margin: 0; }
 
 /* ---- map ---- */
 .map-clue {
