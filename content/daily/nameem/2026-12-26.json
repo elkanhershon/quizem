@@ -1,0 +1,211 @@
+{
+  "rounds": [
+    {
+      "kind": "list",
+      "category": "Misogynistic Beauty Competitions",
+      "prompt": "Countries that have won Miss World.",
+      "answers": [
+        {
+          "answer": "United States of America ",
+          "points": 75
+        },
+        {
+          "answer": "USA",
+          "points": 75
+        },
+        {
+          "answer": "United States",
+          "points": 75
+        },
+        {
+          "answer": "US",
+          "points": 75
+        },
+        {
+          "answer": "Argentina",
+          "points": 5
+        },
+        {
+          "answer": "Nigeria",
+          "points": 0
+        },
+        {
+          "answer": "Venezuela",
+          "points": 1
+        },
+        {
+          "answer": "Brazil",
+          "points": 29
+        },
+        {
+          "answer": "Austria",
+          "points": 5
+        },
+        {
+          "answer": "Greece",
+          "points": 1
+        },
+        {
+          "answer": "Poland",
+          "points": 0
+        },
+        {
+          "answer": "Turkey",
+          "points": 5
+        },
+        {
+          "answer": "United Kingdom",
+          "points": 90
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "category": "Trains",
+      "prompt": "Any of the eleven London Underground lines.",
+      "answers": [
+        {
+          "answer": "Central",
+          "points": 64
+        },
+        {
+          "answer": "Victoria",
+          "points": 49
+        },
+        {
+          "answer": "Northern",
+          "points": 52
+        },
+        {
+          "answer": "Jubilee",
+          "points": 38
+        },
+        {
+          "answer": "Piccadilly",
+          "points": 52
+        },
+        {
+          "answer": "Circle",
+          "points": 29
+        },
+        {
+          "answer": "Bakerloo",
+          "points": 20
+        },
+        {
+          "answer": "Hammersmith and City",
+          "points": 9
+        },
+        {
+          "answer": "Metropolitan",
+          "points": 8
+        },
+        {
+          "answer": "Waterloo and City",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "category": "Charles Dickens",
+      "prompt": "Any Charles Dickens novel detailing a young man's coming-of-age-story.",
+      "answers": [
+        {
+          "answer": "David Copperfield",
+          "points": 42
+        },
+        {
+          "answer": "Great Expectations",
+          "points": 45
+        },
+        {
+          "answer": "Oliver Twist",
+          "points": 72
+        },
+        {
+          "answer": "Nicholas Nickleby",
+          "points": 18
+        },
+        {
+          "answer": "Martin Chuzzlewit",
+          "points": 5
+        },
+        {
+          "answer": "Dombey and Son",
+          "points": 0
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "category": "Oscar Winners",
+      "prompt": "Australian Oscar-winning actors. ",
+      "answers": [
+        {
+          "answer": "Nicole Kidman",
+          "points": 58
+        },
+        {
+          "answer": "Peter Finch",
+          "points": 0
+        },
+        {
+          "answer": "Heath Ledger",
+          "points": 15
+        },
+        {
+          "answer": "Cate Blanchett",
+          "points": 12
+        },
+        {
+          "answer": "Geoffrey Rush",
+          "points": 1
+        },
+        {
+          "answer": "Russell Crowe",
+          "points": 48
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "category": "European geography",
+      "prompt": "Countries that border Turkey.",
+      "answers": [
+        {
+          "answer": "Greece",
+          "points": 50
+        },
+        {
+          "answer": "Azerbaijan",
+          "points": 0
+        },
+        {
+          "answer": "Armenia",
+          "points": 3
+        },
+        {
+          "answer": "Georgia",
+          "points": 8
+        },
+        {
+          "answer": "Bulgaria",
+          "points": 17
+        },
+        {
+          "answer": "Syria",
+          "points": 6
+        },
+        {
+          "answer": "Iran",
+          "points": 24
+        },
+        {
+          "answer": "Iraq",
+          "points": 25
+        }
+      ]
+    }
+  ]
+}
