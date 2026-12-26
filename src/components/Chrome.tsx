@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { GameId, GameMeta } from '../types';
-import { HEADER_IMAGE, HEADER_EYES } from '../cats/catImages';
-import { SEASONAL_HEADER_IMAGE, SEASONAL_EYES } from '../cats/seasonal';
+import { HEADER_IMAGE } from '../cats/catImages';
+import { SEASONAL_HEADER_IMAGE } from '../cats/seasonal';
+import { HEADER_BLINK_IMAGE, SEASONAL_HEADER_BLINK_IMAGE } from '../cats/blinkImages';
 import { QUOTES, SEASONAL_QUOTES } from '../cats/quotes';
 import { resultLine } from '../cats/resultLines';
 import { useSeasonal } from '../lib/useSeasonal';
@@ -65,11 +66,10 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
   const seasonal = useSeasonal();
   const [quote, setQuote] = useState(() => nextQuote(false));
   const [tapCount, setTapCount] = useState(0);
-  const [blinkKey, setBlinkKey] = useState(0);
+  const [blinking, setBlinking] = useState(false);
+  const blinkTimer = useRef<number | undefined>(undefined);
   const [twitch, setTwitch] = useState(false);
   const [hearts, setHearts] = useState<{ id: number; x: number }[]>([]);
-
-  const eyes = seasonal ? SEASONAL_EYES : HEADER_EYES;
 
   // Re-pick the quote only when holiday mode actually changes.
   const prevSeasonal = useRef(seasonal);
@@ -81,13 +81,35 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [seasonal]);
 
+  // Idle blink: every few seconds the cat shuts its eyes for a moment. The
+  // blink cross-fades to the eyes-shut artwork (scripts/make-blink-headers.mjs)
+  // instead of overlaying CSS shapes, so it looks the same in every browser.
+  useEffect(() => {
+    let outer: number | undefined;
+    let inner: number | undefined;
+    const schedule = () => {
+      outer = window.setTimeout(() => {
+        setBlinking(true);
+        inner = window.setTimeout(() => setBlinking(false), 180);
+        schedule();
+      }, 4000 + Math.random() * 5000);
+    };
+    schedule();
+    return () => {
+      window.clearTimeout(outer);
+      window.clearTimeout(inner);
+    };
+  }, []);
+
   // Tapping the cat: new quote, a blink, an ear twitch, a meow - and every
   // third tap releases hearts. The tenth tap reveals a secret.
   const onCatTap = () => {
     const n = tapCount + 1;
     setTapCount(n);
     setQuote(n === 10 ? 'You found me!' : nextQuote(seasonal));
-    setBlinkKey((k) => k + 1);
+    setBlinking(true);
+    window.clearTimeout(blinkTimer.current);
+    blinkTimer.current = window.setTimeout(() => setBlinking(false), 260);
     setTwitch(true);
     setTimeout(() => setTwitch(false), 450);
     playMeow();
@@ -130,31 +152,16 @@ export function Masthead({ dateLine, showBack, onBack }: { dateLine?: string; sh
                 onClick={onCatTap}
                 title="Meow!"
               />
-              {eyes.map((e, i) => (
-                <span
-                  key={i}
-                  className="eyelid"
-                  style={{
-                    left: `${e.x}%`,
-                    top: `${e.y}%`,
-                    width: `${e.rx * 2}%`,
-                    height: `${e.ry * 2}%`,
-                    animationDelay: `${i * 0.08}s`,
-                  }}
-                />
-              ))}
-              {blinkKey > 0 && eyes.map((e, i) => (
-                <span
-                  key={'tap' + blinkKey + '-' + i}
-                  className="eyelid tap-blink"
-                  style={{
-                    left: `${e.x}%`,
-                    top: `${e.y}%`,
-                    width: `${e.rx * 2}%`,
-                    height: `${e.ry * 2}%`,
-                  }}
-                />
-              ))}
+              <img
+                className={'masthead-img masthead-img-blink' + (twitch ? ' twitch' : '')}
+                src={seasonal ? SEASONAL_HEADER_BLINK_IMAGE : HEADER_BLINK_IMAGE}
+                alt=""
+                aria-hidden="true"
+                draggable={false}
+                onClick={onCatTap}
+                title="Meow!"
+                style={{ opacity: blinking ? 1 : 0 }}
+              />
               {hearts.map((h) => (
                 <span key={h.id} className="cat-heart" style={{ left: `${h.x}%` }}>♥</span>
               ))}
