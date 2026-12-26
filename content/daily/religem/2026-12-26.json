@@ -1,0 +1,42 @@
+{
+  "questions": [
+    {
+      "q": "Which group of people celebrate Kwanzaa?",
+      "answer": "Black",
+      "accept": [
+        "Black people",
+        "African Americans",
+        "African-Americans"
+      ]
+    },
+    {
+      "q": "How many nights does Hanukkah last for?",
+      "answer": "8",
+      "accept": [
+        "Eight"
+      ]
+    },
+    {
+      "q": "And which historical rebellion does Hanukkah commemorate?",
+      "answer": "Maccabee",
+      "accept": [
+        "Maccabees",
+        "Maccabee rebellion"
+      ]
+    },
+    {
+      "q": "What new name was Jacob granted by God?",
+      "answer": "Israel",
+      "accept": [
+        "Yisrael"
+      ]
+    },
+    {
+      "q": "Which philosopher came up with the argument for God through the Watchmaker's analogy?",
+      "answer": "William Paley",
+      "accept": [
+        "Paley"
+      ]
+    }
+  ]
+}
