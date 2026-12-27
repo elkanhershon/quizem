@@ -1,0 +1,75 @@
+{
+  "films": [
+    {
+      "title": "The Iron Giant",
+      "year": 1999,
+      "cast": [
+        "Jennifer Aniston",
+        "Harry Connick Jr.",
+        "Vin Diesel",
+        "James Gammon",
+        "Cloris Leachman",
+        "Christopher McDonald",
+        "John Mahoney",
+        "M. Emmet Walsh"
+      ]
+    },
+    {
+      "title": "Monty Python and the Holy Grail",
+      "year": 1975,
+      "cast": [
+        "Graham Chapman",
+        "John Cleese",
+        "Terry Gilliam",
+        "Eric Idle",
+        "Terry Jones",
+        "Michael Palin",
+        "Connie Booth",
+        "Carol Cleveland",
+        "Neil Innes"
+      ]
+    },
+    {
+      "title": "Dr. Strangelove",
+      "year": 1964,
+      "cast": [
+        "Peter Sellers",
+        "George C. Scott",
+        "Sterling Hayden",
+        "Keenan Wynn",
+        "Slim Pickens",
+        "Peter Bull",
+        "Tracy Reed",
+        "James Earl Jones"
+      ]
+    },
+    {
+      "title": "The Father",
+      "year": 2020,
+      "cast": [
+        "Anthony Hopkins",
+        "Olivia Colman",
+        "Mark Gatiss",
+        "Olivia Williams",
+        "Imogen Poots",
+        "Rufus Sewell",
+        "Ayesha Dharker",
+        "Roman Zeller"
+      ]
+    },
+    {
+      "title": "Untouchable",
+      "year": 2011,
+      "cast": [
+        "Omar Sy",
+        "François Cluzet",
+        "Anne Le Ny",
+        "Audrey Fleurot",
+        "Clotilde Mollet",
+        "Alba Gaïa Bellugi",
+        "Cyril Mendy",
+        "Christian Ameri"
+      ]
+    }
+  ]
+}
