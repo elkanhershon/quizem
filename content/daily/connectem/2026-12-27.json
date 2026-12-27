@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "theme": "X-Men",
+      "words": [
+        "Storm",
+        "Gambit",
+        "Rogue",
+        "Cyclops"
+      ]
+    },
+    {
+      "theme": "Shakespeare plays minus three letters (TEMPEST, HAMLET, HENRY V, OTHELLO)",
+      "words": [
+        "Temp",
+        "Ham",
+        "Hen",
+        "'ello"
+      ]
+    },
+    {
+      "theme": "People who are 'new' to the job",
+      "words": [
+        "Hire",
+        "Trainee",
+        "Newbie",
+        "Intern"
+      ]
+    },
+    {
+      "theme": "Plays in chess",
+      "words": [
+        "Sacrifice",
+        "Defend",
+        "Attack",
+        "Castle"
+      ]
+    }
+  ]
+}
