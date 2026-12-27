@@ -1,0 +1,235 @@
+{
+  "rounds": [
+    {
+      "kind": "list",
+      "category": "Countries",
+      "prompt": "Sovereign states whose name is a single word of four letters or fewer",
+      "answers": [
+        {
+          "answer": "Chad",
+          "points": 15
+        },
+        {
+          "answer": "Cuba",
+          "points": 40
+        },
+        {
+          "answer": "Fiji",
+          "points": 25
+        },
+        {
+          "answer": "Iran",
+          "points": 60
+        },
+        {
+          "answer": "Iraq",
+          "points": 55
+        },
+        {
+          "answer": "Laos",
+          "points": 20
+        },
+        {
+          "answer": "Mali",
+          "points": 8
+        },
+        {
+          "answer": "Oman",
+          "points": 12
+        },
+        {
+          "answer": "Peru",
+          "points": 50
+        },
+        {
+          "answer": "Togo",
+          "points": 4
+        },
+        {
+          "answer": "Qatar",
+          "points": 30
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "category": "British Monarchs",
+      "prompt": "British monarchs since the Act of Union, 1707",
+      "answers": [
+        {
+          "answer": "Anne",
+          "points": 28
+        },
+        {
+          "answer": "George I",
+          "points": 14
+        },
+        {
+          "answer": "George II",
+          "points": 8
+        },
+        {
+          "answer": "George III",
+          "points": 33
+        },
+        {
+          "answer": "George IV",
+          "points": 7
+        },
+        {
+          "answer": "William IV",
+          "points": 6
+        },
+        {
+          "answer": "Victoria",
+          "points": 60
+        },
+        {
+          "answer": "Edward VII",
+          "points": 12
+        },
+        {
+          "answer": "George V",
+          "points": 9
+        },
+        {
+          "answer": "Edward VIII",
+          "points": 22
+        },
+        {
+          "answer": "George VI",
+          "points": 25
+        },
+        {
+          "answer": "Elizabeth II",
+          "points": 70
+        },
+        {
+          "answer": "Charles III",
+          "points": 58
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "category": "Units of measurement ",
+      "prompt": "Any of the seven SI base units",
+      "answers": [
+        {
+          "answer": "Second",
+          "points": 90
+        },
+        {
+          "answer": "Metre",
+          "points": 85
+        },
+        {
+          "answer": "Kilogram",
+          "points": 80
+        },
+        {
+          "answer": "Ampere",
+          "points": 7
+        },
+        {
+          "answer": "Kelvin",
+          "points": 35
+        },
+        {
+          "answer": "Mole",
+          "points": 45
+        },
+        {
+          "answer": "Candela",
+          "points": 3
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "category": "Christmas",
+      "prompt": "Santa's reindeer",
+      "answers": [
+        {
+          "answer": "Rudolph",
+          "points": 95
+        },
+        {
+          "answer": "Dasher",
+          "points": 30
+        },
+        {
+          "answer": "Prancer",
+          "points": 28
+        },
+        {
+          "answer": "Vixen",
+          "points": 26
+        },
+        {
+          "answer": "Donner",
+          "points": 16
+        },
+        {
+          "answer": "Dancer",
+          "points": 32
+        },
+        {
+          "answer": "Blitzen",
+          "points": 12
+        },
+        {
+          "answer": "Comet",
+          "points": 18
+        },
+        {
+          "answer": "Cupid",
+          "points": 8
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "category": "Board games",
+      "prompt": "Rooms on the original Cluedo board",
+      "answers": [
+        {
+          "answer": "Kitchen",
+          "points": 25
+        },
+        {
+          "answer": "Ballroom",
+          "points": 30
+        },
+        {
+          "answer": "Conservatory",
+          "points": 18
+        },
+        {
+          "answer": "Dining Room",
+          "points": 22
+        },
+        {
+          "answer": "Billiard Room",
+          "points": 15
+        },
+        {
+          "answer": "Library",
+          "points": 22
+        },
+        {
+          "answer": "Lounge",
+          "points": 24
+        },
+        {
+          "answer": "Hall",
+          "points": 12
+        },
+        {
+          "answer": "Study",
+          "points": 16
+        }
+      ]
+    }
+  ]
+}
