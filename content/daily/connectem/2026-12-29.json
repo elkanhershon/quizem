@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "theme": "Popular Lego themes",
+      "words": [
+        "Ninjas",
+        "City",
+        "Atlantis",
+        "Batman"
+      ]
+    },
+    {
+      "theme": "2000s BBC dramas",
+      "words": [
+        "Merlin",
+        "Robin Hood",
+        "Life on Mars",
+        "Hustle"
+      ]
+    },
+    {
+      "theme": "Important 13th century figures",
+      "words": [
+        "Geoffrey Chaucer",
+        "Thomas Aquinas",
+        "Eleanor of Aquitaine",
+        "William Wallace"
+      ]
+    },
+    {
+      "theme": "Terms used for a small but notable settlement",
+      "words": [
+        "Burgh",
+        "Town",
+        "Hamlet",
+        "Village"
+      ]
+    }
+  ]
+}
