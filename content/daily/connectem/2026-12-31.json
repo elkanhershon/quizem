@@ -1,0 +1,40 @@
+{
+  "groups": [
+    {
+      "theme": "The main characters of ' The Wind in the Willows'",
+      "words": [
+        "Mole",
+        "Toad",
+        "Rat",
+        "Badger"
+      ]
+    },
+    {
+      "theme": "Symbols of longevity",
+      "words": [
+        "Peach",
+        "Evergreen",
+        "Crane",
+        "Elephant"
+      ]
+    },
+    {
+      "theme": "Representative of Mario Kart power-ups",
+      "words": [
+        "Mushroom",
+        "Shell",
+        "Flower",
+        "Star"
+      ]
+    },
+    {
+      "theme": "Construction site power tools",
+      "words": [
+        "Drill",
+        "Chainsaw",
+        "Grinder",
+        "Nail gun"
+      ]
+    }
+  ]
+}
